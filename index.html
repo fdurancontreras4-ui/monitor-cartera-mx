@@ -2590,7 +2590,7 @@ function renderUpsell(){
 // metas de CROSS del Q4 2026 en MXN (correos «Metas <KAM> Q4» del 22-oct-2026). Solo cuenta cross: ni upsell ni arriendo
 const KAM_META_Q='Q4';
 const KAM_META={'Ra\u00fal Campos':{m1:29500,m2:36875,m3:44250},'Dafne de la Rosa':{m1:24000,m2:30000,m3:36000},'Karla Pati\u00f1o':{m1:14000,m2:17500,m3:21000}};
-const TC_Q4=18; // MXN por USD de la hoja Ventas 2026, solo si un deal proyectado no trae MXN
+const TC_Q4=18.5; // MXN por USD de la hoja Ventas 2026, solo si un deal proyectado no trae MXN
 // filtro de categoría para la tabla de "Deals proyectados" — compartido entre los 3 tabs de KAM, para que se
 // mantenga si vas de uno a otro (ej. dejar "Cross" activo y comparar el pipeline de cross entre KAMs).
 let dealsProyFilter='todo'; // 'todo' | 'cross' | 'upsell' | 'arriendo'
@@ -3450,7 +3450,7 @@ function renderMatriz(){
   $('matriz').innerHTML=`
   ${(()=>{
     // resumen por producto cruzado (módulos complementarios; sin Upselling/Arriendo), con el KAM elegido.
-    // Facturando = celda verde (✓ en Zoho o OK del Excel sin deal); USD = valor del deal en Zoho a TC 18.
+    // Facturando = celda verde (✓ en Zoho o OK del Excel sin deal); USD = valor del deal en Zoho a TC_Q4.
     const filas=MATRIZ_MODS.map((m,i)=>({m,i})).filter(x=>!x.m[3]).map(({m,i})=>{
       let fz=0,fx=0,usdF=0,nA=0,usdA=0,nFd=0;
       C.forEach(g=>{const c=g.celdas[i];if(c.s==='zv')fz++;else if(c.s==='xv')fx++;
@@ -3471,7 +3471,7 @@ function renderMatriz(){
     const tot=k=>filas.reduce((t,r)=>t+r[k],0);
     const pct=n=>C.length?Math.round(n/C.length*100)+'%':'—';
     return`<div class="card" id="mxProductos"><h3>Resumen por producto cruzado <span class="legend" style="font-weight:400">· cuentas facturando, deals abiertos y USD${mxState.kam?' · '+esc(kamShort(mxState.kam)):''}</span></h3>
-      <p class="legend" style="margin:8px 0">Sobre los ${C.length} clientes de la matriz. <strong>Cuentas facturando</strong> = celda verde: ✓ en Zoho (deal en 8. Facturando) u OK del Excel cuando Zoho no tiene deal. <strong>USD</strong> = valor de los deals en Zoho (TC 18). Los abiertos son etapas 1 a 7 de los KAM (sin lo de comercial). Clic en un producto para ver sus cuentas; clic en una cuenta abre el deal en Zoho.</p>
+      <p class="legend" style="margin:8px 0">Sobre los ${C.length} clientes de la matriz. <strong>Cuentas facturando</strong> = celda verde: ✓ en Zoho (deal en 8. Facturando) u OK del Excel cuando Zoho no tiene deal. <strong>USD</strong> = valor de los deals en Zoho (TC ${TC_Q4}). Los abiertos son etapas 1 a 7 de los KAM (sin lo de comercial). Clic en un producto para ver sus cuentas; clic en una cuenta abre el deal en Zoho.</p>
       <div class="table-wrap"><table><thead><tr><th class="nosort">Producto</th><th class="nosort">Cuentas facturando</th><th class="nosort">Penetración</th><th class="nosort">USD facturando</th><th class="nosort">Deals abiertos</th><th class="nosort">USD en abiertos</th></tr></thead><tbody>
       ${filas.sort((a,b)=>b.f-a.f||b.nA-a.nA).map(r=>{const on=mxState.prodSel===r.i;return`<tr class="mxp-row" data-prod="${r.i}" style="cursor:pointer${on?';background:var(--accent-soft)':''}" title="Clic para ver las cuentas"><td style="font-weight:500">${on?'▾':'▸'} ${esc(r.nombre)}</td><td><strong>${r.f}</strong>${r.fx?` <span class="legend">(${r.fz} Zoho · ${r.fx} solo Excel)</span>`:''}</td><td>${pct(r.f)}</td><td>${r.usdF?fmtUSD(r.usdF)+` <span class="legend">${r.nFd} deal${r.nFd===1?'':'s'}</span>`:'—'}</td><td>${r.nA||'—'}</td><td>${r.usdA?fmtUSD(r.usdA):'—'}</td></tr>${on?detalle(r.i):''}`;}).join('')}
       <tr style="cursor:default;font-weight:700"><td>Total</td><td>${tot('f')}</td><td></td><td>${fmtUSD(tot('usdF'))}</td><td>${tot('nA')}</td><td>${fmtUSD(tot('usdA'))}</td></tr>
@@ -3544,7 +3544,7 @@ function drawMxAbiertos(){
   $('mxTipoDeals').querySelectorAll('.toggle-chip').forEach(b=>b.onclick=e=>{e.stopPropagation();mxState.tipoDeals=b.dataset.tipo;drawMxAbiertos();});
   if(mxState.tipoDeals!=='todo')ds=ds.filter(d=>kzCategoria(d)===mxState.tipoDeals);
   ds.sort((a,b)=>(mxDias(b)||0)-(mxDias(a)||0));
-  $('mxAbiertos').innerHTML=ds.length?`<table><thead><tr><th class="nosort">Cliente</th><th class="nosort">Módulo</th><th class="nosort">Etapa</th><th class="nosort">Sin mover</th><th class="nosort">Usuarios</th><th class="nosort">Precio/usuario</th><th class="nosort">Valor</th><th class="nosort">USD (TC 18)</th><th class="nosort">KAM</th></tr></thead><tbody>${ds.map(d=>{const dd=mxDias(d);const cli=d._acc?(d._acc.grupo||d._acc.cliente):d.cuenta;return`<tr class="mx-link" data-url="${mxDealUrl(d)}"><td style="font-weight:500">${esc(cli)}<div class="legend">${esc(d.trato)}</div></td><td>${esc(MATRIZ_MODS[mxModIdx(d)][1])}</td><td><span class="badge" style="background:${ETAPA_COLOR[d.etapa]||'#67718c'};color:#fff">${esc(mxEtapaCorta(d.etapa))}</span></td><td><span class="badge ${dd>MX_ESTANCADO_DIAS*2?'b-red':dd>MX_ESTANCADO_DIAS?'b-amber':'b-green'}">${dd==null?'—':dd+' días'}</span></td>${mxUsuariosPrecioTD(d)}<td>${mxValorTxt(d)}</td><td>${fmtUSD(kzUSD(d))}</td><td>${esc(kamShort(d.kam))}</td></tr>`;}).join('')}</tbody></table>`:'<p class="legend">No hay deals abiertos de estos módulos.</p>';
+  $('mxAbiertos').innerHTML=ds.length?`<table><thead><tr><th class="nosort">Cliente</th><th class="nosort">Módulo</th><th class="nosort">Etapa</th><th class="nosort">Sin mover</th><th class="nosort">Usuarios</th><th class="nosort">Precio/usuario</th><th class="nosort">Valor</th><th class="nosort">USD (TC ${TC_Q4})</th><th class="nosort">KAM</th></tr></thead><tbody>${ds.map(d=>{const dd=mxDias(d);const cli=d._acc?(d._acc.grupo||d._acc.cliente):d.cuenta;return`<tr class="mx-link" data-url="${mxDealUrl(d)}"><td style="font-weight:500">${esc(cli)}<div class="legend">${esc(d.trato)}</div></td><td>${esc(MATRIZ_MODS[mxModIdx(d)][1])}</td><td><span class="badge" style="background:${ETAPA_COLOR[d.etapa]||'#67718c'};color:#fff">${esc(mxEtapaCorta(d.etapa))}</span></td><td><span class="badge ${dd>MX_ESTANCADO_DIAS*2?'b-red':dd>MX_ESTANCADO_DIAS?'b-amber':'b-green'}">${dd==null?'—':dd+' días'}</span></td>${mxUsuariosPrecioTD(d)}<td>${mxValorTxt(d)}</td><td>${fmtUSD(kzUSD(d))}</td><td>${esc(kamShort(d.kam))}</td></tr>`;}).join('')}</tbody></table>`:'<p class="legend">No hay deals abiertos de estos módulos.</p>';
 }
 
 // Métricas de cierre (pestaña KAMs): de los deals que se cerraron en el período, qué % llegó a facturar.
@@ -3580,7 +3580,7 @@ function drawCierre(boxId,kam){
     <p class="legend" style="margin:0 0 8px">De los deals que se cerraron en el período: <strong>ganado</strong> = llegó a <strong>8. Facturando</strong> (o hoy está en facturación congelada), fechado por «Fecha paso a Facturando»; <strong>perdido</strong> = Cierre Perdido, fechado por «Fecha paso a Cierre Perdido». No cuentan los «Deal Duplicado» ni los deals abiertos.</p>
     ${mine.n?`<div class="stat3" style="margin-bottom:12px">
       ${tile(pct(mine.rate),'deals cerrados con éxito',`${mine.g.length} ganados de ${mine.n} cerrados${kam?' · equipo MX: '+pct(team.rate):''}`)}
-      ${tile(pct(mine.rateUsd),'del valor cerrado se ganó',`${fmtUSD(mine.usdG)} ganado · ${fmtUSD(mine.usdP)} perdido (USD, TC 18)`)}
+      ${tile(pct(mine.rateUsd),'del valor cerrado se ganó',`${fmtUSD(mine.usdG)} ganado · ${fmtUSD(mine.usdP)} perdido (USD, TC ${TC_Q4})`)}
       ${tile(mine.cicloG==null?'—':mine.cicloG+' días','ciclo promedio hasta facturar',`hasta perder: ${mine.cicloP==null?'—':mine.cicloP+' días'} · desde que se creó el deal`)}
     </div>
     <h4 style="margin:4px 0 6px;font-size:13px">Razones de pérdida <span class="legend" style="font-weight:400">· ${mine.p.length} deal${mine.p.length===1?'':'s'} perdido${mine.p.length===1?'':'s'} en el período</span></h4>
@@ -3613,8 +3613,8 @@ function drawPerdidos(boxId,deals,conKam){
       ${[['todo','Todo'],['cross','Cross'],['upsell','Up'],['arriendo','Arriendo']].map(([k,l])=>chip('tipo',k,`${l} (${cTipo[k]||0})`,st.tipo===k)).join('')}
     </div>
     <div style="display:flex;gap:6px;flex-wrap:wrap;margin:0 0 8px"><span class="legend" style="align-self:center">Razón:</span>${chip('razon','','Todas',!st.razon)}${Object.entries(cRaz).sort((a,b)=>b[1]-a[1]).map(([r,n])=>chip('razon',r,`${r} (${n})`,st.razon===r)).join('')}</div>
-    <p class="legend" style="margin:0 0 6px"><strong>${ds.length}</strong> deal${ds.length===1?'':'s'} perdido${ds.length===1?'':'s'} · ${fmtUSD(usd)} (TC 18)</p>
-    ${ds.length?`<div class="table-wrap" style="max-height:440px;overflow:auto"><table><thead><tr><th class="nosort">Fecha a perdido</th><th class="nosort">Cliente</th><th class="nosort">Producto</th><th class="nosort">Tipo</th><th class="nosort">Razón</th><th class="nosort">Valor</th><th class="nosort">USD (TC 18)</th>${conKam?'<th class="nosort">KAM</th>':''}</tr></thead><tbody>${ds.map(d=>{const f=perdFecha(d);const cli=d._acc?(d._acc.grupo||d._acc.cliente):d.cuenta;
+    <p class="legend" style="margin:0 0 6px"><strong>${ds.length}</strong> deal${ds.length===1?'':'s'} perdido${ds.length===1?'':'s'} · ${fmtUSD(usd)} (TC ${TC_Q4})</p>
+    ${ds.length?`<div class="table-wrap" style="max-height:440px;overflow:auto"><table><thead><tr><th class="nosort">Fecha a perdido</th><th class="nosort">Cliente</th><th class="nosort">Producto</th><th class="nosort">Tipo</th><th class="nosort">Razón</th><th class="nosort">Valor</th><th class="nosort">USD (TC ${TC_Q4})</th>${conKam?'<th class="nosort">KAM</th>':''}</tr></thead><tbody>${ds.map(d=>{const f=perdFecha(d);const cli=d._acc?(d._acc.grupo||d._acc.cliente):d.cuenta;
       return`<tr class="mx-link perd-row" data-url="${mxDealUrl(d)}" style="cursor:pointer"><td style="white-space:nowrap">${f?esc(f.slice(0,10)):'—'}${f?`<div class="legend">hace ${perdDias(d)} días</div>`:''}</td><td style="font-weight:500">${esc(cli)}<div class="legend">${esc(d.trato)}</div></td><td>${esc(d.producto||'—')}</td><td>${esc({cross:'Cross',upsell:'Up',arriendo:'Arriendo'}[kzCategoria(d)]||'—')}</td><td>${esc(d.razon_perdida||'Sin razón')}${d.razon_perdida_otro?`<div class="legend">${esc(d.razon_perdida_otro)}</div>`:''}</td><td>${mxValorTxt(d)}</td><td>${fmtUSD(kzUSD(d))}</td>${conKam?`<td>${esc(kamShort(d.kam))}</td>`:''}</tr>`;}).join('')}</tbody></table></div>`:'<p class="legend">No hay deals perdidos con estos filtros.</p>'}`;
   box.querySelector('.perd-per').onchange=e=>{st.periodo=e.target.value;drawPerdidos(boxId,deals,conKam);};
   box.querySelectorAll('[data-tipo]').forEach(b=>b.onclick=e=>{e.stopPropagation();st.tipo=b.dataset.tipo;drawPerdidos(boxId,deals,conKam);});
