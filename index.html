@@ -345,6 +345,19 @@ tr.mx-link:hover td{background:var(--color-background-tertiary);}
 .mx-pop-it{display:block;padding:7px 6px;border-radius:7px;color:var(--color-text-primary);text-decoration:none;border-bottom:.5px solid var(--color-border-tertiary);}
 .mx-pop-it:hover{background:var(--color-background-secondary);}
 @media (prefers-color-scheme:dark){.mx-zv{background:#4d8a1a!important;}.mx-xy{color:#FAC775!important;}}
+.hist-dot{display:inline-block;width:9px;height:9px;border-radius:50%;vertical-align:middle;margin-right:5px;}
+.hist-wrap{max-height:340px;overflow:auto;border:0.5px solid var(--color-border-tertiary);border-radius:var(--border-radius-md);}
+.hist-wrap table.hist-tbl{width:100%;border-collapse:collapse;}
+.hist-wrap table.hist-tbl thead th{position:sticky;top:0;z-index:1;background:var(--color-background-primary);font-size:11px;text-align:left;padding:7px 10px;border-bottom:0.5px solid var(--color-border-secondary);}
+.hist-wrap table.hist-tbl td{font-size:12px;padding:6px 10px;border-bottom:0.5px solid var(--color-border-tertiary);white-space:nowrap;}
+.hist-wrap table.hist-tbl tr:last-child td{border-bottom:none;}
+.hist-wrap table.hist-tbl tr.vigente td{background:rgba(14,125,110,.07);}
+/* los verdes/ámbar/rojos de siempre no llegan al contraste mínimo sobre el fondo oscuro: ahí se aclaran */
+:root{--sem-ok:#3B6D11;--sem-aten:#854F0B;--sem-crit:#A32D2D;}
+@media (prefers-color-scheme:dark){:root{--sem-ok:#8CC63F;--sem-aten:#F0B428;--sem-crit:#FF8077;}}
+.h-ok{color:var(--sem-ok);font-weight:600;}
+.h-aten{color:var(--sem-aten);font-weight:600;}
+.h-crit{color:var(--sem-crit);font-weight:600;}
 </style>
 </head>
 <body>
@@ -3959,6 +3972,21 @@ function findAccountSnapKey(a){
   }
   return null;
 }
+// qué motivo hay detrás de la letra con la que se guarda una semana crítica (ver weekLetter)
+const WEEK_LETTER_LABEL={A:'marcaje bajo / sin uso',N:'NPS detractor',T:'tickets sin resolver'};
+// Historial semanal completo de una cuenta, de la semana más reciente a la más antigua. Usa la MISMA clave de
+// emparejamiento que los gráficos de arriba (findAccountSnapKey), así que si la cuenta sale en los gráficos sale
+// también acá. Se recortan las semanas anteriores a la primera en que la cuenta aparece —no existía todavía en el
+// tablero—, pero los huecos intermedios sí se muestran: una semana sin dato es información, no ruido.
+function weeklyHistoryRows(a){
+  const key=findAccountSnapKey(a);
+  if(!key)return[];
+  const weeks=WEEKS.filter(w=>!CURRENT_HEALTH_DATE||w.date<=CURRENT_HEALTH_DATE);
+  const rows=weeks.map(w=>{const e=w.snap[key];
+    return{date:w.date,entry:e,flag:snapFlag(e),estado:snapEstado(e),sinUso:snapSinUso(e),ad:snapAd(e),nps:snapNps(e),inc30:snapInc30(e)};});
+  const first=rows.findIndex(r=>r.entry!=null);
+  return first<0?[]:rows.slice(first).reverse();
+}
 function weeklyMarcajeSeries(a){
   const key=findAccountSnapKey(a);
   if(!key)return[];
@@ -4076,7 +4104,7 @@ function openDetail(uid){
     if(!serie.length||(!conAd.length&&!conNps.length&&!conTk.length))return`<div class="card"><div class="sec-title" style="margin-top:0">Salud semanal</div><p class="legend">No encontramos esta cuenta en el historial de Salud semanal (por nombre). Revisa la pestaña <strong>Salud semanal</strong> directamente si crees que sí debería estar, o compara el nombre exacto contra <strong>Datos → Cartera de salud</strong>.</p></div>`;
     const shown=serie.slice(-12);
     const semLbl=serie.length>12?`<span style="font-weight:400;color:var(--color-text-secondary);font-size:11px">· últimas 12 de ${serie.length} semanas guardadas</span>`:'';
-    const foot=`<p class="status-line" style="margin-top:8px">Ve el historial completo en <strong>Salud semanal</strong>.</p>`;
+    const foot=`<p class="status-line" style="margin-top:8px">Semana a semana, con los números de cada una, en <strong>Historial semanal</strong> aquí abajo.</p>`;
     const streakNote=streak.startDate?`<p class="legend" style="margin-bottom:10px">📍 El estado actual (<strong>${flagLbl}</strong>) empezó la semana del <strong>${fmtWeek(streak.startDate)}</strong> (${streak.streak} semana${streak.streak===1?'':'s'} seguidas) — marcado en los gráficos de abajo con línea punteada y un círculo, cuando esa semana está entre las que se muestran.</p>`:'';
     // las 3 tarjetas usan SIEMPRE el mismo arreglo "shown" (mismas semanas, mismo largo) para que las barras
     // midan igual entre sí — antes NPS y Tickets iban en una grilla de 2 columnas mientras Marcaje ocupaba el
@@ -4100,6 +4128,57 @@ function openDetail(uid){
   })();
   const catBase=h?(h.categoria||h.flag||'sin clasificar'):null;
   const catLbl=h&&h.flag==='critico'&&rz&&!/sin\s*uso/i.test(catBase)?esc(catBase)+'-'+rz:(catBase?esc(catBase):null);
+  const histSemanalHtml=(function(){
+    const rows=weeklyHistoryRows(a);
+    if(!rows.length)return '';
+    const estadoCell=r=>{
+      if(r.sinUso)return '<span class="hist-dot c-crit"></span> Sin uso';
+      if(r.estado==='ok')return '<span class="hist-dot c-ok"></span> Saludable';
+      if(r.estado==='atencion')return '<span class="hist-dot c-aten"></span> En riesgo';
+      return `<span class="hist-dot c-crit"></span> Crítico${WEEK_LETTER_LABEL[r.flag]?` <span class="legend">· ${WEEK_LETTER_LABEL[r.flag]}</span>`:''}`;
+    };
+    // prev es la semana anterior (la siguiente del arreglo, que va de más nueva a más vieja)
+    const marcajeCell=(r,prev)=>{
+      if(r.ad==null)return '<span class="legend">—</span>';
+      const pct=Math.round(r.ad*100);
+      const cls=pct<30?'h-crit':pct<60?'h-aten':'h-ok';
+      let delta='';
+      if(prev&&prev.ad!=null){
+        const d=pct-Math.round(prev.ad*100);
+        if(d)delta=` <span class="legend ${d>0?'h-ok':'h-crit'}">${d>0?'▲':'▼'}${Math.abs(d)}</span>`;
+      }
+      return `<span class="${cls}">${pct}%</span>${delta}`;
+    };
+    const npsCell=r=>r.nps==null?'<span class="legend">—</span>':`<span class="${r.nps<=6?'h-crit':r.nps<=8?'h-aten':'h-ok'}">${r.nps}</span>`;
+    const tkCell=r=>r.inc30==null?'<span class="legend">—</span>':`<span class="${r.inc30===0?'h-ok':r.inc30<=2?'h-aten':'h-crit'}">${r.inc30}</span>`;
+    const conDato=rows.filter(r=>r.entry!=null).length;
+    // las semanas seguidas sin dato se juntan en una sola fila: una cuenta que entra y sale del tablero
+    // generaba 18 filas vacías de 23 y enterraba las semanas que sí importan.
+    const items=[];
+    for(let i=0;i<rows.length;i++){
+      if(rows[i].entry!=null){
+        let p=i+1;while(p<rows.length&&rows[p].entry==null)p++; // la semana anterior CON dato, para el ▲▼
+        items.push({hueco:false,r:rows[i],prev:rows[p]});
+        continue;
+      }
+      let j=i;while(j<rows.length&&rows[j].entry==null)j++;
+      items.push({hueco:true,n:j-i,desde:rows[j-1].date,hasta:rows[i].date}); // rows va de más nueva a más vieja
+      i=j-1;
+    }
+    const body=items.map(it=>it.hueco
+      ? `<tr><td colspan="5" class="legend" style="padding:5px 10px">Sin dato ${it.n===1?`la semana del ${fmtWeek(it.desde)}`:`en ${it.n} semanas (${fmtWeek(it.desde)} → ${fmtWeek(it.hasta)})`}</td></tr>`
+      : `<tr class="${it.r.date===CURRENT_HEALTH_DATE?'vigente':''}">
+      <td>${fmtWeek(it.r.date)}${it.r.date===CURRENT_HEALTH_DATE?' <span class="badge b-teal">vigente</span>':''}</td>
+      <td>${estadoCell(it.r)}</td>
+      <td>${marcajeCell(it.r,it.prev)}</td>
+      <td>${npsCell(it.r)}</td>
+      <td>${tkCell(it.r)}</td>
+    </tr>`).join('');
+    return `<div class="card"><div class="sec-title" style="margin-top:0">Historial semanal <span style="font-weight:400;color:var(--color-text-secondary);font-size:11px">· ${conDato} semana${conDato===1?'':'s'} con dato, de la más reciente a la más antigua</span></div>
+      <p class="legend" style="margin-bottom:8px">Todo el historial de esta cuenta en el tablero de salud, sin salir de aquí. El ▲▼ del marcaje compara contra la semana anterior.</p>
+      <div class="hist-wrap"><table class="hist-tbl"><thead><tr><th>Semana</th><th>Estado</th><th>Marcaje</th><th>NPS</th><th>Tickets 30d</th></tr></thead><tbody>${body}</tbody></table></div>
+    </div>`;
+  })();
   const saludDetailHtml=`<div class="card"><div class="sec-title" style="margin-top:0">Semáforo de salud (detalle)</div>
     <dl class="dl-grid">${dlRow('Categoría (tablero)',catLbl)}${dlRow('Cuadrante (MARE)',a.cuadrante)}${dlRow('Estado salud (cartera)',a.estadoSalud)}${dlRow('Riesgo',a.riesgo)}${h?dlRow('CS (tablero de salud)',h.css):''}${h&&h.raw?Object.entries(h.raw).map(([k,v])=>dlRow(k,v)).join(''):''}</dl>
     ${!h?'<p class="legend" style="margin-top:6px">Sin datos del tablero de salud para esta cuenta.</p>':''}
@@ -4116,6 +4195,7 @@ function openDetail(uid){
       ${razonesSocialesHtml}
     </div>
     ${semanaHtml}
+    ${histSemanalHtml}
     ${saludDetailHtml}
     <div class="card"><div class="sec-title" style="margin-top:0">Acción recomendada · Playbook CSS</div>
       ${(function(){const pb=playbookFor(a);if(!pb)return'<p class="legend">Sin señales de playbook con los datos actuales. PB-02 (Detractor NPS) requiere el dato de NPS, que no está en esta cartera.</p>';return`<div class="rec-box"><div class="rec-title">${esc(pb.code)} — ${esc(pb.name)} · SLA primera acción ${esc(pb.sla)}</div><div class="rec-body">${a._signals.length?'<strong>Señales detectadas:</strong> '+a._signals.map(esc).join(' · ')+'<br>':''}<strong>Acción a realizar:</strong> ${esc(pb.first)}<br><strong>Plan:</strong> ${esc(pb.plan)}<br><strong>Escalación:</strong> ${esc(pb.escala)}</div></div>`;})()}
