@@ -2623,6 +2623,8 @@ function gaugeHTML(pct,sub,color){const p=Math.max(0,Math.min(100,pct));const re
 // ---------- KAMs: deals de Zoho ----------
 // cross / up según «Tipo de trato» de Zoho; arriendo por producto. Sin tipo: módulo complementario = cross
 function kzCategoria(d){if(/arriendo/i.test(d.producto||''))return'arriendo';if(/cross/i.test(d.tipo||''))return'cross';if(/up\s*sell/i.test(d.tipo||''))return'upsell';const i=mxProdIdx(d.producto);return i>=0&&!MATRIZ_MODS[i][3]?'cross':'upsell';}
+// referido: el deal tiene KAM pero el propietario en Zoho es otra persona (p. ej. comercial), no «KAM México» ni el propio KAM
+function kzReferido(d){const o=String(d.owner||'').trim().toLowerCase();return!!o&&o!=='kam méxico'&&o!==String(d.kam||'').trim().toLowerCase();}
 function kzMXN(d){const v=+d.valor||0;return String(d.moneda||'MXN').toUpperCase()==='USD'?v*TC_Q4:v;}
 function kzUSD(d){const v=+d.valor||0;return String(d.moneda||'MXN').toUpperCase()==='USD'?v:v/TC_Q4;}
 function kzMesKey(d){return d.mes_cierre?String(d.mes_cierre).slice(0,7):null;} // "YYYY-MM" de Mes cierre Cross/UP
@@ -2654,7 +2656,8 @@ function renderKamTab(kam,sectionId){
   // filas facturadas del Q que NO cuentan para la meta (up / arriendo): se muestran aparte para que no parezca que faltan
   const xFuera=VENTAS_DATA.filter(r=>r.categoria!=='cross'&&esK(r)&&/factur/i.test(r.estado||'')&&enQMeta(r));
   const abiertosTodos=zDeals.filter(mxAbierto);
-  const abiertos=dealsProyFilter==='todo'?abiertosTodos:abiertosTodos.filter(d=>kzCategoria(d)===dealsProyFilter);
+  const abiertosRef=abiertosTodos.filter(kzReferido),abiertosPropios=abiertosTodos.filter(d=>!kzReferido(d));
+  const abiertos=dealsProyFilter==='referido'?abiertosRef:dealsProyFilter==='todo'?abiertosPropios:abiertosPropios.filter(d=>kzCategoria(d)===dealsProyFilter);
   const porMes={};abiertos.forEach(d=>{const k=kzMesKey(d)||'sin';(porMes[k]=porMes[k]||[]).push(d);});
   const dealSortFns={cliente:d=>(d.cuenta||'').toLowerCase(),producto:d=>(d.producto||'').toLowerCase(),categoria:d=>kzCategoria(d),etapa:d=>etapaRank(d.etapa),usuarios:d=>+d.usuarios||0,precio:d=>+d.precio_usuario||0,mxn:kzMXN,usd:kzUSD};
   const dealSF=dealSortFns[dealsProySort.campo]||dealSortFns.mxn;
@@ -2693,9 +2696,9 @@ function renderKamTab(kam,sectionId){
   <div class="card"><h3>Prepipe, pipe y forecast <span class="legend" style="font-weight:400">· deals abiertos en Zoho</span></h3><div id="${sectionId}-pipe"></div></div>
   <div class="card" id="${sectionId}-meta"></div>
   <div class="card"><h3>Deals abiertos en Zoho</h3>
-  <p class="legend">Deals ${kam?'de '+esc(kamShort(kam)):'del equipo'} en Zoho en etapas 1 a 7, agrupados por <strong>Mes cierre Cross/UP</strong> (el mes en que se debería cerrar). Los que no tienen ese campo van al final, en «Sin mes de cierre». Marca los de <strong>cross</strong> para simularlos en la meta de arriba (parte rayada). Clic en la fila para abrir el deal en Zoho.</p>
+  <p class="legend">Deals ${kam?'de '+esc(kamShort(kam)):'del equipo'} en Zoho en etapas 1 a 7, agrupados por <strong>Mes cierre Cross/UP</strong> (el mes en que se debería cerrar). Los que no tienen ese campo van al final, en «Sin mes de cierre». Marca los de <strong>cross</strong> para simularlos en la meta de arriba (parte rayada). Clic en la fila para abrir el deal en Zoho. Los <strong>referidos</strong> (propietario en Zoho distinto de KAM México y del KAM, p. ej. un comercial) no se cuentan como propios: se ven solo en el selector <strong>Referido</strong> y no entran al pipe, a las métricas de cierre ni a perdidos.</p>
   <div class="kz-filtros" style="display:flex;gap:8px;flex-wrap:wrap;margin:8px 0">
-    ${[['todo','Todo'],['cross','Cross'],['upsell','Up'],['arriendo','Arriendo']].map(([k,l])=>{const on=dealsProyFilter===k;return`<button class="toggle-chip" data-filtro="${k}" style="background:${on?'#E6F1FB':'transparent'};color:${on?'#185FA5':'var(--color-text-secondary)'};border-color:${on?'#185FA5':'var(--color-border-secondary)'}">${l}</button>`;}).join('')}
+    ${[['todo','Todo'],['cross','Cross'],['upsell','Up'],['arriendo','Arriendo'],['referido',`Referido (${abiertosRef.length})`]].map(([k,l])=>{const on=dealsProyFilter===k;return`<button class="toggle-chip" data-filtro="${k}"${k==='referido'?' title="Deals donde el KAM aparece en Zoho pero el propietario es otra persona (p. ej. comercial): son referidos, no cuentan como propios"':''} style="background:${on?'#E6F1FB':'transparent'};color:${on?'#185FA5':'var(--color-text-secondary)'};border-color:${on?'#185FA5':'var(--color-border-secondary)'}">${l}</button>`;}).join('')}
   </div>
   <p class="status-line" style="margin:8px 0"><strong>${abiertos.length}</strong> deals abiertos · <strong>${fmtMXN(totalAbiertoMXN)}</strong></p>
   <div class="callout" style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap">
@@ -2710,13 +2713,13 @@ function renderKamTab(kam,sectionId){
         ${arr.map(d=>{const c=kzCategoria(d);const usd=(d.moneda||'').toUpperCase()==='USD';return`<tr class="kz-row" data-url="${mxDealUrl(d)}" style="cursor:pointer"><td><input type="checkbox" class="kz-chk" data-id="${esc(d.id)}"${sel.has(d.id)?' checked':''} style="width:15px;height:15px;cursor:pointer"></td><td style="max-width:170px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis" title="${esc(d.trato)}">${esc(d.cuenta||'—')}<div class="legend">${esc(d.trato)}${kam?'':' · '+esc(kamShort(d.kam))}</div></td><td style="font-size:12px">${esc(d.producto||'—')}</td><td><span class="badge ${c==='cross'?'b-blue':'b-gray'}">${c==='cross'?'Cross':c==='upsell'?'Up':'Arriendo'}</span></td><td><span class="badge" style="background:${ETAPA_COLOR[d.etapa]||'#67718c'};color:#fff">${esc(mxEtapaCorta(d.etapa))}</span></td><td>${d.usuarios!=null?Math.round(d.usuarios).toLocaleString('en-US'):'—'}</td><td>${d.precio_usuario!=null?'$'+(+d.precio_usuario).toLocaleString('en-US',{maximumFractionDigits:2})+(usd?' USD':''):'—'}</td><td style="font-weight:500">${fmtUSD(kzMXN(d))}</td><td style="font-weight:500">${fmtUSD(kzUSD(d))}</td></tr>`;}).join('')}
       </tbody></table></div>
     </div>`;
-  }).join(''):`<p class="legend" style="margin-top:8px">Sin deals abiertos ${dealsProyFilter==='todo'?'':'de esta categoría '}para este KAM.</p>`}
+  }).join(''):`<p class="legend" style="margin-top:8px">Sin deals abiertos ${dealsProyFilter==='todo'?'':dealsProyFilter==='referido'?'referidos ':'de esta categoría '}para este KAM.</p>`}
   </div>`;
   $(sectionId).insertAdjacentHTML('beforeend',`<div class="card"><h3>Métricas de cierre <span class="legend" style="font-weight:400">· % de deals que terminan facturando y por qué se pierden</span></h3><div id="${sectionId}-cierre"></div></div>`);
   drawPipeKam(sectionId+'-pipe',kam);
   drawCierre(sectionId+'-cierre',kam);
   $(sectionId).insertAdjacentHTML('beforeend',`<div class="card"><h3>Deals perdidos <span class="legend" style="font-weight:400">· fecha en que pasaron a Cierre Perdido y razón de Zoho</span></h3><div id="${sectionId}-perdidos"></div></div>`);
-  drawPerdidos(sectionId+'-perdidos',DEALS_DATA.filter(esK),!kam);
+  drawPerdidos(sectionId+'-perdidos',DEALS_DATA.filter(d=>esK(d)&&!kzReferido(d)),!kam);
   $q('.kz-filtros').querySelectorAll('.toggle-chip').forEach(btn=>{btn.onclick=()=>{dealsProyFilter=btn.dataset.filtro;renderKamTab(kam,sectionId);};});
   // meta del Q: barra sólida = cross facturado en Zoho con mes de cierre en el Q; rayada = cross seleccionado abajo
   // deals facturados del Q de la meta (hoja Ventas 2026): los de cross que cuentan y, en gris, los que no
@@ -2792,7 +2795,7 @@ const KAM_COLOR={'Ra\u00fal Campos':'#185FA5','Dafne de la Rosa':'#0090cc','Karl
 function etapaNum(e){const m=/^(\d)\./.exec(e||'');return m?+m[1]:null;}
 function drawPipeKam(boxId,kam){
   const box=$(boxId);if(!box)return;
-  const ds=DEALS_DATA.filter(d=>(!kam||d.kam===kam)&&mxAbierto(d));
+  const ds=DEALS_DATA.filter(d=>(!kam||d.kam===kam)&&mxAbierto(d)&&!kzReferido(d));
   const kams=kam?[kam]:Object.keys(KAM_META);
   const B=PIPE_BUCKETS.map(([k,l,sub,f])=>{const arr=ds.filter(d=>{const n=etapaNum(d.etapa);return n!=null&&f(n);});
     return{k,l,sub,arr,mxn:arr.reduce((t,d)=>t+kzMXN(d),0),porKam:kams.map(K=>{const a=arr.filter(d=>d.kam===K);return{K,n:a.length,mxn:a.reduce((t,d)=>t+kzMXN(d),0)};})};});
@@ -3566,7 +3569,7 @@ function cierreStats(deals,st){
 function drawCierre(boxId,kam){
   const box=$(boxId);if(!box)return;
   const st=CIERRE_STATE[boxId]=CIERRE_STATE[boxId]||{periodo:'anio',tipo:'todo'};
-  const mine=cierreStats(DEALS_DATA.filter(d=>!kam||d.kam===kam),st),team=cierreStats(DEALS_DATA,st);
+  const propios=DEALS_DATA.filter(d=>!kzReferido(d));const mine=cierreStats(propios.filter(d=>!kam||d.kam===kam),st),team=cierreStats(propios,st);
   const pct=x=>x==null?'—':Math.round(x*100)+'%';
   const chip=(k,l)=>{const on=st.tipo===k;return`<button class="toggle-chip" data-tipo="${k}" style="background:${on?'#E6F1FB':'transparent'};color:${on?'#0C447C':'var(--color-text-secondary)'};border-color:${on?'#85B7EB':'var(--color-border-secondary)'}">${l}</button>`;};
   const tile=(v,l,sub)=>`<div class="stat3-it"><div class="stat3-v">${v}</div><div class="stat3-l">${l}</div>${sub?`<div class="legend" style="margin-top:2px">${sub}</div>`:''}</div>`;
