@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-02T16:37:48-06:00",
+  "generado": "2026-12-04T10:40:45-06:00",
   "fuente": "Zoho CRM · Deals",
   "propietario": "KAM México",
   "territorio": "México",
@@ -7103,7 +7103,7 @@
       "valor": 15350,
       "owner": "KAM México",
       "creado": "2026-11-25T17:05:50-06:00",
-      "modificado": "2026-11-26T11:04:23-06:00",
+      "modificado": "2026-12-04T10:03:48-06:00",
       "tipo": "Producto/Solución Nuevo (Cross Selling)",
       "mes_cierre": null,
       "moneda": "MXN",
@@ -7163,19 +7163,19 @@
       "fecha_facturando": null
     },
     {
-      "id": "3525045000688338045",
-      "trato": "COP - Office Max",
+      "id": "3525045000688338009",
+      "trato": "Optimizador - Office Max",
       "cuenta": "Office Max",
       "cuenta_id": "3525045000349800122",
       "kam": "Raúl Campos",
       "correo_kam": "rcampos@geovictoria.com",
       "etapa": "1. Trato Creado",
       "cerrado": false,
-      "producto": "Centro de Operaciones",
+      "producto": "Optimizador de Turnos",
       "valor": 8500,
       "owner": "KAM México",
-      "creado": "2026-11-25T12:29:08-06:00",
-      "modificado": "2026-11-25T12:31:08-06:00",
+      "creado": "2026-11-25T11:55:09-06:00",
+      "modificado": "2026-12-03T16:02:57-06:00",
       "tipo": "Producto/Solución Nuevo (Cross Selling)",
       "mes_cierre": null,
       "moneda": "MXN",
@@ -7199,7 +7199,7 @@
       "valor": 8500,
       "owner": "KAM México",
       "creado": "2026-11-25T12:05:05-06:00",
-      "modificado": "2026-11-25T12:27:23-06:00",
+      "modificado": "2026-12-03T16:02:55-06:00",
       "tipo": "Producto/Solución Nuevo (Cross Selling)",
       "mes_cierre": null,
       "moneda": "MXN",
@@ -7223,7 +7223,7 @@
       "valor": 8500,
       "owner": "KAM México",
       "creado": "2026-11-25T12:24:58-06:00",
-      "modificado": "2026-11-25T12:26:56-06:00",
+      "modificado": "2026-12-03T16:02:54-06:00",
       "tipo": "Producto/Solución Nuevo (Cross Selling)",
       "mes_cierre": null,
       "moneda": "MXN",
@@ -7235,19 +7235,19 @@
       "fecha_facturando": null
     },
     {
-      "id": "3525045000688338009",
-      "trato": "Optimizador - Office Max",
+      "id": "3525045000688338045",
+      "trato": "COP - Office Max",
       "cuenta": "Office Max",
       "cuenta_id": "3525045000349800122",
       "kam": "Raúl Campos",
       "correo_kam": "rcampos@geovictoria.com",
       "etapa": "1. Trato Creado",
       "cerrado": false,
-      "producto": "Optimizador de Turnos",
+      "producto": "Centro de Operaciones",
       "valor": 8500,
       "owner": "KAM México",
-      "creado": "2026-11-25T11:55:09-06:00",
-      "modificado": "2026-11-25T11:57:27-06:00",
+      "creado": "2026-11-25T12:29:08-06:00",
+      "modificado": "2026-12-03T16:02:52-06:00",
       "tipo": "Producto/Solución Nuevo (Cross Selling)",
       "mes_cierre": null,
       "moneda": "MXN",
@@ -7349,30 +7349,6 @@
       "moneda": "MXN",
       "usuarios": 1186,
       "precio_usuario": 2,
-      "razon_perdida": "",
-      "razon_perdida_otro": "",
-      "fecha_perdido": null,
-      "fecha_facturando": null
-    },
-    {
-      "id": "3525045000688228369",
-      "trato": "PEIBO",
-      "cuenta": "PEIBO",
-      "cuenta_id": "3525045000688228363",
-      "kam": "Raúl Campos",
-      "correo_kam": "",
-      "etapa": "1. Trato Creado",
-      "cerrado": false,
-      "producto": "Control de Asistencia",
-      "valor": 0,
-      "owner": "Karla Guerrero",
-      "creado": "2026-11-25T14:26:11-06:00",
-      "modificado": "2026-11-25T14:28:26-06:00",
-      "tipo": "Cliente Nuevo",
-      "mes_cierre": null,
-      "moneda": "MXN",
-      "usuarios": 270,
-      "precio_usuario": null,
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
@@ -7523,30 +7499,6 @@
       "fecha_facturando": null
     },
     {
-      "id": "3525045000644512040",
-      "trato": "Victoria Connect Aleatica",
-      "cuenta": "Grupo Aleática",
-      "cuenta_id": "3525045000135979256",
-      "kam": "Raúl Campos",
-      "correo_kam": "rcampos@geovictoria.com",
-      "etapa": "4. Propuesta Enviada / En Negociación",
-      "cerrado": false,
-      "producto": "Integraciones Victoria Connect",
-      "valor": 11360,
-      "owner": "KAM México",
-      "creado": "2026-07-17T15:43:05-06:00",
-      "modificado": "2026-11-06T14:41:57-06:00",
-      "tipo": "Producto/Solución Nuevo (Cross Selling)",
-      "mes_cierre": null,
-      "moneda": "MXN",
-      "usuarios": 1420,
-      "precio_usuario": 8,
-      "razon_perdida": "",
-      "razon_perdida_otro": "Retomar más adelante",
-      "fecha_perdido": null,
-      "fecha_facturando": null
-    },
-    {
       "id": "3525045000654308113",
       "trato": "Alertas Innova",
       "cuenta": "Innova Schools",
@@ -7559,7 +7511,7 @@
       "valor": 9120,
       "owner": "KAM México",
       "creado": "2026-08-19T11:14:18-06:00",
-      "modificado": "2026-12-02T16:02:05-06:00",
+      "modificado": "2026-12-03T08:02:22-06:00",
       "tipo": "Producto/Solución Nuevo (Cross Selling)",
       "mes_cierre": null,
       "moneda": "MXN",
@@ -7568,30 +7520,6 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": null
-    },
-    {
-      "id": "3525045000650412062",
-      "trato": "Up selling Innova",
-      "cuenta": "Innova Schools",
-      "cuenta_id": "3525045000188435082",
-      "kam": "Raúl Campos",
-      "correo_kam": "rcampos@geovictoria.com",
-      "etapa": "4. Propuesta Enviada / En Negociación",
-      "cerrado": false,
-      "producto": "Control de Asistencia",
-      "valor": 6321,
-      "owner": "KAM México",
-      "creado": "2026-08-06T10:59:49-06:00",
-      "modificado": "2026-12-02T16:02:03-06:00",
-      "tipo": "Crecimiento (Up Selling)",
-      "mes_cierre": null,
-      "moneda": "MXN",
-      "usuarios": 150,
-      "precio_usuario": 42.14,
-      "razon_perdida": "Cierre por Inactividad",
-      "razon_perdida_otro": "",
-      "fecha_perdido": "2026-11-04T06:01:00-06:00",
       "fecha_facturando": null
     },
     {
@@ -7655,7 +7583,7 @@
       "valor": 2250,
       "owner": "KAM México",
       "creado": "2026-10-26T14:07:12-06:00",
-      "modificado": "2026-12-02T16:02:02-06:00",
+      "modificado": "2026-12-03T08:02:20-06:00",
       "tipo": "Producto/Solución Nuevo (Cross Selling)",
       "mes_cierre": null,
       "moneda": "MXN",
@@ -7667,24 +7595,24 @@
       "fecha_facturando": null
     },
     {
-      "id": "3525045000684307317",
-      "trato": "RAM VI GROUP",
-      "cuenta": "VI GROUP MX",
-      "cuenta_id": "3525045000502956105",
+      "id": "3525045000688228369",
+      "trato": "PEIBO",
+      "cuenta": "PEIBO",
+      "cuenta_id": "3525045000688228363",
       "kam": "Raúl Campos",
-      "correo_kam": "rcampos@geovictoria.com",
+      "correo_kam": "",
       "etapa": "4. Propuesta Enviada / En Negociación",
       "cerrado": false,
-      "producto": "Reporte a Medida",
-      "valor": 1530,
-      "owner": "KAM México",
-      "creado": "2026-11-17T12:17:38-06:00",
-      "modificado": "2026-12-02T16:32:17-06:00",
-      "tipo": "Producto/Solución Nuevo (Cross Selling)",
+      "producto": "Control de Asistencia",
+      "valor": 33,
+      "owner": "Karla Guerrero",
+      "creado": "2026-11-25T14:26:11-06:00",
+      "modificado": "2026-12-02T16:44:14-06:00",
+      "tipo": "Cliente Nuevo",
       "mes_cierre": null,
       "moneda": "MXN",
-      "usuarios": 306,
-      "precio_usuario": 5,
+      "usuarios": 270,
+      "precio_usuario": null,
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
@@ -7907,6 +7835,54 @@
       "fecha_facturando": null
     },
     {
+      "id": "3525045000650412062",
+      "trato": "Up selling Innova",
+      "cuenta": "Innova Schools",
+      "cuenta_id": "3525045000188435082",
+      "kam": "Raúl Campos",
+      "correo_kam": "rcampos@geovictoria.com",
+      "etapa": "7. Implementando",
+      "cerrado": false,
+      "producto": "Control de Asistencia",
+      "valor": 6321,
+      "owner": "KAM México",
+      "creado": "2026-08-06T10:59:49-06:00",
+      "modificado": "2026-12-02T16:54:46-06:00",
+      "tipo": "Crecimiento (Up Selling)",
+      "mes_cierre": null,
+      "moneda": "MXN",
+      "usuarios": 150,
+      "precio_usuario": 42.14,
+      "razon_perdida": "Cierre por Inactividad",
+      "razon_perdida_otro": "",
+      "fecha_perdido": "2026-11-04T06:01:00-06:00",
+      "fecha_facturando": null
+    },
+    {
+      "id": "3525045000684307317",
+      "trato": "RAM VI GROUP",
+      "cuenta": "VI GROUP MX",
+      "cuenta_id": "3525045000502956105",
+      "kam": "Raúl Campos",
+      "correo_kam": "rcampos@geovictoria.com",
+      "etapa": "7. Implementando",
+      "cerrado": false,
+      "producto": "Reporte a Medida",
+      "valor": 1530,
+      "owner": "KAM México",
+      "creado": "2026-11-17T12:17:38-06:00",
+      "modificado": "2026-12-02T16:44:49-06:00",
+      "tipo": "Producto/Solución Nuevo (Cross Selling)",
+      "mes_cierre": null,
+      "moneda": "MXN",
+      "usuarios": 306,
+      "precio_usuario": 5,
+      "razon_perdida": "",
+      "razon_perdida_otro": "",
+      "fecha_perdido": null,
+      "fecha_facturando": null
+    },
+    {
       "id": "3525045000639910076",
       "trato": "Accesos internos Puebla",
       "cuenta": "Softys México",
@@ -7943,7 +7919,7 @@
       "valor": 400,
       "owner": "KAM México",
       "creado": "2026-08-19T11:12:19-06:00",
-      "modificado": "2026-11-26T13:13:45-06:00",
+      "modificado": "2026-12-03T12:55:37-06:00",
       "tipo": "Producto/Solución Nuevo (Cross Selling)",
       "mes_cierre": null,
       "moneda": "USD",
@@ -9875,6 +9851,30 @@
       "fecha_facturando": null
     },
     {
+      "id": "3525045000644512040",
+      "trato": "Victoria Connect Aleatica",
+      "cuenta": "Grupo Aleática",
+      "cuenta_id": "3525045000135979256",
+      "kam": "Raúl Campos",
+      "correo_kam": "rcampos@geovictoria.com",
+      "etapa": "Cierre Perdido",
+      "cerrado": true,
+      "producto": "Integraciones Victoria Connect",
+      "valor": 11360,
+      "owner": "KAM México",
+      "creado": "2026-07-17T15:43:05-06:00",
+      "modificado": "2026-12-03T06:01:22-06:00",
+      "tipo": "Producto/Solución Nuevo (Cross Selling)",
+      "mes_cierre": null,
+      "moneda": "MXN",
+      "usuarios": 1420,
+      "precio_usuario": 8,
+      "razon_perdida": "Cierre por Inactividad",
+      "razon_perdida_otro": "Retomar más adelante",
+      "fecha_perdido": "2026-12-03T06:01:00-06:00",
+      "fecha_facturando": null
+    },
+    {
       "id": "3525045000659812019",
       "trato": "Planif Int Julio",
       "cuenta": "Grupo JULIO - Asistencia",
@@ -9899,30 +9899,6 @@
       "fecha_facturando": null
     },
     {
-      "id": "3525045000490984216",
-      "trato": "BI DICIPA",
-      "cuenta": "dicipa",
-      "cuenta_id": "3525045000118304484",
-      "kam": "Raúl Campos",
-      "correo_kam": "rcampos@geovictoria.com",
-      "etapa": "Cierre Perdido",
-      "cerrado": true,
-      "producto": "Dashboard BI",
-      "valor": 10800,
-      "owner": "KAM México",
-      "creado": "2025-07-23T10:19:22-06:00",
-      "modificado": "2026-11-06T14:36:19-06:00",
-      "tipo": "Producto/Solución Nuevo (Cross Selling)",
-      "mes_cierre": null,
-      "moneda": "MXN",
-      "usuarios": 900,
-      "precio_usuario": 12,
-      "razon_perdida": "No están preparados / lo evaluarán más adelante",
-      "razon_perdida_otro": "",
-      "fecha_perdido": "2026-10-30T16:21:00-06:00",
-      "fecha_facturando": null
-    },
-    {
       "id": "3525045000419259092",
       "trato": "Dashbord BI - Grupo CB",
       "cuenta": "Grupo CB",
@@ -9944,6 +9920,30 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2025-04-16T16:00:00-06:00",
+      "fecha_facturando": null
+    },
+    {
+      "id": "3525045000490984216",
+      "trato": "BI DICIPA",
+      "cuenta": "dicipa",
+      "cuenta_id": "3525045000118304484",
+      "kam": "Raúl Campos",
+      "correo_kam": "rcampos@geovictoria.com",
+      "etapa": "Cierre Perdido",
+      "cerrado": true,
+      "producto": "Dashboard BI",
+      "valor": 10800,
+      "owner": "KAM México",
+      "creado": "2025-07-23T10:19:22-06:00",
+      "modificado": "2026-11-06T14:36:19-06:00",
+      "tipo": "Producto/Solución Nuevo (Cross Selling)",
+      "mes_cierre": null,
+      "moneda": "MXN",
+      "usuarios": 900,
+      "precio_usuario": 12,
+      "razon_perdida": "No están preparados / lo evaluarán más adelante",
+      "razon_perdida_otro": "",
+      "fecha_perdido": "2026-10-30T16:21:00-06:00",
       "fecha_facturando": null
     },
     {
@@ -12613,6 +12613,30 @@
       "fecha_facturando": null
     },
     {
+      "id": "3525045000690393920",
+      "trato": "Bell Fragances & Flavors (Planificador Inteligente)",
+      "cuenta": "Bell Fragances & Flavors",
+      "cuenta_id": "3525045000683334293",
+      "kam": "",
+      "correo_kam": "",
+      "etapa": "7. Implementando",
+      "cerrado": false,
+      "producto": "Planificador Inteligente",
+      "valor": 642,
+      "owner": "Alejandra Anzaldo",
+      "creado": "2026-12-02T13:13:34-06:00",
+      "modificado": "2026-12-03T17:07:13-06:00",
+      "tipo": "",
+      "mes_cierre": null,
+      "moneda": "MXN",
+      "usuarios": 107,
+      "precio_usuario": 6,
+      "razon_perdida": "",
+      "razon_perdida_otro": "",
+      "fecha_perdido": null,
+      "fecha_facturando": null
+    },
+    {
       "id": "3525045000685942511",
       "trato": "Birdman (Alertas)",
       "cuenta": "Birdman",
@@ -13549,6 +13573,102 @@
       "fecha_facturando": "2025-12-29T15:05:00-06:00"
     },
     {
+      "id": "3525045000691022927",
+      "trato": "Epiroc (Alertas)",
+      "cuenta": "Epiroc",
+      "cuenta_id": "3525045000628574151",
+      "kam": "",
+      "correo_kam": "",
+      "etapa": "7. Implementando",
+      "cerrado": false,
+      "producto": "Alertas",
+      "valor": 2687.04,
+      "owner": "Alejandra Anzaldo",
+      "creado": "2026-12-03T16:19:38-06:00",
+      "modificado": "2026-12-03T17:06:09-06:00",
+      "tipo": "",
+      "mes_cierre": null,
+      "moneda": "USD",
+      "usuarios": 622,
+      "precio_usuario": 4.32,
+      "razon_perdida": "",
+      "razon_perdida_otro": "",
+      "fecha_perdido": null,
+      "fecha_facturando": null
+    },
+    {
+      "id": "3525045000691224063",
+      "trato": "Epiroc (Integraciones Victoria Connect)",
+      "cuenta": "Epiroc",
+      "cuenta_id": "3525045000628574151",
+      "kam": "",
+      "correo_kam": "",
+      "etapa": "7. Implementando",
+      "cerrado": false,
+      "producto": "Integraciones Victoria Connect",
+      "valor": 895.68,
+      "owner": "Alejandra Anzaldo",
+      "creado": "2026-12-03T16:21:54-06:00",
+      "modificado": "2026-12-03T17:05:50-06:00",
+      "tipo": "",
+      "mes_cierre": null,
+      "moneda": "USD",
+      "usuarios": 622,
+      "precio_usuario": 1.44,
+      "razon_perdida": "",
+      "razon_perdida_otro": "",
+      "fecha_perdido": null,
+      "fecha_facturando": null
+    },
+    {
+      "id": "3525045000691022787",
+      "trato": "Epiroc (Módulo Vacaciones)",
+      "cuenta": "Epiroc",
+      "cuenta_id": "3525045000628574151",
+      "kam": "",
+      "correo_kam": "",
+      "etapa": "7. Implementando",
+      "cerrado": false,
+      "producto": "Módulo Vacaciones",
+      "valor": 2687.04,
+      "owner": "Alejandra Anzaldo",
+      "creado": "2026-12-03T16:15:41-06:00",
+      "modificado": "2026-12-03T17:06:29-06:00",
+      "tipo": "",
+      "mes_cierre": null,
+      "moneda": "USD",
+      "usuarios": 622,
+      "precio_usuario": 4.32,
+      "razon_perdida": "",
+      "razon_perdida_otro": "",
+      "fecha_perdido": null,
+      "fecha_facturando": null
+    },
+    {
+      "id": "3525045000691224225",
+      "trato": "Epiroc (Planificador Inteligente)",
+      "cuenta": "Epiroc",
+      "cuenta_id": "3525045000628574151",
+      "kam": "",
+      "correo_kam": "",
+      "etapa": "7. Implementando",
+      "cerrado": false,
+      "producto": "Planificador Inteligente",
+      "valor": 3358.8,
+      "owner": "Alejandra Anzaldo",
+      "creado": "2026-12-03T16:24:23-06:00",
+      "modificado": "2026-12-03T17:05:25-06:00",
+      "tipo": "",
+      "mes_cierre": null,
+      "moneda": "USD",
+      "usuarios": 622,
+      "precio_usuario": 5.4,
+      "razon_perdida": "",
+      "razon_perdida_otro": "",
+      "fecha_perdido": null,
+      "fecha_facturando": null
+    },
+    {
       "id": "3525045000687934154",
       "trato": "Farmacia Ortega (Vacaciones)",
       "cuenta": "Farmacia Ortega",
@@ -14315,6 +14435,30 @@
       "razon_perdida_otro": "",
       "fecha_perdido": null,
       "fecha_facturando": "2023-01-16T07:02:59-06:00"
+    },
+    {
+      "id": "3525045000690942632",
+      "trato": "MADISON AGENCY PARTNERS S.A. DE C.V. (Vacaciones)",
+      "cuenta": "MADISON AGENCY PARTNERS S.A. DE C.V.",
+      "cuenta_id": "3525045000682665834",
+      "kam": "",
+      "correo_kam": "",
+      "etapa": "7. Implementando",
+      "cerrado": false,
+      "producto": "Módulo Vacaciones",
+      "valor": 0,
+      "owner": "Karla Guerrero",
+      "creado": "2026-12-03T13:21:39-06:00",
+      "modificado": "2026-12-03T13:33:23-06:00",
+      "tipo": "",
+      "mes_cierre": null,
+      "moneda": "MXN",
+      "usuarios": 75,
+      "precio_usuario": 0,
+      "razon_perdida": "",
+      "razon_perdida_otro": "",
+      "fecha_perdido": null,
+      "fecha_facturando": null
     },
     {
       "id": "3525045000676343037",
@@ -15399,15 +15543,1049 @@
   ],
   "implementaciones": [
     {
-      "id": "3525045000689217297",
-      "nombre": "GOLORREY SA DE CV",
-      "cuenta": "JORGE GONZÁLEZ",
-      "cuenta_id": "3525045000684353184",
+      "id": "3525045000687897094",
+      "nombre": "Implementación NOVIBET (Asistencia)",
+      "cuenta": "NOVIBET",
+      "cuenta_id": "3525045000687897077",
       "etapa": "3. En Ejecución",
       "jp": "Luis Cervantes",
       "fecha_fin": null,
       "semaforo": "Verde",
-      "modificado": "2026-12-02T15:42:40-06:00"
+      "modificado": "2026-12-04T04:26:58-06:00"
+    },
+    {
+      "id": "3525045000687861578",
+      "nombre": "PRANSO ASISTENCIA",
+      "cuenta": "PRANSO SOLUCIONES",
+      "cuenta_id": "3525045000681840460",
+      "etapa": "3. En Ejecución",
+      "jp": "Luis Cervantes",
+      "fecha_fin": null,
+      "semaforo": "Verde",
+      "modificado": "2026-12-04T04:26:53-06:00"
+    },
+    {
+      "id": "3525045000682777091",
+      "nombre": "Romosa Tolúca",
+      "cuenta": "Romosa Toluca s de RL de CV",
+      "cuenta_id": "3525045000678740369",
+      "etapa": "4. a) En Marcha Blanca (con pendientes)",
+      "jp": "Luis Cervantes",
+      "fecha_fin": null,
+      "semaforo": "Verde",
+      "modificado": "2026-12-04T04:26:53-06:00"
+    },
+    {
+      "id": "3525045000682288242",
+      "nombre": "ROCH",
+      "cuenta": "ROCH",
+      "cuenta_id": "3525045000616641169",
+      "etapa": "4. a) En Marcha Blanca (con pendientes)",
+      "jp": "Luis Cervantes",
+      "fecha_fin": null,
+      "semaforo": "Verde",
+      "modificado": "2026-12-04T04:26:52-06:00"
+    },
+    {
+      "id": "3525045000685997406",
+      "nombre": "AUTMIX",
+      "cuenta": "Autmix",
+      "cuenta_id": "3525045000664793653",
+      "etapa": "3. En Ejecución",
+      "jp": "Karen González",
+      "fecha_fin": "2027-01-29",
+      "semaforo": "Verde",
+      "modificado": "2026-12-04T04:26:49-06:00"
+    },
+    {
+      "id": "3525045000679217137",
+      "nombre": "Implementación | SUNSHINE DELIVERS | Asistencia + Integración Buk",
+      "cuenta": "Sunshine Delivers",
+      "cuenta_id": "3525045000668118093",
+      "etapa": "3. En Ejecución",
+      "jp": "Rocío Suárez",
+      "fecha_fin": "2027-01-25",
+      "semaforo": "Verde",
+      "modificado": "2026-12-04T04:26:47-06:00"
+    },
+    {
+      "id": "3525045000667086288",
+      "nombre": "CERCA - CENTRO DE ENERGIA RENOVABLE Y CALIDAD AMBIENTAL",
+      "cuenta": "CERCA - CENTRO DE ENERGIA RENOVABLE Y CALIDAD AMBIENTAL",
+      "cuenta_id": "3525045000649620311",
+      "etapa": "4. a) En Marcha Blanca (con pendientes)",
+      "jp": "Luis Cervantes",
+      "fecha_fin": null,
+      "semaforo": "Verde",
+      "modificado": "2026-12-04T04:26:45-06:00"
+    },
+    {
+      "id": "3525045000684356637",
+      "nombre": "Implementacion MARZAM",
+      "cuenta": "Marzam",
+      "cuenta_id": "3525045000118274992",
+      "etapa": "3. En Ejecución",
+      "jp": "Egla Rivas",
+      "fecha_fin": "2027-01-11",
+      "semaforo": "Verde",
+      "modificado": "2026-12-04T04:26:44-06:00"
+    },
+    {
+      "id": "3525045000682262574",
+      "nombre": "PYMAF",
+      "cuenta": "PYMAF",
+      "cuenta_id": "3525045000633910449",
+      "etapa": "4. a) En Marcha Blanca (con pendientes)",
+      "jp": "Luis Cervantes",
+      "fecha_fin": null,
+      "semaforo": "Verde",
+      "modificado": "2026-12-04T04:26:44-06:00"
+    },
+    {
+      "id": "3525045000671277015",
+      "nombre": "Implementación | BUREAS| Asistencia",
+      "cuenta": "Berua Veritas",
+      "cuenta_id": "3525045000625553101",
+      "etapa": "3. En Ejecución",
+      "jp": "Rocío Suárez",
+      "fecha_fin": "2027-01-29",
+      "semaforo": "Verde",
+      "modificado": "2026-12-04T04:26:38-06:00"
+    },
+    {
+      "id": "3525045000653121190",
+      "nombre": "Implementación | SERVISEG | Asistencia+ Planificador Inteligente",
+      "cuenta": "SERVISEG (Seguridad)",
+      "cuenta_id": "3525045000642410276",
+      "etapa": "4. a) En Marcha Blanca (con pendientes)",
+      "jp": "Rocío Suárez",
+      "fecha_fin": "2026-11-27",
+      "semaforo": "Verde",
+      "modificado": "2026-12-04T04:26:37-06:00"
+    },
+    {
+      "id": "3525045000681866134",
+      "nombre": "Zapopan Escolar - Asistencia",
+      "cuenta": "Zapopan Escolar",
+      "cuenta_id": "3525045000677049004",
+      "etapa": "4. a) En Marcha Blanca (con pendientes)",
+      "jp": "Luis Cervantes",
+      "fecha_fin": null,
+      "semaforo": "Verde",
+      "modificado": "2026-12-04T04:26:36-06:00"
+    },
+    {
+      "id": "3525045000681852203",
+      "nombre": "La Dinastía",
+      "cuenta": "La Dinastía S de Rl de CV",
+      "cuenta_id": "3525045000672920288",
+      "etapa": "4. a) En Marcha Blanca (con pendientes)",
+      "jp": "Luis Cervantes",
+      "fecha_fin": null,
+      "semaforo": "Verde",
+      "modificado": "2026-12-04T04:26:33-06:00"
+    },
+    {
+      "id": "3525045000681820149",
+      "nombre": "Centro de Rehabilitación RIE",
+      "cuenta": "Centro de Rehabilitación RIE",
+      "cuenta_id": "3525045000672591418",
+      "etapa": "4. a) En Marcha Blanca (con pendientes)",
+      "jp": "Luis Cervantes",
+      "fecha_fin": null,
+      "semaforo": "Verde",
+      "modificado": "2026-12-04T04:26:32-06:00"
+    },
+    {
+      "id": "3525045000670462522",
+      "nombre": "Liliana Mendoza Angeles",
+      "cuenta": "Liliana Mendoza Angeles",
+      "cuenta_id": "3525045000668929159",
+      "etapa": "3. En Ejecución",
+      "jp": "Luis Cervantes",
+      "fecha_fin": null,
+      "semaforo": "Verde",
+      "modificado": "2026-12-04T04:26:28-06:00"
+    },
+    {
+      "id": "3525045000660541105",
+      "nombre": "Sicop Asistencia Equipo",
+      "cuenta": "SICOP",
+      "cuenta_id": "3525045000647219629",
+      "etapa": "4. a) En Marcha Blanca (con pendientes)",
+      "jp": "Egla Rivas",
+      "fecha_fin": "2026-12-04",
+      "semaforo": "Verde",
+      "modificado": "2026-12-04T04:26:28-06:00"
+    },
+    {
+      "id": "3525045000651752612",
+      "nombre": "Asistencia, Integración, vacaciones y permisos - IAMSA",
+      "cuenta": "IAMSA",
+      "cuenta_id": "3525045000602058423",
+      "etapa": "4. a) En Marcha Blanca (con pendientes)",
+      "jp": "Ximena Quintero",
+      "fecha_fin": "2027-01-08",
+      "semaforo": "Verde",
+      "modificado": "2026-12-04T04:26:24-06:00"
+    },
+    {
+      "id": "3525045000668008906",
+      "nombre": "Terminal Logistics implementacion",
+      "cuenta": "Términal Logistics",
+      "cuenta_id": "3525045000297122001",
+      "etapa": "3. En Ejecución",
+      "jp": "Egla Rivas",
+      "fecha_fin": "2026-12-22",
+      "semaforo": "Verde",
+      "modificado": "2026-12-04T04:26:23-06:00"
+    },
+    {
+      "id": "3525045000669502504",
+      "nombre": "Sucarheza - Asistencia, vacaciones, biometricos, app",
+      "cuenta": "DISTRIBUIDORA SUCAHERZA SA DE CV",
+      "cuenta_id": "3525045000627573323",
+      "etapa": "3. En Ejecución",
+      "jp": "Egla Rivas",
+      "fecha_fin": "2026-12-28",
+      "semaforo": "Verde",
+      "modificado": "2026-12-04T04:26:18-06:00"
+    },
+    {
+      "id": "3525045000670572009",
+      "nombre": "Implementación | PIGSA | Asistencia",
+      "cuenta": "PIGSA",
+      "cuenta_id": "3525045000653101267",
+      "etapa": "4. a) En Marcha Blanca (con pendientes)",
+      "jp": "Rocío Suárez",
+      "fecha_fin": "2027-01-12",
+      "semaforo": "Verde",
+      "modificado": "2026-12-04T04:26:13-06:00"
+    },
+    {
+      "id": "3525045000670516043",
+      "nombre": "PQ SIDESA - ASISTENCIA/PERMISOS Y VACACIONES/PLANIFICADOR/COMEDOR/ APP SUP",
+      "cuenta": "PQ CORPORATION",
+      "cuenta_id": "3525045000629322699",
+      "etapa": "3. En Ejecución",
+      "jp": "Egla Rivas",
+      "fecha_fin": "2026-12-18",
+      "semaforo": "Verde",
+      "modificado": "2026-12-04T04:26:10-06:00"
+    },
+    {
+      "id": "3525045000670429093",
+      "nombre": "EDIFICA ARLE",
+      "cuenta": "EDIFICA ARLE",
+      "cuenta_id": "3525045000666610145",
+      "etapa": "4. a) En Marcha Blanca (con pendientes)",
+      "jp": "Luis Cervantes",
+      "fecha_fin": null,
+      "semaforo": "Verde",
+      "modificado": "2026-12-04T04:26:10-06:00"
+    },
+    {
+      "id": "3525045000678112079",
+      "nombre": "Implementación Lubricantes Fuchs",
+      "cuenta": "Lubricantes Fuchs",
+      "cuenta_id": "3525045000653007084",
+      "etapa": "3. En Ejecución",
+      "jp": "Egla Rivas",
+      "fecha_fin": "2026-12-31",
+      "semaforo": "Verde",
+      "modificado": "2026-12-04T04:26:07-06:00"
+    },
+    {
+      "id": "3525045000678034457",
+      "nombre": "Implementación | PRECISION VEHICLE | Asistencia + WF Vacaciones + WF Permisos",
+      "cuenta": "Precision Vehicle Logistics de México",
+      "cuenta_id": "3525045000672861200",
+      "etapa": "3. En Ejecución",
+      "jp": "Rocío Suárez",
+      "fecha_fin": "2027-03-19",
+      "semaforo": "Verde",
+      "modificado": "2026-12-04T04:26:05-06:00"
+    },
+    {
+      "id": "3525045000676343044",
+      "nombre": "Implementación | MEJORAMIENTO DE SUELOS MENARD MEXICO| Asistencia+ WF Vacaciones + WF Permisos",
+      "cuenta": "MEJORAMIENTO DE SUELOS MENARD MEXICO",
+      "cuenta_id": "3525045000669488110",
+      "etapa": "3. En Ejecución",
+      "jp": "Rocío Suárez",
+      "fecha_fin": "2027-02-26",
+      "semaforo": "Verde",
+      "modificado": "2026-12-04T04:26:02-06:00"
+    },
+    {
+      "id": "3525045000671912155",
+      "nombre": "Implementación | VINDE DINAMICA EMPRESARIAL | Asistencia + WF Vacaciones + WF Permisos",
+      "cuenta": "VINDE DINAMICA EMPRESARIAL S DE RL",
+      "cuenta_id": "3525045000659754080",
+      "etapa": "3. En Ejecución",
+      "jp": "Rocío Suárez",
+      "fecha_fin": "2027-02-26",
+      "semaforo": "Verde",
+      "modificado": "2026-12-04T04:26:00-06:00"
+    },
+    {
+      "id": "3525045000649526066",
+      "nombre": "Implementación Profina (Sicoss)",
+      "cuenta": "Profina",
+      "cuenta_id": "3525045000641620017",
+      "etapa": "4. a) En Marcha Blanca (con pendientes)",
+      "jp": "Ximena Quintero",
+      "fecha_fin": "2026-11-18",
+      "semaforo": "Verde",
+      "modificado": "2026-12-04T04:26:00-06:00"
+    },
+    {
+      "id": "3525045000666144001",
+      "nombre": "Implementación | GRUPO DALSI | Asistencia",
+      "cuenta": "Grupo Dalsi",
+      "cuenta_id": "3525045000661691058",
+      "etapa": "Detenida",
+      "jp": "Rocío Suárez",
+      "fecha_fin": "2026-12-29",
+      "semaforo": "Verde",
+      "modificado": "2026-12-04T04:25:54-06:00"
+    },
+    {
+      "id": "3525045000679547203",
+      "nombre": "Implementación | CARESTREAM | Asistencia",
+      "cuenta": "CARESTREAM",
+      "cuenta_id": "3525045000630204344",
+      "etapa": "3. En Ejecución",
+      "jp": "Rocío Suárez",
+      "fecha_fin": "2027-02-09",
+      "semaforo": "Verde",
+      "modificado": "2026-12-04T04:25:48-06:00"
+    },
+    {
+      "id": "3525045000666616572",
+      "nombre": "Implementación | TEVA MÉXICO | Asistencia+ WF Vacaciones + Permisos + Accesos + SSO",
+      "cuenta": "Teva Mexico",
+      "cuenta_id": "3525045000634119041",
+      "etapa": "3. En Ejecución",
+      "jp": "Rocío Suárez",
+      "fecha_fin": "2027-02-04",
+      "semaforo": "Verde",
+      "modificado": "2026-12-04T04:25:45-06:00"
+    },
+    {
+      "id": "3525045000631926028",
+      "nombre": "Accesos,asistencia, permisos y vacaciones Netafim",
+      "cuenta": "NETAFIM",
+      "cuenta_id": "3525045000010332421",
+      "etapa": "4. a) En Marcha Blanca (con pendientes)",
+      "jp": "Ximena Quintero",
+      "fecha_fin": "2026-12-02",
+      "semaforo": "Verde",
+      "modificado": "2026-12-04T04:25:42-06:00"
+    },
+    {
+      "id": "3525045000666594086",
+      "nombre": "APP y WA Kosmos",
+      "cuenta": "Corporativo Kosmos",
+      "cuenta_id": "3525045000094546230",
+      "etapa": "4. a) En Marcha Blanca (con pendientes)",
+      "jp": "Egla Rivas",
+      "fecha_fin": "2026-12-30",
+      "semaforo": "Verde",
+      "modificado": "2026-12-04T04:25:25-06:00"
+    },
+    {
+      "id": "3525045000674491385",
+      "nombre": "Merici - Asistencia",
+      "cuenta": "MERICI",
+      "cuenta_id": "3525045000674491198",
+      "etapa": "3. En Ejecución",
+      "jp": "Luis Cervantes",
+      "fecha_fin": null,
+      "semaforo": "Verde",
+      "modificado": "2026-12-04T04:25:20-06:00"
+    },
+    {
+      "id": "3525045000673916311",
+      "nombre": "PACKMASTER SYSTEMS",
+      "cuenta": "Packmaster Systems",
+      "cuenta_id": "3525045000660101549",
+      "etapa": "4. a) En Marcha Blanca (con pendientes)",
+      "jp": "Luis Cervantes",
+      "fecha_fin": null,
+      "semaforo": "Verde",
+      "modificado": "2026-12-04T04:25:19-06:00"
+    },
+    {
+      "id": "3525045000684353172",
+      "nombre": "Implementación | PHARDERMA | Asistencia + WF Vacaciones + WF Permisos",
+      "cuenta": "Pharderma",
+      "cuenta_id": "3525045000576839450",
+      "etapa": "2. En Planificación",
+      "jp": "Rocío Suárez",
+      "fecha_fin": "2027-03-01",
+      "semaforo": "Verde",
+      "modificado": "2026-12-04T04:25:11-06:00"
+    },
+    {
+      "id": "3525045000679150385",
+      "nombre": "Implementacion Rayere",
+      "cuenta": "Farmacéuticos Rayere",
+      "cuenta_id": "3525045000674530014",
+      "etapa": "3. En Ejecución",
+      "jp": "Ximena Quintero",
+      "fecha_fin": "2027-01-12",
+      "semaforo": "Verde",
+      "modificado": "2026-12-04T04:25:10-06:00"
+    },
+    {
+      "id": "3525045000667485658",
+      "nombre": "Implementación | CORROCON GDL| Asistencia+ WF Vacaciones + WF Permisos + Planificador Inteligente",
+      "cuenta": "Corrocon",
+      "cuenta_id": "3525045000659202629",
+      "etapa": "4. a) En Marcha Blanca (con pendientes)",
+      "jp": "Rocío Suárez",
+      "fecha_fin": "2026-12-09",
+      "semaforo": "Verde",
+      "modificado": "2026-12-04T04:25:04-06:00"
+    },
+    {
+      "id": "3525045000683350507",
+      "nombre": "Prothesika",
+      "cuenta": "Prothesika",
+      "cuenta_id": "3525045000676853936",
+      "etapa": "4. a) En Marcha Blanca (con pendientes)",
+      "jp": "Luis Cervantes",
+      "fecha_fin": null,
+      "semaforo": "Verde",
+      "modificado": "2026-12-04T04:24:55-06:00"
+    },
+    {
+      "id": "3525045000679195454",
+      "nombre": "STROKKUR",
+      "cuenta": "Strokkur de México",
+      "cuenta_id": "3525045000676870182",
+      "etapa": "4. a) En Marcha Blanca (con pendientes)",
+      "jp": "Luis Cervantes",
+      "fecha_fin": null,
+      "semaforo": "Verde",
+      "modificado": "2026-12-04T04:24:52-06:00"
+    },
+    {
+      "id": "3525045000678163445",
+      "nombre": "ASISTENCIA - EMBOBINADOS RTG",
+      "cuenta": "Embobinados RTG",
+      "cuenta_id": "3525045000661355382",
+      "etapa": "4. a) En Marcha Blanca (con pendientes)",
+      "jp": "Luis Cervantes",
+      "fecha_fin": null,
+      "semaforo": "Verde",
+      "modificado": "2026-12-04T04:24:35-06:00"
+    },
+    {
+      "id": "3525045000682804247",
+      "nombre": "Implementación | DISAN | Asistencia + WF Vacaciones + WF Permisos",
+      "cuenta": "Disan",
+      "cuenta_id": "3525045000635884135",
+      "etapa": "3. En Ejecución",
+      "jp": "Rocío Suárez",
+      "fecha_fin": "2027-03-30",
+      "semaforo": "Verde",
+      "modificado": "2026-12-04T04:24:33-06:00"
+    },
+    {
+      "id": "3525045000668601356",
+      "nombre": "CENTRO DE RECICLAJE BAJA TEC",
+      "cuenta": "CENTRO DE RECICLAJE BAJA TEC MEXICO",
+      "cuenta_id": "3525045000629903007",
+      "etapa": "4. a) En Marcha Blanca (con pendientes)",
+      "jp": "Luis Cervantes",
+      "fecha_fin": null,
+      "semaforo": "Verde",
+      "modificado": "2026-12-04T04:24:29-06:00"
+    },
+    {
+      "id": "3525045000681866089",
+      "nombre": "Implementación | SAN FELIPE ESCOLAR | Asistencia",
+      "cuenta": "San Felipe Escolar",
+      "cuenta_id": "3525045000656218114",
+      "etapa": "3. En Ejecución",
+      "jp": "Rocío Suárez",
+      "fecha_fin": "2027-03-12",
+      "semaforo": "Verde",
+      "modificado": "2026-12-04T04:24:26-06:00"
+    },
+    {
+      "id": "3525045000649031511",
+      "nombre": "Trafalgar sicoss",
+      "cuenta": "TRAFALGAR",
+      "cuenta_id": "3525045000634837015",
+      "etapa": "3. En Ejecución",
+      "jp": "Egla Rivas",
+      "fecha_fin": "2026-10-02",
+      "semaforo": "Verde",
+      "modificado": "2026-12-04T04:24:24-06:00"
+    },
+    {
+      "id": "3525045000679547221",
+      "nombre": "Implementación | CARESTREAM INTERNACIONAL | Asistencia",
+      "cuenta": "CARESTREAM INTERNACIONAL",
+      "cuenta_id": "3525045000637601153",
+      "etapa": "3. En Ejecución",
+      "jp": "Rocío Suárez",
+      "fecha_fin": "2027-02-02",
+      "semaforo": "Verde",
+      "modificado": "2026-12-04T04:24:23-06:00"
+    },
+    {
+      "id": "3525045000683271021",
+      "nombre": "Asesores Multinacionales",
+      "cuenta": "Asesores Multinacionales SLI",
+      "cuenta_id": "3525045000673842457",
+      "etapa": "4. a) En Marcha Blanca (con pendientes)",
+      "jp": "Luis Cervantes",
+      "fecha_fin": null,
+      "semaforo": "Verde",
+      "modificado": "2026-12-04T04:24:19-06:00"
+    },
+    {
+      "id": "3525045000669463068",
+      "nombre": "Asistencia - app - biométricos",
+      "cuenta": "Distribuidora Mariscos Bahía Kino, S.A. de C.V.",
+      "cuenta_id": "3525045000664574094",
+      "etapa": "3. En Ejecución",
+      "jp": "Egla Rivas",
+      "fecha_fin": "2026-12-04",
+      "semaforo": "Verde",
+      "modificado": "2026-12-04T04:24:14-06:00"
+    },
+    {
+      "id": "3525045000660516308",
+      "nombre": "Industrias DCBS",
+      "cuenta": "Industrias DCBS",
+      "cuenta_id": "3525045000644858138",
+      "etapa": "4. b) En Marcha Blanca (sin pendientes)",
+      "jp": "Egla Rivas",
+      "fecha_fin": "2026-11-09",
+      "semaforo": "Verde",
+      "modificado": "2026-12-04T04:24:10-06:00"
+    },
+    {
+      "id": "3525045000683228051",
+      "nombre": "El mirador de chapultepec",
+      "cuenta": "Recruiter",
+      "cuenta_id": "3525045000678091042",
+      "etapa": "3. En Ejecución",
+      "jp": "Luis Cervantes",
+      "fecha_fin": null,
+      "semaforo": "Verde",
+      "modificado": "2026-12-04T04:24:06-06:00"
+    },
+    {
+      "id": "3525045000682783336",
+      "nombre": "GRUPO AISEN",
+      "cuenta": "AISEN",
+      "cuenta_id": "3525045000672920081",
+      "etapa": "3. En Ejecución",
+      "jp": "Luis Cervantes",
+      "fecha_fin": null,
+      "semaforo": "Verde",
+      "modificado": "2026-12-04T04:24:03-06:00"
+    },
+    {
+      "id": "3525045000648621238",
+      "nombre": "CT AMÉRICA LATINA",
+      "cuenta": "CT AMERICA LATINA",
+      "cuenta_id": "3525045000641985007",
+      "etapa": "4. a) En Marcha Blanca (con pendientes)",
+      "jp": "Luis Cervantes",
+      "fecha_fin": null,
+      "semaforo": "Verde",
+      "modificado": "2026-12-04T04:24:03-06:00"
+    },
+    {
+      "id": "3525045000676988026",
+      "nombre": "EIA CONSTRUCCIONES",
+      "cuenta": "EIA CONTRUCCIONES",
+      "cuenta_id": "3525045000664574077",
+      "etapa": "3. En Ejecución",
+      "jp": "Egla Rivas",
+      "fecha_fin": "2026-12-28",
+      "semaforo": "Verde",
+      "modificado": "2026-12-04T04:24:02-06:00"
+    },
+    {
+      "id": "3525045000688240051",
+      "nombre": "IMPLEMENTACIÓN GRUPO VENAT",
+      "cuenta": "GRUPO VENAT",
+      "cuenta_id": "3525045000675403136",
+      "etapa": "3. En Ejecución",
+      "jp": "Luis Cervantes",
+      "fecha_fin": null,
+      "semaforo": "Verde",
+      "modificado": "2026-12-04T04:24:00-06:00"
+    },
+    {
+      "id": "3525045000682262487",
+      "nombre": "Implementacion | COLORERIAS | Asistencia",
+      "cuenta": "Colorerias SA de CV",
+      "cuenta_id": "3525045000645829047",
+      "etapa": "3. En Ejecución",
+      "jp": "Rocío Suárez",
+      "fecha_fin": "2027-03-10",
+      "semaforo": "Verde",
+      "modificado": "2026-12-04T04:23:59-06:00"
+    },
+    {
+      "id": "3525045000677446821",
+      "nombre": "LearningLab",
+      "cuenta": "LEARNING LAB",
+      "cuenta_id": "3525045000661710158",
+      "etapa": "4. a) En Marcha Blanca (con pendientes)",
+      "jp": "Luis Cervantes",
+      "fecha_fin": null,
+      "semaforo": "Verde",
+      "modificado": "2026-12-04T04:23:59-06:00"
+    },
+    {
+      "id": "3525045000676899766",
+      "nombre": "MS Comercializadora e Importadora",
+      "cuenta": "MS COMERCIALIZADORA E IMPORTADORA",
+      "cuenta_id": "3525045000672390408",
+      "etapa": "3. En Ejecución",
+      "jp": "Egla Rivas",
+      "fecha_fin": "2026-12-31",
+      "semaforo": "Verde",
+      "modificado": "2026-12-04T04:23:58-06:00"
+    },
+    {
+      "id": "3525045000667080125",
+      "nombre": "Implementación | AGAVE DESARROLLOS | Asistencia+ WF Vacaciones + BI",
+      "cuenta": "Agave Desarrollos",
+      "cuenta_id": "3525045000589982025",
+      "etapa": "3. En Ejecución",
+      "jp": "Rocío Suárez",
+      "fecha_fin": "2026-12-17",
+      "semaforo": "Verde",
+      "modificado": "2026-12-04T04:23:58-06:00"
+    },
+    {
+      "id": "3525045000667974109",
+      "nombre": "VENTAS ACUARIO",
+      "cuenta": "Ventas Acuario",
+      "cuenta_id": "3525045000659788861",
+      "etapa": "4. a) En Marcha Blanca (con pendientes)",
+      "jp": "Luis Cervantes",
+      "fecha_fin": null,
+      "semaforo": "Verde",
+      "modificado": "2026-12-04T04:23:55-06:00"
+    },
+    {
+      "id": "3525045000676911116",
+      "nombre": "CDR de Coatzacoalcos",
+      "cuenta": "CDR de Coatzacoalcos",
+      "cuenta_id": "3525045000669488208",
+      "etapa": "4. a) En Marcha Blanca (con pendientes)",
+      "jp": "Luis Cervantes",
+      "fecha_fin": null,
+      "semaforo": "Verde",
+      "modificado": "2026-12-04T04:23:47-06:00"
+    },
+    {
+      "id": "3525045000624117266",
+      "nombre": "ROKKINA",
+      "cuenta": "ROKKINA",
+      "cuenta_id": "3525045000612121530",
+      "etapa": "Detenida",
+      "jp": "Rocío Suárez",
+      "fecha_fin": null,
+      "semaforo": "Verde",
+      "modificado": "2026-12-04T04:23:25-06:00"
+    },
+    {
+      "id": "3525045000634002110",
+      "nombre": "Implementación J&T EXPRESS METROPOLITANA",
+      "cuenta": "J&T EXPRESS",
+      "cuenta_id": "3525045000260992026",
+      "etapa": "4. a) En Marcha Blanca (con pendientes)",
+      "jp": "Ximena Quintero",
+      "fecha_fin": "2026-09-18",
+      "semaforo": "Verde",
+      "modificado": "2026-12-04T04:23:14-06:00"
+    },
+    {
+      "id": "3525045000631887143",
+      "nombre": "Pastos y Jardines Landscape",
+      "cuenta": "Pastos y Jardines Landscape",
+      "cuenta_id": "3525045000627032188",
+      "etapa": "4. a) En Marcha Blanca (con pendientes)",
+      "jp": "Luis Cervantes",
+      "fecha_fin": null,
+      "semaforo": "Verde",
+      "modificado": "2026-12-04T04:23:10-06:00"
+    },
+    {
+      "id": "3525045000673909041",
+      "nombre": "vacaciones Entia",
+      "cuenta": "ENTIA DE MEXICO SA DE CV",
+      "cuenta_id": "3525045000630418441",
+      "etapa": "Detenida",
+      "jp": "Egla Rivas",
+      "fecha_fin": "2027-01-12",
+      "semaforo": "Verde",
+      "modificado": "2026-12-04T04:23:05-06:00"
+    },
+    {
+      "id": "3525045000617371111",
+      "nombre": "TRANSPORTES RUGA - ASISTENCIA + VACACIONES",
+      "cuenta": "Transportes Ruga",
+      "cuenta_id": "3525045000578056486",
+      "etapa": "4. a) En Marcha Blanca (con pendientes)",
+      "jp": "Ximena Quintero",
+      "fecha_fin": "2026-07-29",
+      "semaforo": "Verde",
+      "modificado": "2026-12-04T04:22:47-06:00"
+    },
+    {
+      "id": "3525045000629762182",
+      "nombre": "Implementación | PENHEALTH | Asistencia",
+      "cuenta": "PENHEALTH",
+      "cuenta_id": "3525045000526296256",
+      "etapa": "4. a) En Marcha Blanca (con pendientes)",
+      "jp": "Rocío Suárez",
+      "fecha_fin": "2026-09-24",
+      "semaforo": "Verde",
+      "modificado": "2026-12-04T04:22:42-06:00"
+    },
+    {
+      "id": "3525045000647586571",
+      "nombre": "Implementación Asistencia SEICSA - GRUPO MO",
+      "cuenta": "SEICSA",
+      "cuenta_id": "3525045000053667600",
+      "etapa": "4. a) En Marcha Blanca (con pendientes)",
+      "jp": "Ximena Quintero",
+      "fecha_fin": "2027-01-05",
+      "semaforo": "Verde",
+      "modificado": "2026-12-04T04:22:41-06:00"
+    },
+    {
+      "id": "3525045000623054652",
+      "nombre": "WALLGROW - ASISTENCIA",
+      "cuenta": "WALLGROW",
+      "cuenta_id": "3525045000614159505",
+      "etapa": "Detenida",
+      "jp": "Luis Cervantes",
+      "fecha_fin": null,
+      "semaforo": "Verde",
+      "modificado": "2026-12-04T04:22:28-06:00"
+    },
+    {
+      "id": "3525045000636114035",
+      "nombre": "Implementacion Dicka",
+      "cuenta": "DICKA LOGISTICS",
+      "cuenta_id": "3525045000545668197",
+      "etapa": "4. a) En Marcha Blanca (con pendientes)",
+      "jp": "Ximena Quintero",
+      "fecha_fin": "2026-10-27",
+      "semaforo": "Verde",
+      "modificado": "2026-12-04T04:21:39-06:00"
+    },
+    {
+      "id": "3525045000641549109",
+      "nombre": "Soluciones en Mantenimiento Industrial MAQUI",
+      "cuenta": "Soluciones en Mantenimiento Industrial MAQUI",
+      "cuenta_id": "3525045000631372239",
+      "etapa": "4. a) En Marcha Blanca (con pendientes)",
+      "jp": "Luis Cervantes",
+      "fecha_fin": null,
+      "semaforo": "Verde",
+      "modificado": "2026-12-04T04:21:38-06:00"
+    },
+    {
+      "id": "3525045000630185119",
+      "nombre": "Implementación | DIVYA | Asistencia+ WF Vacaciones",
+      "cuenta": "DIVYA",
+      "cuenta_id": "3525045000625764077",
+      "etapa": "4. a) En Marcha Blanca (con pendientes)",
+      "jp": "Rocío Suárez",
+      "fecha_fin": "2026-10-19",
+      "semaforo": "Verde",
+      "modificado": "2026-12-04T04:21:23-06:00"
+    },
+    {
+      "id": "3525045000641282258",
+      "nombre": "CONSTRUCTORADEBASCULAS",
+      "cuenta": "CONSTRUCTORA DE BASCULAS",
+      "cuenta_id": "3525045000618029667",
+      "etapa": "4. a) En Marcha Blanca (con pendientes)",
+      "jp": "Luis Cervantes",
+      "fecha_fin": null,
+      "semaforo": "Verde",
+      "modificado": "2026-12-04T04:21:17-06:00"
+    },
+    {
+      "id": "3525045000639367007",
+      "nombre": "Xander Asistencia y Vacaciones",
+      "cuenta": "XANDER",
+      "cuenta_id": "3525045000636647300",
+      "etapa": "4. a) En Marcha Blanca (con pendientes)",
+      "jp": "Luis Cervantes",
+      "fecha_fin": null,
+      "semaforo": "Verde",
+      "modificado": "2026-12-04T04:21:14-06:00"
+    },
+    {
+      "id": "3525045000640254064",
+      "nombre": "ARBOS",
+      "cuenta": "Arbos",
+      "cuenta_id": "3525045000636267094",
+      "etapa": "4. a) En Marcha Blanca (con pendientes)",
+      "jp": "Luis Cervantes",
+      "fecha_fin": null,
+      "semaforo": "Verde",
+      "modificado": "2026-12-04T04:21:06-06:00"
+    },
+    {
+      "id": "3525045000616728342",
+      "nombre": "Almacenadora AlSur",
+      "cuenta": "Almacenadora Sur SA de CV",
+      "cuenta_id": "3525045000417780328",
+      "etapa": "4. a) En Marcha Blanca (con pendientes)",
+      "jp": "Ximena Quintero",
+      "fecha_fin": "2026-07-24",
+      "semaforo": "Verde",
+      "modificado": "2026-12-04T04:18:54-06:00"
+    },
+    {
+      "id": "3525045000616665532",
+      "nombre": "Implementación J&T EXPRESS JALISCO",
+      "cuenta": "J&T EXPRESS",
+      "cuenta_id": "3525045000260992026",
+      "etapa": "4. a) En Marcha Blanca (con pendientes)",
+      "jp": "Ximena Quintero",
+      "fecha_fin": "2026-07-01",
+      "semaforo": "Verde",
+      "modificado": "2026-12-04T04:18:38-06:00"
+    },
+    {
+      "id": "3525045000685709023",
+      "nombre": "YELTE-REIMPLEMENTACIÓN DE ASISTENCIA",
+      "cuenta": "Big Smart",
+      "cuenta_id": "3525045000290684093",
+      "etapa": "3. En Ejecución",
+      "jp": "Luis Cervantes",
+      "fecha_fin": "2027-02-26",
+      "semaforo": "Verde",
+      "modificado": "2026-12-04T04:04:30-06:00"
+    },
+    {
+      "id": "3525045000685709016",
+      "nombre": "App Equipos (Migración)",
+      "cuenta": "JUGUETRON LEGO",
+      "cuenta_id": "3525045000272607068",
+      "etapa": "3. En Ejecución",
+      "jp": "Egla Rivas",
+      "fecha_fin": "2027-03-24",
+      "semaforo": "Verde",
+      "modificado": "2026-12-04T04:04:28-06:00"
+    },
+    {
+      "id": "3525045000609743775",
+      "nombre": "Accesos internos Softys",
+      "cuenta": "Softys México",
+      "cuenta_id": "3525045000244055039",
+      "etapa": "4. b) En Marcha Blanca (sin pendientes)",
+      "jp": "Daniel Peña",
+      "fecha_fin": "2026-07-03",
+      "semaforo": "Verde",
+      "modificado": "2026-12-04T04:03:53-06:00"
+    },
+    {
+      "id": "3525045000648874281",
+      "nombre": "Migración Modulo de Vacaciones COMEX",
+      "cuenta": "COMEX MEXICALI",
+      "cuenta_id": "3525045000235830314",
+      "etapa": "4. b) En Marcha Blanca (sin pendientes)",
+      "jp": "Egla Rivas",
+      "fecha_fin": "2026-09-30",
+      "semaforo": "Verde",
+      "modificado": "2026-12-04T04:02:32-06:00"
+    },
+    {
+      "id": "3525045000691022196",
+      "nombre": "Auto tanque de mexico - Asistencia",
+      "cuenta": "AUTO TANQUES DE MEXICO",
+      "cuenta_id": "3525045000690262260",
+      "etapa": "3. En Ejecución",
+      "jp": "Luis Cervantes",
+      "fecha_fin": null,
+      "semaforo": "Verde",
+      "modificado": "2026-12-03T15:37:57-06:00"
+    },
+    {
+      "id": "3525045000691066018",
+      "nombre": "Codemun",
+      "cuenta": "CODEMUN",
+      "cuenta_id": "3525045000674170070",
+      "etapa": "0. Sin Asignar",
+      "jp": "",
+      "fecha_fin": null,
+      "semaforo": "",
+      "modificado": "2026-12-03T14:25:08-06:00"
+    },
+    {
+      "id": "3525045000690942640",
+      "nombre": "MADISON AGENCY",
+      "cuenta": "MADISON AGENCY PARTNERS S.A. DE C.V.",
+      "cuenta_id": "3525045000682665834",
+      "etapa": "0. Sin Asignar",
+      "jp": "",
+      "fecha_fin": null,
+      "semaforo": "",
+      "modificado": "2026-12-03T13:38:24-06:00"
+    },
+    {
+      "id": "3525045000690942501",
+      "nombre": "GND PROPERTIES",
+      "cuenta": "GND PROPERTIES",
+      "cuenta_id": "3525045000690942403",
+      "etapa": "0. Sin Asignar",
+      "jp": "",
+      "fecha_fin": null,
+      "semaforo": "",
+      "modificado": "2026-12-03T12:56:42-06:00"
+    },
+    {
+      "id": "3525045000690942495",
+      "nombre": "HI LA ISLA",
+      "cuenta": "Operadora HI La Isla",
+      "cuenta_id": "3525045000660524591",
+      "etapa": "0. Sin Asignar",
+      "jp": "",
+      "fecha_fin": null,
+      "semaforo": "",
+      "modificado": "2026-12-03T12:48:29-06:00"
+    },
+    {
+      "id": "3525045000688402121",
+      "nombre": "Implementacion SLYRSA",
+      "cuenta": "SLYRSA",
+      "cuenta_id": "3525045000660585218",
+      "etapa": "3. En Ejecución",
+      "jp": "Ximena Quintero",
+      "fecha_fin": "2027-02-02",
+      "semaforo": "Verde",
+      "modificado": "2026-12-03T12:18:55-06:00"
+    },
+    {
+      "id": "3525045000691022096",
+      "nombre": "Bell - Asistencia y planificador",
+      "cuenta": "Bell Fragances & Flavors",
+      "cuenta_id": "3525045000683334293",
+      "etapa": "1. En Traspaso",
+      "jp": "Rocío Suárez",
+      "fecha_fin": null,
+      "semaforo": "Verde",
+      "modificado": "2026-12-03T12:17:14-06:00"
+    },
+    {
+      "id": "3525045000690207390",
+      "nombre": "Implementacion Transmaquila",
+      "cuenta": "TransMaquila Matamoros",
+      "cuenta_id": "3525045000670635106",
+      "etapa": "1. En Traspaso",
+      "jp": "Egla Rivas",
+      "fecha_fin": null,
+      "semaforo": "Verde",
+      "modificado": "2026-12-03T12:03:53-06:00"
+    },
+    {
+      "id": "3525045000690389070",
+      "nombre": "ASISTENCIA - CI-3 RESERVA",
+      "cuenta": "CI-3 RESERVA",
+      "cuenta_id": "3525045000684468413",
+      "etapa": "4. a) En Marcha Blanca (con pendientes)",
+      "jp": "Luis Cervantes",
+      "fecha_fin": null,
+      "semaforo": "Verde",
+      "modificado": "2026-12-03T11:41:08-06:00"
+    },
+    {
+      "id": "3525045000690255039",
+      "nombre": "Asistencia - Acceso - Biométrico",
+      "cuenta": "Al Aire",
+      "cuenta_id": "3525045000681857528",
+      "etapa": "2. En Planificación",
+      "jp": "Egla Rivas",
+      "fecha_fin": null,
+      "semaforo": "Verde",
+      "modificado": "2026-12-03T11:35:02-06:00"
+    },
+    {
+      "id": "3525045000691027071",
+      "nombre": "IMP EPIROC MÉXICO ASISTENCIA",
+      "cuenta": "Epiroc",
+      "cuenta_id": "3525045000628574151",
+      "etapa": "0. Sin Asignar",
+      "jp": "",
+      "fecha_fin": null,
+      "semaforo": "",
+      "modificado": "2026-12-03T11:04:41-06:00"
+    },
+    {
+      "id": "3525045000688396338",
+      "nombre": "HASHING NEJI MÉXICO",
+      "cuenta": "HASHING NEJI MÉXICO",
+      "cuenta_id": "3525045000688396323",
+      "etapa": "3. En Ejecución",
+      "jp": "Luis Cervantes",
+      "fecha_fin": null,
+      "semaforo": "Verde",
+      "modificado": "2026-12-03T10:56:15-06:00"
+    },
+    {
+      "id": "3525045000690256029",
+      "nombre": "Implementacion GlobalLogic (visma)",
+      "cuenta": "GlobalLogic Mexico",
+      "cuenta_id": "3525045000682620905",
+      "etapa": "1. En Traspaso",
+      "jp": "Egla Rivas",
+      "fecha_fin": null,
+      "semaforo": "Verde",
+      "modificado": "2026-12-03T10:01:07-06:00"
+    },
+    {
+      "id": "3525045000679871043",
+      "nombre": "Kepler - Asistencia - Integración - Vacaciones - Permisos - Acceso Falso",
+      "cuenta": "KLEPER Constructora",
+      "cuenta_id": "3525045000648820001",
+      "etapa": "3. En Ejecución",
+      "jp": "Ximena Quintero",
+      "fecha_fin": "2027-02-03",
+      "semaforo": "Verde",
+      "modificado": "2026-12-03T09:31:39-06:00"
+    },
+    {
+      "id": "3525045000691010032",
+      "nombre": "JLL - Asistencia - APP - Biometricos - WhatsApp",
+      "cuenta": "JLL Jones Lang LaSalle Incorporated",
+      "cuenta_id": "3525045000124350083",
+      "etapa": "0. Sin Asignar",
+      "jp": "",
+      "fecha_fin": null,
+      "semaforo": "",
+      "modificado": "2026-12-03T09:01:59-06:00"
+    },
+    {
+      "id": "3525045000691010007",
+      "nombre": "Forjadores - Asistencia - App - Biometrico",
+      "cuenta": "Banco Forjadores",
+      "cuenta_id": "3525045000657824196",
+      "etapa": "0. Sin Asignar",
+      "jp": "",
+      "fecha_fin": null,
+      "semaforo": "",
+      "modificado": "2026-12-03T08:46:19-06:00"
     },
     {
       "id": "3525045000689341075",
@@ -15418,7 +16596,51 @@
       "jp": "Luis Cervantes",
       "fecha_fin": null,
       "semaforo": "Verde",
-      "modificado": "2026-12-02T15:35:33-06:00"
+      "modificado": "2026-12-03T06:52:44-06:00"
+    },
+    {
+      "id": "3525045000690262411",
+      "nombre": "RMSH",
+      "cuenta": "RMSH",
+      "cuenta_id": "3525045000690262125",
+      "etapa": "3. En Ejecución",
+      "jp": "Luis Cervantes",
+      "fecha_fin": null,
+      "semaforo": "Verde",
+      "modificado": "2026-12-03T06:31:01-06:00"
+    },
+    {
+      "id": "3525045000690210760",
+      "nombre": "COMEXUS",
+      "cuenta": "COMEXUS MX",
+      "cuenta_id": "3525045000688266438",
+      "etapa": "3. En Ejecución",
+      "jp": "Luis Cervantes",
+      "fecha_fin": null,
+      "semaforo": "Verde",
+      "modificado": "2026-12-03T06:16:16-06:00"
+    },
+    {
+      "id": "3525045000690608273",
+      "nombre": "GTS",
+      "cuenta": "GTS MX",
+      "cuenta_id": "3525045000689761269",
+      "etapa": "3. En Ejecución",
+      "jp": "Luis Cervantes",
+      "fecha_fin": null,
+      "semaforo": "Verde",
+      "modificado": "2026-12-02T23:27:01-06:00"
+    },
+    {
+      "id": "3525045000689217297",
+      "nombre": "GOLORREY SA DE CV",
+      "cuenta": "JORGE GONZÁLEZ",
+      "cuenta_id": "3525045000684353184",
+      "etapa": "3. En Ejecución",
+      "jp": "Luis Cervantes",
+      "fecha_fin": null,
+      "semaforo": "Verde",
+      "modificado": "2026-12-02T15:42:40-06:00"
     },
     {
       "id": "3525045000689128069",
@@ -15432,28 +16654,6 @@
       "modificado": "2026-12-02T15:26:24-06:00"
     },
     {
-      "id": "3525045000690608273",
-      "nombre": "GTS",
-      "cuenta": "GTS MX",
-      "cuenta_id": "3525045000689761269",
-      "etapa": "3. En Ejecución",
-      "jp": "Luis Cervantes",
-      "fecha_fin": null,
-      "semaforo": "Verde",
-      "modificado": "2026-12-02T15:12:33-06:00"
-    },
-    {
-      "id": "3525045000690210760",
-      "nombre": "COMEXUS",
-      "cuenta": "COMEXUS MX",
-      "cuenta_id": "3525045000688266438",
-      "etapa": "3. En Ejecución",
-      "jp": "Luis Cervantes",
-      "fecha_fin": null,
-      "semaforo": "Verde",
-      "modificado": "2026-12-02T15:12:27-06:00"
-    },
-    {
       "id": "3525045000682772298",
       "nombre": "Implementación Fresyssinet",
       "cuenta": "Freyssinet",
@@ -15463,61 +16663,6 @@
       "fecha_fin": "2027-02-17",
       "semaforo": "Verde",
       "modificado": "2026-12-02T14:55:57-06:00"
-    },
-    {
-      "id": "3525045000690389070",
-      "nombre": "ASISTENCIA - CI-3 RESERVA",
-      "cuenta": "CI-3 RESERVA",
-      "cuenta_id": "3525045000684468413",
-      "etapa": "3. En Ejecución",
-      "jp": "Luis Cervantes",
-      "fecha_fin": null,
-      "semaforo": "Verde",
-      "modificado": "2026-12-02T13:55:21-06:00"
-    },
-    {
-      "id": "3525045000684356637",
-      "nombre": "Implementacion MARZAM",
-      "cuenta": "Marzam",
-      "cuenta_id": "3525045000118274992",
-      "etapa": "3. En Ejecución",
-      "jp": "Egla Rivas",
-      "fecha_fin": "2027-01-11",
-      "semaforo": "Verde",
-      "modificado": "2026-12-02T13:53:06-06:00"
-    },
-    {
-      "id": "3525045000690205816",
-      "nombre": "OPERADORA HI LA ISLA",
-      "cuenta": "Operadora HI La Isla",
-      "cuenta_id": "3525045000660524591",
-      "etapa": "0. Sin Asignar",
-      "jp": "",
-      "fecha_fin": null,
-      "semaforo": "",
-      "modificado": "2026-12-02T13:44:25-06:00"
-    },
-    {
-      "id": "3525045000690207390",
-      "nombre": "Implementacion Transmaquila",
-      "cuenta": "TransMaquila Matamoros",
-      "cuenta_id": "3525045000670635106",
-      "etapa": "0. Sin Asignar",
-      "jp": "",
-      "fecha_fin": null,
-      "semaforo": "",
-      "modificado": "2026-12-02T13:32:36-06:00"
-    },
-    {
-      "id": "3525045000685997406",
-      "nombre": "AUTMIX",
-      "cuenta": "Autmix",
-      "cuenta_id": "3525045000664793653",
-      "etapa": "3. En Ejecución",
-      "jp": "Karen González",
-      "fecha_fin": "2027-01-29",
-      "semaforo": "Verde",
-      "modificado": "2026-12-02T12:38:51-06:00"
     },
     {
       "id": "3525045000690255159",
@@ -15531,50 +16676,6 @@
       "modificado": "2026-12-02T11:34:03-06:00"
     },
     {
-      "id": "3525045000685709023",
-      "nombre": "YELTE-REIMPLEMENTACIÓN DE ASISTENCIA",
-      "cuenta": "Big Smart",
-      "cuenta_id": "3525045000290684093",
-      "etapa": "3. En Ejecución",
-      "jp": "Luis Cervantes",
-      "fecha_fin": "2027-02-26",
-      "semaforo": "Verde",
-      "modificado": "2026-12-02T11:28:26-06:00"
-    },
-    {
-      "id": "3525045000690256029",
-      "nombre": "Implementacion GlobalLogic (visma)",
-      "cuenta": "GlobalLogic Mexico",
-      "cuenta_id": "3525045000682620905",
-      "etapa": "1. En Traspaso",
-      "jp": "Egla Rivas",
-      "fecha_fin": null,
-      "semaforo": "Verde",
-      "modificado": "2026-12-02T11:15:42-06:00"
-    },
-    {
-      "id": "3525045000690255039",
-      "nombre": "Asistencia - Acceso - Biométrico",
-      "cuenta": "Al Aire",
-      "cuenta_id": "3525045000681857528",
-      "etapa": "1. En Traspaso",
-      "jp": "Egla Rivas",
-      "fecha_fin": null,
-      "semaforo": "Verde",
-      "modificado": "2026-12-02T11:09:05-06:00"
-    },
-    {
-      "id": "3525045000683350507",
-      "nombre": "Prothesika",
-      "cuenta": "Prothesika",
-      "cuenta_id": "3525045000676853936",
-      "etapa": "4. a) En Marcha Blanca (con pendientes)",
-      "jp": "Luis Cervantes",
-      "fecha_fin": null,
-      "semaforo": "Verde",
-      "modificado": "2026-12-02T10:46:19-06:00"
-    },
-    {
       "id": "3525045000689886053",
       "nombre": "SAN GERARDO/PETROMAYAB",
       "cuenta": "San Gerardo",
@@ -15584,853 +16685,6 @@
       "fecha_fin": null,
       "semaforo": "Verde",
       "modificado": "2026-12-02T10:45:10-06:00"
-    },
-    {
-      "id": "3525045000676988026",
-      "nombre": "EIA CONSTRUCCIONES",
-      "cuenta": "EIA CONTRUCCIONES",
-      "cuenta_id": "3525045000664574077",
-      "etapa": "3. En Ejecución",
-      "jp": "Egla Rivas",
-      "fecha_fin": "2026-12-28",
-      "semaforo": "Verde",
-      "modificado": "2026-12-02T10:28:06-06:00"
-    },
-    {
-      "id": "3525045000687861578",
-      "nombre": "PRANSO ASISTENCIA",
-      "cuenta": "PRANSO SOLUCIONES",
-      "cuenta_id": "3525045000681840460",
-      "etapa": "3. En Ejecución",
-      "jp": "Luis Cervantes",
-      "fecha_fin": null,
-      "semaforo": "Verde",
-      "modificado": "2026-12-02T09:03:14-06:00"
-    },
-    {
-      "id": "3525045000687897094",
-      "nombre": "Implementación NOVIBET (Asistencia)",
-      "cuenta": "NOVIBET",
-      "cuenta_id": "3525045000687897077",
-      "etapa": "3. En Ejecución",
-      "jp": "Luis Cervantes",
-      "fecha_fin": null,
-      "semaforo": "Verde",
-      "modificado": "2026-12-02T09:00:22-06:00"
-    },
-    {
-      "id": "3525045000683271021",
-      "nombre": "Asesores Multinacionales",
-      "cuenta": "Asesores Multinacionales SLI",
-      "cuenta_id": "3525045000673842457",
-      "etapa": "4. a) En Marcha Blanca (con pendientes)",
-      "jp": "Luis Cervantes",
-      "fecha_fin": null,
-      "semaforo": "Verde",
-      "modificado": "2026-12-02T08:57:42-06:00"
-    },
-    {
-      "id": "3525045000676899766",
-      "nombre": "MS Comercializadora e Importadora",
-      "cuenta": "MS COMERCIALIZADORA E IMPORTADORA",
-      "cuenta_id": "3525045000672390408",
-      "etapa": "3. En Ejecución",
-      "jp": "Egla Rivas",
-      "fecha_fin": "2026-12-31",
-      "semaforo": "Verde",
-      "modificado": "2026-12-02T04:27:25-06:00"
-    },
-    {
-      "id": "3525045000688240051",
-      "nombre": "IMPLEMENTACIÓN GRUPO VENAT",
-      "cuenta": "GRUPO VENAT",
-      "cuenta_id": "3525045000675403136",
-      "etapa": "3. En Ejecución",
-      "jp": "Luis Cervantes",
-      "fecha_fin": null,
-      "semaforo": "Verde",
-      "modificado": "2026-12-02T04:27:24-06:00"
-    },
-    {
-      "id": "3525045000682262487",
-      "nombre": "Implementacion | COLORERIAS | Asistencia",
-      "cuenta": "Colorerias SA de CV",
-      "cuenta_id": "3525045000645829047",
-      "etapa": "3. En Ejecución",
-      "jp": "Rocío Suárez",
-      "fecha_fin": "2027-03-10",
-      "semaforo": "Verde",
-      "modificado": "2026-12-02T04:27:19-06:00"
-    },
-    {
-      "id": "3525045000676911116",
-      "nombre": "CDR de Coatzacoalcos",
-      "cuenta": "CDR de Coatzacoalcos",
-      "cuenta_id": "3525045000669488208",
-      "etapa": "4. a) En Marcha Blanca (con pendientes)",
-      "jp": "Luis Cervantes",
-      "fecha_fin": null,
-      "semaforo": "Verde",
-      "modificado": "2026-12-02T04:27:18-06:00"
-    },
-    {
-      "id": "3525045000667086288",
-      "nombre": "CERCA - CENTRO DE ENERGIA RENOVABLE Y CALIDAD AMBIENTAL",
-      "cuenta": "CERCA - CENTRO DE ENERGIA RENOVABLE Y CALIDAD AMBIENTAL",
-      "cuenta_id": "3525045000649620311",
-      "etapa": "4. a) En Marcha Blanca (con pendientes)",
-      "jp": "Luis Cervantes",
-      "fecha_fin": null,
-      "semaforo": "Verde",
-      "modificado": "2026-12-02T04:27:03-06:00"
-    },
-    {
-      "id": "3525045000682777091",
-      "nombre": "Romosa Tolúca",
-      "cuenta": "Romosa Toluca s de RL de CV",
-      "cuenta_id": "3525045000678740369",
-      "etapa": "4. a) En Marcha Blanca (con pendientes)",
-      "jp": "Luis Cervantes",
-      "fecha_fin": null,
-      "semaforo": "Verde",
-      "modificado": "2026-12-02T04:27:00-06:00"
-    },
-    {
-      "id": "3525045000682288242",
-      "nombre": "ROCH",
-      "cuenta": "ROCH",
-      "cuenta_id": "3525045000616641169",
-      "etapa": "4. a) En Marcha Blanca (con pendientes)",
-      "jp": "Luis Cervantes",
-      "fecha_fin": null,
-      "semaforo": "Verde",
-      "modificado": "2026-12-02T04:26:58-06:00"
-    },
-    {
-      "id": "3525045000679217137",
-      "nombre": "Implementación | SUNSHINE DELIVERS | Asistencia + Integración Buk",
-      "cuenta": "Sunshine Delivers",
-      "cuenta_id": "3525045000668118093",
-      "etapa": "3. En Ejecución",
-      "jp": "Rocío Suárez",
-      "fecha_fin": "2027-01-25",
-      "semaforo": "Verde",
-      "modificado": "2026-12-02T04:26:53-06:00"
-    },
-    {
-      "id": "3525045000671277015",
-      "nombre": "Implementación | BUREAS| Asistencia",
-      "cuenta": "Berua Veritas",
-      "cuenta_id": "3525045000625553101",
-      "etapa": "3. En Ejecución",
-      "jp": "Rocío Suárez",
-      "fecha_fin": "2027-01-29",
-      "semaforo": "Verde",
-      "modificado": "2026-12-02T04:26:53-06:00"
-    },
-    {
-      "id": "3525045000653121190",
-      "nombre": "Implementación | SERVISEG | Asistencia+ Planificador Inteligente",
-      "cuenta": "SERVISEG (Seguridad)",
-      "cuenta_id": "3525045000642410276",
-      "etapa": "4. a) En Marcha Blanca (con pendientes)",
-      "jp": "Rocío Suárez",
-      "fecha_fin": "2026-11-27",
-      "semaforo": "Verde",
-      "modificado": "2026-12-02T04:26:53-06:00"
-    },
-    {
-      "id": "3525045000682262574",
-      "nombre": "PYMAF",
-      "cuenta": "PYMAF",
-      "cuenta_id": "3525045000633910449",
-      "etapa": "4. a) En Marcha Blanca (con pendientes)",
-      "jp": "Luis Cervantes",
-      "fecha_fin": null,
-      "semaforo": "Verde",
-      "modificado": "2026-12-02T04:26:50-06:00"
-    },
-    {
-      "id": "3525045000670462522",
-      "nombre": "Liliana Mendoza Angeles",
-      "cuenta": "Liliana Mendoza Angeles",
-      "cuenta_id": "3525045000668929159",
-      "etapa": "3. En Ejecución",
-      "jp": "Luis Cervantes",
-      "fecha_fin": null,
-      "semaforo": "Verde",
-      "modificado": "2026-12-02T04:26:44-06:00"
-    },
-    {
-      "id": "3525045000681866134",
-      "nombre": "Zapopan Escolar - Asistencia",
-      "cuenta": "Zapopan Escolar",
-      "cuenta_id": "3525045000677049004",
-      "etapa": "4. a) En Marcha Blanca (con pendientes)",
-      "jp": "Luis Cervantes",
-      "fecha_fin": null,
-      "semaforo": "Verde",
-      "modificado": "2026-12-02T04:26:41-06:00"
-    },
-    {
-      "id": "3525045000681852203",
-      "nombre": "La Dinastía",
-      "cuenta": "La Dinastía S de Rl de CV",
-      "cuenta_id": "3525045000672920288",
-      "etapa": "4. a) En Marcha Blanca (con pendientes)",
-      "jp": "Luis Cervantes",
-      "fecha_fin": null,
-      "semaforo": "Verde",
-      "modificado": "2026-12-02T04:26:39-06:00"
-    },
-    {
-      "id": "3525045000668008906",
-      "nombre": "Terminal Logistics implementacion",
-      "cuenta": "Términal Logistics",
-      "cuenta_id": "3525045000297122001",
-      "etapa": "3. En Ejecución",
-      "jp": "Egla Rivas",
-      "fecha_fin": "2026-12-22",
-      "semaforo": "Verde",
-      "modificado": "2026-12-02T04:26:39-06:00"
-    },
-    {
-      "id": "3525045000681820149",
-      "nombre": "Centro de Rehabilitación RIE",
-      "cuenta": "Centro de Rehabilitación RIE",
-      "cuenta_id": "3525045000672591418",
-      "etapa": "4. a) En Marcha Blanca (con pendientes)",
-      "jp": "Luis Cervantes",
-      "fecha_fin": null,
-      "semaforo": "Verde",
-      "modificado": "2026-12-02T04:26:37-06:00"
-    },
-    {
-      "id": "3525045000660541105",
-      "nombre": "Sicop Asistencia Equipo",
-      "cuenta": "SICOP",
-      "cuenta_id": "3525045000647219629",
-      "etapa": "4. a) En Marcha Blanca (con pendientes)",
-      "jp": "Egla Rivas",
-      "fecha_fin": "2026-12-04",
-      "semaforo": "Verde",
-      "modificado": "2026-12-02T04:26:37-06:00"
-    },
-    {
-      "id": "3525045000669502504",
-      "nombre": "Sucarheza - Asistencia, vacaciones, biometricos, app",
-      "cuenta": "DISTRIBUIDORA SUCAHERZA SA DE CV",
-      "cuenta_id": "3525045000627573323",
-      "etapa": "3. En Ejecución",
-      "jp": "Egla Rivas",
-      "fecha_fin": "2026-12-28",
-      "semaforo": "Verde",
-      "modificado": "2026-12-02T04:26:33-06:00"
-    },
-    {
-      "id": "3525045000651752612",
-      "nombre": "Asistencia, Integración, vacaciones y permisos - IAMSA",
-      "cuenta": "IAMSA",
-      "cuenta_id": "3525045000602058423",
-      "etapa": "4. a) En Marcha Blanca (con pendientes)",
-      "jp": "Ximena Quintero",
-      "fecha_fin": "2027-01-08",
-      "semaforo": "Verde",
-      "modificado": "2026-12-02T04:26:32-06:00"
-    },
-    {
-      "id": "3525045000670572009",
-      "nombre": "Implementación | PIGSA | Asistencia",
-      "cuenta": "PIGSA",
-      "cuenta_id": "3525045000653101267",
-      "etapa": "4. a) En Marcha Blanca (con pendientes)",
-      "jp": "Rocío Suárez",
-      "fecha_fin": "2027-01-12",
-      "semaforo": "Verde",
-      "modificado": "2026-12-02T04:26:27-06:00"
-    },
-    {
-      "id": "3525045000670429093",
-      "nombre": "EDIFICA ARLE",
-      "cuenta": "EDIFICA ARLE",
-      "cuenta_id": "3525045000666610145",
-      "etapa": "4. a) En Marcha Blanca (con pendientes)",
-      "jp": "Luis Cervantes",
-      "fecha_fin": null,
-      "semaforo": "Verde",
-      "modificado": "2026-12-02T04:26:25-06:00"
-    },
-    {
-      "id": "3525045000670516043",
-      "nombre": "PQ SIDESA - ASISTENCIA/PERMISOS Y VACACIONES/PLANIFICADOR/COMEDOR/ APP SUP",
-      "cuenta": "PQ CORPORATION",
-      "cuenta_id": "3525045000629322699",
-      "etapa": "3. En Ejecución",
-      "jp": "Egla Rivas",
-      "fecha_fin": "2026-12-18",
-      "semaforo": "Verde",
-      "modificado": "2026-12-02T04:26:24-06:00"
-    },
-    {
-      "id": "3525045000649526066",
-      "nombre": "Implementación Profina (Sicoss)",
-      "cuenta": "Profina",
-      "cuenta_id": "3525045000641620017",
-      "etapa": "4. a) En Marcha Blanca (con pendientes)",
-      "jp": "Ximena Quintero",
-      "fecha_fin": "2026-11-18",
-      "semaforo": "Verde",
-      "modificado": "2026-12-02T04:26:19-06:00"
-    },
-    {
-      "id": "3525045000678112079",
-      "nombre": "Implementación Lubricantes Fuchs",
-      "cuenta": "Lubricantes Fuchs",
-      "cuenta_id": "3525045000653007084",
-      "etapa": "3. En Ejecución",
-      "jp": "Egla Rivas",
-      "fecha_fin": "2026-12-31",
-      "semaforo": "Verde",
-      "modificado": "2026-12-02T04:26:15-06:00"
-    },
-    {
-      "id": "3525045000678034457",
-      "nombre": "Implementación | PRECISION VEHICLE | Asistencia + WF Vacaciones + WF Permisos",
-      "cuenta": "Precision Vehicle Logistics de México",
-      "cuenta_id": "3525045000672861200",
-      "etapa": "3. En Ejecución",
-      "jp": "Rocío Suárez",
-      "fecha_fin": "2027-03-19",
-      "semaforo": "Verde",
-      "modificado": "2026-12-02T04:26:11-06:00"
-    },
-    {
-      "id": "3525045000671912155",
-      "nombre": "Implementación | VINDE DINAMICA EMPRESARIAL | Asistencia + WF Vacaciones + WF Permisos",
-      "cuenta": "VINDE DINAMICA EMPRESARIAL S DE RL",
-      "cuenta_id": "3525045000659754080",
-      "etapa": "3. En Ejecución",
-      "jp": "Rocío Suárez",
-      "fecha_fin": "2027-02-26",
-      "semaforo": "Verde",
-      "modificado": "2026-12-02T04:26:11-06:00"
-    },
-    {
-      "id": "3525045000666144001",
-      "nombre": "Implementación | GRUPO DALSI | Asistencia",
-      "cuenta": "Grupo Dalsi",
-      "cuenta_id": "3525045000661691058",
-      "etapa": "Detenida",
-      "jp": "Rocío Suárez",
-      "fecha_fin": "2026-12-29",
-      "semaforo": "Verde",
-      "modificado": "2026-12-02T04:26:11-06:00"
-    },
-    {
-      "id": "3525045000676343044",
-      "nombre": "Implementación | MEJORAMIENTO DE SUELOS MENARD MEXICO| Asistencia+ WF Vacaciones + WF Permisos",
-      "cuenta": "MEJORAMIENTO DE SUELOS MENARD MEXICO",
-      "cuenta_id": "3525045000669488110",
-      "etapa": "3. En Ejecución",
-      "jp": "Rocío Suárez",
-      "fecha_fin": "2027-02-26",
-      "semaforo": "Verde",
-      "modificado": "2026-12-02T04:26:09-06:00"
-    },
-    {
-      "id": "3525045000666616572",
-      "nombre": "Implementación | TEVA MÉXICO | Asistencia+ WF Vacaciones + Permisos + Accesos + SSO",
-      "cuenta": "Teva Mexico",
-      "cuenta_id": "3525045000634119041",
-      "etapa": "3. En Ejecución",
-      "jp": "Rocío Suárez",
-      "fecha_fin": "2027-02-04",
-      "semaforo": "Verde",
-      "modificado": "2026-12-02T04:25:59-06:00"
-    },
-    {
-      "id": "3525045000679547203",
-      "nombre": "Implementación | CARESTREAM | Asistencia",
-      "cuenta": "CARESTREAM",
-      "cuenta_id": "3525045000630204344",
-      "etapa": "3. En Ejecución",
-      "jp": "Rocío Suárez",
-      "fecha_fin": "2027-02-09",
-      "semaforo": "Verde",
-      "modificado": "2026-12-02T04:25:57-06:00"
-    },
-    {
-      "id": "3525045000666594086",
-      "nombre": "APP y WA Kosmos",
-      "cuenta": "Corporativo Kosmos",
-      "cuenta_id": "3525045000094546230",
-      "etapa": "4. a) En Marcha Blanca (con pendientes)",
-      "jp": "Egla Rivas",
-      "fecha_fin": "2026-12-30",
-      "semaforo": "Verde",
-      "modificado": "2026-12-02T04:25:49-06:00"
-    },
-    {
-      "id": "3525045000674491385",
-      "nombre": "Merici - Asistencia",
-      "cuenta": "MERICI",
-      "cuenta_id": "3525045000674491198",
-      "etapa": "3. En Ejecución",
-      "jp": "Luis Cervantes",
-      "fecha_fin": null,
-      "semaforo": "Verde",
-      "modificado": "2026-12-02T04:25:42-06:00"
-    },
-    {
-      "id": "3525045000673916311",
-      "nombre": "PACKMASTER SYSTEMS",
-      "cuenta": "Packmaster Systems",
-      "cuenta_id": "3525045000660101549",
-      "etapa": "4. a) En Marcha Blanca (con pendientes)",
-      "jp": "Luis Cervantes",
-      "fecha_fin": null,
-      "semaforo": "Verde",
-      "modificado": "2026-12-02T04:25:40-06:00"
-    },
-    {
-      "id": "3525045000669295198",
-      "nombre": "Bukal",
-      "cuenta": "BUKAL",
-      "cuenta_id": "3525045000667573186",
-      "etapa": "4. a) En Marcha Blanca (con pendientes)",
-      "jp": "Luis Cervantes",
-      "fecha_fin": null,
-      "semaforo": "Verde",
-      "modificado": "2026-12-02T04:25:13-06:00"
-    },
-    {
-      "id": "3525045000667485658",
-      "nombre": "Implementación | CORROCON GDL| Asistencia+ WF Vacaciones + WF Permisos + Planificador Inteligente",
-      "cuenta": "Corrocon",
-      "cuenta_id": "3525045000659202629",
-      "etapa": "4. a) En Marcha Blanca (con pendientes)",
-      "jp": "Rocío Suárez",
-      "fecha_fin": "2026-12-09",
-      "semaforo": "Verde",
-      "modificado": "2026-12-02T04:25:12-06:00"
-    },
-    {
-      "id": "3525045000684353172",
-      "nombre": "Implementación | PHARDERMA | Asistencia + WF Vacaciones + WF Permisos",
-      "cuenta": "Pharderma",
-      "cuenta_id": "3525045000576839450",
-      "etapa": "2. En Planificación",
-      "jp": "Rocío Suárez",
-      "fecha_fin": "2027-03-01",
-      "semaforo": "Verde",
-      "modificado": "2026-12-02T04:25:07-06:00"
-    },
-    {
-      "id": "3525045000631926028",
-      "nombre": "Accesos,asistencia, permisos y vacaciones Netafim",
-      "cuenta": "NETAFIM",
-      "cuenta_id": "3525045000010332421",
-      "etapa": "4. a) En Marcha Blanca (con pendientes)",
-      "jp": "Ximena Quintero",
-      "fecha_fin": "2026-12-02",
-      "semaforo": "Verde",
-      "modificado": "2026-12-02T04:25:07-06:00"
-    },
-    {
-      "id": "3525045000679150385",
-      "nombre": "Implementacion Rayere",
-      "cuenta": "Farmacéuticos Rayere",
-      "cuenta_id": "3525045000674530014",
-      "etapa": "3. En Ejecución",
-      "jp": "Ximena Quintero",
-      "fecha_fin": "2027-01-12",
-      "semaforo": "Verde",
-      "modificado": "2026-12-02T04:25:05-06:00"
-    },
-    {
-      "id": "3525045000679195454",
-      "nombre": "STROKKUR",
-      "cuenta": "Strokkur de México",
-      "cuenta_id": "3525045000676870182",
-      "etapa": "4. a) En Marcha Blanca (con pendientes)",
-      "jp": "Luis Cervantes",
-      "fecha_fin": null,
-      "semaforo": "Verde",
-      "modificado": "2026-12-02T04:25:02-06:00"
-    },
-    {
-      "id": "3525045000678163445",
-      "nombre": "ASISTENCIA - EMBOBINADOS RTG",
-      "cuenta": "Embobinados RTG",
-      "cuenta_id": "3525045000661355382",
-      "etapa": "4. a) En Marcha Blanca (con pendientes)",
-      "jp": "Luis Cervantes",
-      "fecha_fin": null,
-      "semaforo": "Verde",
-      "modificado": "2026-12-02T04:24:44-06:00"
-    },
-    {
-      "id": "3525045000668601356",
-      "nombre": "CENTRO DE RECICLAJE BAJA TEC",
-      "cuenta": "CENTRO DE RECICLAJE BAJA TEC MEXICO",
-      "cuenta_id": "3525045000629903007",
-      "etapa": "4. a) En Marcha Blanca (con pendientes)",
-      "jp": "Luis Cervantes",
-      "fecha_fin": null,
-      "semaforo": "Verde",
-      "modificado": "2026-12-02T04:24:39-06:00"
-    },
-    {
-      "id": "3525045000682804247",
-      "nombre": "Implementación | DISAN | Asistencia + WF Vacaciones + WF Permisos",
-      "cuenta": "Disan",
-      "cuenta_id": "3525045000635884135",
-      "etapa": "3. En Ejecución",
-      "jp": "Rocío Suárez",
-      "fecha_fin": "2027-03-30",
-      "semaforo": "Verde",
-      "modificado": "2026-12-02T04:24:34-06:00"
-    },
-    {
-      "id": "3525045000649031511",
-      "nombre": "Trafalgar sicoss",
-      "cuenta": "TRAFALGAR",
-      "cuenta_id": "3525045000634837015",
-      "etapa": "3. En Ejecución",
-      "jp": "Egla Rivas",
-      "fecha_fin": "2026-10-02",
-      "semaforo": "Verde",
-      "modificado": "2026-12-02T04:24:33-06:00"
-    },
-    {
-      "id": "3525045000681866089",
-      "nombre": "Implementación | SAN FELIPE ESCOLAR | Asistencia",
-      "cuenta": "San Felipe Escolar",
-      "cuenta_id": "3525045000656218114",
-      "etapa": "3. En Ejecución",
-      "jp": "Rocío Suárez",
-      "fecha_fin": "2027-03-12",
-      "semaforo": "Verde",
-      "modificado": "2026-12-02T04:24:30-06:00"
-    },
-    {
-      "id": "3525045000679547221",
-      "nombre": "Implementación | CARESTREAM INTERNACIONAL | Asistencia",
-      "cuenta": "CARESTREAM INTERNACIONAL",
-      "cuenta_id": "3525045000637601153",
-      "etapa": "3. En Ejecución",
-      "jp": "Rocío Suárez",
-      "fecha_fin": "2027-02-02",
-      "semaforo": "Verde",
-      "modificado": "2026-12-02T04:24:29-06:00"
-    },
-    {
-      "id": "3525045000669463068",
-      "nombre": "Asistencia - app - biométricos",
-      "cuenta": "Distribuidora Mariscos Bahía Kino, S.A. de C.V.",
-      "cuenta_id": "3525045000664574094",
-      "etapa": "3. En Ejecución",
-      "jp": "Egla Rivas",
-      "fecha_fin": "2026-12-04",
-      "semaforo": "Verde",
-      "modificado": "2026-12-02T04:24:23-06:00"
-    },
-    {
-      "id": "3525045000660516308",
-      "nombre": "Industrias DCBS",
-      "cuenta": "Industrias DCBS",
-      "cuenta_id": "3525045000644858138",
-      "etapa": "4. b) En Marcha Blanca (sin pendientes)",
-      "jp": "Egla Rivas",
-      "fecha_fin": "2026-11-09",
-      "semaforo": "Verde",
-      "modificado": "2026-12-02T04:24:22-06:00"
-    },
-    {
-      "id": "3525045000648621238",
-      "nombre": "CT AMÉRICA LATINA",
-      "cuenta": "CT AMERICA LATINA",
-      "cuenta_id": "3525045000641985007",
-      "etapa": "4. a) En Marcha Blanca (con pendientes)",
-      "jp": "Luis Cervantes",
-      "fecha_fin": null,
-      "semaforo": "Verde",
-      "modificado": "2026-12-02T04:24:12-06:00"
-    },
-    {
-      "id": "3525045000683228051",
-      "nombre": "El mirador de chapultepec",
-      "cuenta": "Recruiter",
-      "cuenta_id": "3525045000678091042",
-      "etapa": "3. En Ejecución",
-      "jp": "Luis Cervantes",
-      "fecha_fin": null,
-      "semaforo": "Verde",
-      "modificado": "2026-12-02T04:24:10-06:00"
-    },
-    {
-      "id": "3525045000667080125",
-      "nombre": "Implementación | AGAVE DESARROLLOS | Asistencia+ WF Vacaciones + BI",
-      "cuenta": "Agave Desarrollos",
-      "cuenta_id": "3525045000589982025",
-      "etapa": "3. En Ejecución",
-      "jp": "Rocío Suárez",
-      "fecha_fin": "2026-12-17",
-      "semaforo": "Verde",
-      "modificado": "2026-12-02T04:24:07-06:00"
-    },
-    {
-      "id": "3525045000682783336",
-      "nombre": "GRUPO AISEN",
-      "cuenta": "AISEN",
-      "cuenta_id": "3525045000672920081",
-      "etapa": "3. En Ejecución",
-      "jp": "Luis Cervantes",
-      "fecha_fin": null,
-      "semaforo": "Verde",
-      "modificado": "2026-12-02T04:24:05-06:00"
-    },
-    {
-      "id": "3525045000677446821",
-      "nombre": "LearningLab",
-      "cuenta": "LEARNING LAB",
-      "cuenta_id": "3525045000661710158",
-      "etapa": "4. a) En Marcha Blanca (con pendientes)",
-      "jp": "Luis Cervantes",
-      "fecha_fin": null,
-      "semaforo": "Verde",
-      "modificado": "2026-12-02T04:24:05-06:00"
-    },
-    {
-      "id": "3525045000667974109",
-      "nombre": "VENTAS ACUARIO",
-      "cuenta": "Ventas Acuario",
-      "cuenta_id": "3525045000659788861",
-      "etapa": "4. a) En Marcha Blanca (con pendientes)",
-      "jp": "Luis Cervantes",
-      "fecha_fin": null,
-      "semaforo": "Verde",
-      "modificado": "2026-12-02T04:24:05-06:00"
-    },
-    {
-      "id": "3525045000640254064",
-      "nombre": "ARBOS",
-      "cuenta": "Arbos",
-      "cuenta_id": "3525045000636267094",
-      "etapa": "4. a) En Marcha Blanca (con pendientes)",
-      "jp": "Luis Cervantes",
-      "fecha_fin": null,
-      "semaforo": "Verde",
-      "modificado": "2026-12-02T04:24:01-06:00"
-    },
-    {
-      "id": "3525045000630525175",
-      "nombre": "Schätz & Catanni",
-      "cuenta": "Schätz & Cattani Spa México",
-      "cuenta_id": "3525045000536386049",
-      "etapa": "4. a) En Marcha Blanca (con pendientes)",
-      "jp": "Luis Cervantes",
-      "fecha_fin": "2026-08-19",
-      "semaforo": "Verde",
-      "modificado": "2026-12-02T04:23:44-06:00"
-    },
-    {
-      "id": "3525045000624117266",
-      "nombre": "ROKKINA",
-      "cuenta": "ROKKINA",
-      "cuenta_id": "3525045000612121530",
-      "etapa": "Detenida",
-      "jp": "Rocío Suárez",
-      "fecha_fin": null,
-      "semaforo": "Verde",
-      "modificado": "2026-12-02T04:23:39-06:00"
-    },
-    {
-      "id": "3525045000631887143",
-      "nombre": "Pastos y Jardines Landscape",
-      "cuenta": "Pastos y Jardines Landscape",
-      "cuenta_id": "3525045000627032188",
-      "etapa": "4. a) En Marcha Blanca (con pendientes)",
-      "jp": "Luis Cervantes",
-      "fecha_fin": null,
-      "semaforo": "Verde",
-      "modificado": "2026-12-02T04:23:22-06:00"
-    },
-    {
-      "id": "3525045000634002110",
-      "nombre": "Implementación J&T EXPRESS METROPOLITANA",
-      "cuenta": "J&T EXPRESS",
-      "cuenta_id": "3525045000260992026",
-      "etapa": "4. a) En Marcha Blanca (con pendientes)",
-      "jp": "Ximena Quintero",
-      "fecha_fin": "2026-09-18",
-      "semaforo": "Verde",
-      "modificado": "2026-12-02T04:23:16-06:00"
-    },
-    {
-      "id": "3525045000673909041",
-      "nombre": "vacaciones Entia",
-      "cuenta": "ENTIA DE MEXICO SA DE CV",
-      "cuenta_id": "3525045000630418441",
-      "etapa": "Detenida",
-      "jp": "Egla Rivas",
-      "fecha_fin": "2027-01-12",
-      "semaforo": "Verde",
-      "modificado": "2026-12-02T04:23:08-06:00"
-    },
-    {
-      "id": "3525045000617371111",
-      "nombre": "TRANSPORTES RUGA - ASISTENCIA + VACACIONES",
-      "cuenta": "Transportes Ruga",
-      "cuenta_id": "3525045000578056486",
-      "etapa": "4. a) En Marcha Blanca (con pendientes)",
-      "jp": "Ximena Quintero",
-      "fecha_fin": "2026-07-29",
-      "semaforo": "Verde",
-      "modificado": "2026-12-02T04:22:58-06:00"
-    },
-    {
-      "id": "3525045000629762182",
-      "nombre": "Implementación | PENHEALTH | Asistencia",
-      "cuenta": "PENHEALTH",
-      "cuenta_id": "3525045000526296256",
-      "etapa": "4. a) En Marcha Blanca (con pendientes)",
-      "jp": "Rocío Suárez",
-      "fecha_fin": "2026-09-24",
-      "semaforo": "Verde",
-      "modificado": "2026-12-02T04:22:53-06:00"
-    },
-    {
-      "id": "3525045000647586571",
-      "nombre": "Implementación Asistencia SEICSA - GRUPO MO",
-      "cuenta": "SEICSA",
-      "cuenta_id": "3525045000053667600",
-      "etapa": "4. a) En Marcha Blanca (con pendientes)",
-      "jp": "Ximena Quintero",
-      "fecha_fin": "2027-01-05",
-      "semaforo": "Verde",
-      "modificado": "2026-12-02T04:22:50-06:00"
-    },
-    {
-      "id": "3525045000623054652",
-      "nombre": "WALLGROW - ASISTENCIA",
-      "cuenta": "WALLGROW",
-      "cuenta_id": "3525045000614159505",
-      "etapa": "Detenida",
-      "jp": "Luis Cervantes",
-      "fecha_fin": null,
-      "semaforo": "Verde",
-      "modificado": "2026-12-02T04:22:34-06:00"
-    },
-    {
-      "id": "3525045000636114035",
-      "nombre": "Implementacion Dicka",
-      "cuenta": "DICKA LOGISTICS",
-      "cuenta_id": "3525045000545668197",
-      "etapa": "4. a) En Marcha Blanca (con pendientes)",
-      "jp": "Ximena Quintero",
-      "fecha_fin": "2026-10-27",
-      "semaforo": "Verde",
-      "modificado": "2026-12-02T04:21:46-06:00"
-    },
-    {
-      "id": "3525045000641549109",
-      "nombre": "Soluciones en Mantenimiento Industrial MAQUI",
-      "cuenta": "Soluciones en Mantenimiento Industrial MAQUI",
-      "cuenta_id": "3525045000631372239",
-      "etapa": "4. a) En Marcha Blanca (con pendientes)",
-      "jp": "Luis Cervantes",
-      "fecha_fin": null,
-      "semaforo": "Verde",
-      "modificado": "2026-12-02T04:21:45-06:00"
-    },
-    {
-      "id": "3525045000630185119",
-      "nombre": "Implementación | DIVYA | Asistencia+ WF Vacaciones",
-      "cuenta": "DIVYA",
-      "cuenta_id": "3525045000625764077",
-      "etapa": "4. a) En Marcha Blanca (con pendientes)",
-      "jp": "Rocío Suárez",
-      "fecha_fin": "2026-10-19",
-      "semaforo": "Verde",
-      "modificado": "2026-12-02T04:21:29-06:00"
-    },
-    {
-      "id": "3525045000641282258",
-      "nombre": "CONSTRUCTORADEBASCULAS",
-      "cuenta": "CONSTRUCTORA DE BASCULAS",
-      "cuenta_id": "3525045000618029667",
-      "etapa": "4. a) En Marcha Blanca (con pendientes)",
-      "jp": "Luis Cervantes",
-      "fecha_fin": null,
-      "semaforo": "Verde",
-      "modificado": "2026-12-02T04:21:24-06:00"
-    },
-    {
-      "id": "3525045000639367007",
-      "nombre": "Xander Asistencia y Vacaciones",
-      "cuenta": "XANDER",
-      "cuenta_id": "3525045000636647300",
-      "etapa": "4. a) En Marcha Blanca (con pendientes)",
-      "jp": "Luis Cervantes",
-      "fecha_fin": null,
-      "semaforo": "Verde",
-      "modificado": "2026-12-02T04:21:22-06:00"
-    },
-    {
-      "id": "3525045000616728342",
-      "nombre": "Almacenadora AlSur",
-      "cuenta": "Almacenadora Sur SA de CV",
-      "cuenta_id": "3525045000417780328",
-      "etapa": "4. a) En Marcha Blanca (con pendientes)",
-      "jp": "Ximena Quintero",
-      "fecha_fin": "2026-07-24",
-      "semaforo": "Verde",
-      "modificado": "2026-12-02T04:18:59-06:00"
-    },
-    {
-      "id": "3525045000616665532",
-      "nombre": "Implementación J&T EXPRESS JALISCO",
-      "cuenta": "J&T EXPRESS",
-      "cuenta_id": "3525045000260992026",
-      "etapa": "4. a) En Marcha Blanca (con pendientes)",
-      "jp": "Ximena Quintero",
-      "fecha_fin": "2026-07-01",
-      "semaforo": "Verde",
-      "modificado": "2026-12-02T04:18:42-06:00"
-    },
-    {
-      "id": "3525045000685709016",
-      "nombre": "App Equipos (Migración)",
-      "cuenta": "JUGUETRON LEGO",
-      "cuenta_id": "3525045000272607068",
-      "etapa": "3. En Ejecución",
-      "jp": "Egla Rivas",
-      "fecha_fin": "2027-03-24",
-      "semaforo": "Verde",
-      "modificado": "2026-12-02T04:04:16-06:00"
-    },
-    {
-      "id": "3525045000609743775",
-      "nombre": "Accesos internos Softys",
-      "cuenta": "Softys México",
-      "cuenta_id": "3525045000244055039",
-      "etapa": "4. b) En Marcha Blanca (sin pendientes)",
-      "jp": "Daniel Peña",
-      "fecha_fin": "2026-07-03",
-      "semaforo": "Verde",
-      "modificado": "2026-12-02T04:03:40-06:00"
-    },
-    {
-      "id": "3525045000648874281",
-      "nombre": "Migración Modulo de Vacaciones COMEX",
-      "cuenta": "COMEX MEXICALI",
-      "cuenta_id": "3525045000235830314",
-      "etapa": "4. b) En Marcha Blanca (sin pendientes)",
-      "jp": "Egla Rivas",
-      "fecha_fin": "2026-09-30",
-      "semaforo": "Verde",
-      "modificado": "2026-12-02T04:02:16-06:00"
     },
     {
       "id": "3525045000669321152",
@@ -16453,28 +16707,6 @@
       "fecha_fin": null,
       "semaforo": "Verde",
       "modificado": "2026-12-01T17:35:53-06:00"
-    },
-    {
-      "id": "3525045000690262411",
-      "nombre": "RMSH",
-      "cuenta": "RMSH",
-      "cuenta_id": "3525045000690262125",
-      "etapa": "3. En Ejecución",
-      "jp": "Luis Cervantes",
-      "fecha_fin": null,
-      "semaforo": "Verde",
-      "modificado": "2026-12-01T16:49:45-06:00"
-    },
-    {
-      "id": "3525045000688402121",
-      "nombre": "Implementacion SLYRSA",
-      "cuenta": "SLYRSA",
-      "cuenta_id": "3525045000660585218",
-      "etapa": "3. En Ejecución",
-      "jp": "Ximena Quintero",
-      "fecha_fin": "2027-02-02",
-      "semaforo": "Verde",
-      "modificado": "2026-12-01T12:19:00-06:00"
     },
     {
       "id": "3525045000688396049",
@@ -16508,17 +16740,6 @@
       "fecha_fin": null,
       "semaforo": "Verde",
       "modificado": "2026-11-30T12:31:21-06:00"
-    },
-    {
-      "id": "3525045000688396338",
-      "nombre": "HASHING NEJI MÉXICO",
-      "cuenta": "HASHING NEJI MÉXICO",
-      "cuenta_id": "3525045000688396323",
-      "etapa": "3. En Ejecución",
-      "jp": "Luis Cervantes",
-      "fecha_fin": null,
-      "semaforo": "Verde",
-      "modificado": "2026-11-30T11:44:53-06:00"
     },
     {
       "id": "3525045000687962343",
@@ -16585,17 +16806,6 @@
       "fecha_fin": null,
       "semaforo": "Verde",
       "modificado": "2026-11-30T10:56:49-06:00"
-    },
-    {
-      "id": "3525045000679871043",
-      "nombre": "Kepler - Asistencia - Integración - Vacaciones - Permisos - Acceso Falso",
-      "cuenta": "KLEPER Constructora",
-      "cuenta_id": "3525045000648820001",
-      "etapa": "3. En Ejecución",
-      "jp": "Ximena Quintero",
-      "fecha_fin": "2027-02-03",
-      "semaforo": "Verde",
-      "modificado": "2026-11-27T17:07:33-06:00"
     },
     {
       "id": "3525045000684514128",
@@ -16819,216 +17029,31 @@
     }
   ],
   "implementaciones_por_cuenta": {
-    "3525045000684353184": 1,
-    "3525045000682777487": 1,
-    "3525045000677303084": 1,
-    "3525045000689761269": 1,
-    "3525045000688266438": 1,
-    "3525045000646690022": 2,
-    "3525045000684468413": 1,
-    "3525045000118274992": 1,
-    "3525045000660524591": 1,
-    "3525045000349800122": 3,
-    "3525045000670635106": 1,
-    "3525045000666619636": 1,
-    "3525045000664793653": 1,
-    "3525045000653514113": 1,
-    "3525045000290684093": 2,
-    "3525045000682620905": 2,
-    "3525045000681857528": 1,
-    "3525045000676853936": 1,
-    "3525045000670458276": 1,
-    "3525045000664574077": 1,
-    "3525045000681840460": 1,
-    "3525045000687897077": 1,
-    "3525045000673842457": 1,
-    "3525045000672390408": 2,
-    "3525045000675403136": 3,
-    "3525045000645829047": 1,
-    "3525045000598015098": 1,
-    "3525045000669488208": 1,
-    "3525045000649620311": 1,
-    "3525045000678740369": 2,
-    "3525045000616641169": 2,
-    "3525045000668118093": 2,
-    "3525045000625553101": 1,
-    "3525045000642410276": 1,
-    "3525045000633910449": 1,
-    "3525045000646996779": 1,
-    "3525045000668929159": 1,
-    "3525045000677049004": 1,
-    "3525045000672920288": 1,
-    "3525045000297122001": 1,
-    "3525045000672591418": 1,
-    "3525045000647219629": 3,
-    "3525045000627573323": 1,
-    "3525045000638366322": 1,
-    "3525045000602058423": 1,
-    "3525045000629886007": 2,
-    "3525045000653101267": 1,
-    "3525045000666610145": 1,
-    "3525045000629322699": 1,
-    "3525045000641620017": 1,
-    "3525045000657179255": 3,
-    "3525045000653007084": 2,
-    "3525045000635505348": 2,
-    "3525045000672861200": 1,
-    "3525045000659754080": 1,
-    "3525045000661691058": 2,
-    "3525045000669488110": 1,
-    "3525045000634119041": 1,
-    "3525045000488297431": 1,
-    "3525045000630204344": 2,
-    "3525045000094546230": 1,
-    "3525045000674491198": 1,
-    "3525045000094546145": 4,
-    "3525045000660101549": 1,
-    "3525045000646504074": 1,
-    "3525045000657233438": 3,
-    "3525045000667573186": 1,
-    "3525045000659202629": 2,
-    "3525045000576839450": 1,
-    "3525045000010332421": 2,
-    "3525045000674530014": 1,
-    "3525045000650473001": 4,
-    "3525045000676870182": 1,
-    "3525045000647219305": 1,
-    "3525045000651533322": 2,
-    "3525045000661355382": 1,
-    "3525045000645797107": 4,
-    "3525045000629903007": 1,
-    "3525045000635884135": 1,
-    "3525045000634837015": 1,
-    "3525045000656218114": 1,
-    "3525045000637601153": 2,
-    "3525045000664574094": 1,
-    "3525045000634303511": 1,
-    "3525045000644858138": 1,
-    "3525045000053592412": 2,
-    "3525045000641985007": 1,
-    "3525045000637352158": 1,
-    "3525045000394740282": 1,
-    "3525045000678091042": 2,
-    "3525045000589982025": 1,
-    "3525045000647681177": 1,
-    "3525045000672920081": 3,
-    "3525045000661710158": 1,
-    "3525045000659788861": 1,
-    "3525045000620978660": 1,
-    "3525045000636267094": 1,
-    "3525045000380249726": 2,
-    "3525045000260992026": 12,
-    "3525045000644833146": 2,
-    "3525045000641040256": 1,
-    "3525045000636164502": 1,
-    "3525045000637538654": 1,
-    "3525045000618987130": 1,
-    "3525045000600047493": 1,
-    "3525045000631372459": 1,
-    "3525045000629049003": 1,
-    "3525045000536386049": 1,
-    "3525045000631328402": 1,
-    "3525045000640256202": 1,
-    "3525045000612121530": 1,
-    "3525045000631723177": 3,
-    "3525045000628074709": 3,
-    "3525045000627032188": 1,
-    "3525045000625100622": 1,
-    "3525045000633910128": 2,
-    "3525045000630418441": 3,
-    "3525045000566681116": 2,
-    "3525045000578056486": 1,
-    "3525045000526296256": 1,
-    "3525045000053667600": 2,
-    "3525045000511880161": 1,
-    "3525045000626460093": 1,
-    "3525045000614159505": 1,
-    "3525045000628609615": 2,
-    "3525045000516354275": 1,
-    "3525045000573928378": 1,
-    "3525045000620620931": 1,
-    "3525045000551532404": 1,
-    "3525045000408599588": 2,
-    "3525045000639884293": 1,
-    "3525045000636380233": 1,
-    "3525045000545668197": 3,
-    "3525045000631372239": 1,
-    "3525045000620547457": 1,
-    "3525045000630200352": 1,
-    "3525045000611857693": 2,
-    "3525045000612031877": 1,
-    "3525045000625100316": 1,
-    "3525045000625764077": 1,
-    "3525045000618029667": 1,
-    "3525045000636647300": 2,
-    "3525045000613613127": 1,
-    "3525045000584582097": 1,
-    "3525045000582917522": 3,
-    "3525045000566038619": 1,
-    "3525045000571369060": 1,
-    "3525045000574224853": 1,
-    "3525045000565388760": 1,
-    "3525045000578206456": 1,
-    "3525045000519591730": 1,
-    "3525045000587145112": 1,
-    "3525045000606936298": 1,
-    "3525045000580033399": 2,
-    "3525045000576815598": 1,
-    "3525045000549028530": 1,
-    "3525045000574325023": 1,
-    "3525045000417780328": 1,
-    "3525045000600341137": 2,
-    "3525045000571370193": 2,
-    "3525045000583179634": 1,
-    "3525045000584897633": 2,
-    "3525045000393270954": 1,
-    "3525045000546325033": 1,
-    "3525045000502956105": 1,
-    "3525045000544680587": 2,
-    "3525045000540756094": 1,
-    "3525045000068536437": 1,
-    "3525045000555178278": 5,
-    "3525045000560331298": 1,
-    "3525045000518381480": 1,
-    "3525045000375387064": 1,
-    "3525045000550487339": 1,
-    "3525045000551150124": 1,
-    "3525045000558472543": 1,
-    "3525045000548627594": 1,
-    "3525045000548725405": 1,
-    "3525045000533674268": 1,
-    "3525045000561231540": 1,
-    "3525045000524890802": 1,
-    "3525045000551934673": 1,
-    "3525045000575010551": 1,
-    "3525045000570622533": 1,
-    "3525045000244460061": 1,
-    "3525045000577650270": 1,
-    "3525045000518035782": 1,
-    "3525045000521739559": 1,
-    "3525045000025416632": 1,
-    "3525045000508295196": 1,
-    "3525045000533201089": 1,
-    "3525045000513109886": 1,
-    "3525045000511180274": 1,
-    "3525045000508358018": 2,
-    "3525045000459175562": 2,
-    "3525045000528255980": 1,
+    "3525045000272607068": 3,
     "3525045000190806015": 1,
+    "3525045000290684093": 2,
     "3525045000272438148": 1,
     "3525045000299511291": 1,
+    "3525045000414531883": 2,
     "3525045000300440282": 1,
+    "3525045000271929046": 2,
+    "3525045000269769123": 1,
     "3525045000297996101": 1,
     "3525045000337786975": 1,
     "3525045000273421025": 1,
+    "3525045000284088656": 1,
     "3525045000304434060": 1,
     "3525045000227900124": 1,
+    "3525045000285278203": 1,
     "3525045000281759171": 1,
     "3525045000184006083": 1,
+    "3525045000245409001": 1,
+    "3525045000248745369": 1,
     "3525045000250739118": 1,
     "3525045000261339297": 1,
     "3525045000261052151": 1,
     "3525045000249785250": 1,
+    "3525045000259942184": 1,
     "3525045000189394046": 1,
     "3525045000249988478": 1,
     "3525045000283615289": 1,
@@ -17067,10 +17092,10 @@
     "3525045000188390027": 1,
     "3525045000234355248": 1,
     "3525045000200556622": 1,
-    "3525045000414531883": 2,
     "3525045000200663021": 1,
     "3525045000187101102": 1,
     "3525045000214051095": 1,
+    "3525045000260992026": 12,
     "3525045000446689264": 2,
     "3525045000460129088": 2,
     "3525045000433787086": 3,
@@ -17092,6 +17117,184 @@
     "3525045000118304484": 2,
     "3525045000297139312": 3,
     "3525045000136022031": 1,
+    "3525045000687897077": 1,
+    "3525045000681840460": 1,
+    "3525045000678740369": 2,
+    "3525045000616641169": 2,
+    "3525045000664793653": 1,
+    "3525045000668118093": 2,
+    "3525045000649620311": 1,
+    "3525045000118274992": 1,
+    "3525045000633910449": 1,
+    "3525045000625553101": 1,
+    "3525045000642410276": 1,
+    "3525045000677049004": 1,
+    "3525045000672920288": 1,
+    "3525045000672591418": 1,
+    "3525045000646996779": 1,
+    "3525045000668929159": 1,
+    "3525045000647219629": 3,
+    "3525045000602058423": 1,
+    "3525045000297122001": 1,
+    "3525045000638366322": 1,
+    "3525045000627573323": 1,
+    "3525045000629886007": 2,
+    "3525045000653101267": 1,
+    "3525045000629322699": 1,
+    "3525045000666610145": 1,
+    "3525045000094546145": 4,
+    "3525045000653007084": 2,
+    "3525045000672861200": 1,
+    "3525045000669488110": 1,
+    "3525045000657179255": 3,
+    "3525045000659754080": 1,
+    "3525045000641620017": 1,
+    "3525045000635505348": 2,
+    "3525045000661691058": 2,
+    "3525045000630204344": 2,
+    "3525045000488297431": 1,
+    "3525045000634119041": 1,
+    "3525045000010332421": 2,
+    "3525045000094546230": 1,
+    "3525045000674491198": 1,
+    "3525045000660101549": 1,
+    "3525045000646504074": 1,
+    "3525045000576839450": 1,
+    "3525045000674530014": 1,
+    "3525045000657233438": 3,
+    "3525045000667573186": 1,
+    "3525045000659202629": 2,
+    "3525045000676853936": 1,
+    "3525045000676870182": 1,
+    "3525045000650473001": 4,
+    "3525045000647219305": 1,
+    "3525045000666619636": 1,
+    "3525045000651533322": 2,
+    "3525045000645797107": 4,
+    "3525045000661355382": 1,
+    "3525045000635884135": 1,
+    "3525045000629903007": 1,
+    "3525045000656218114": 1,
+    "3525045000634837015": 1,
+    "3525045000637601153": 2,
+    "3525045000673842457": 1,
+    "3525045000664574094": 1,
+    "3525045000634303511": 1,
+    "3525045000644858138": 1,
+    "3525045000053592412": 2,
+    "3525045000678091042": 2,
+    "3525045000672920081": 3,
+    "3525045000641985007": 1,
+    "3525045000664574077": 1,
+    "3525045000637352158": 1,
+    "3525045000394740282": 1,
+    "3525045000675403136": 3,
+    "3525045000645829047": 1,
+    "3525045000661710158": 1,
+    "3525045000672390408": 2,
+    "3525045000589982025": 1,
+    "3525045000647681177": 1,
+    "3525045000659788861": 1,
+    "3525045000620978660": 1,
+    "3525045000598015098": 1,
+    "3525045000644833146": 2,
+    "3525045000669488208": 1,
+    "3525045000631372459": 1,
+    "3525045000636164502": 1,
+    "3525045000629049003": 1,
+    "3525045000637538654": 1,
+    "3525045000631328402": 1,
+    "3525045000618987130": 1,
+    "3525045000600047493": 1,
+    "3525045000631723177": 3,
+    "3525045000640256202": 1,
+    "3525045000536386049": 1,
+    "3525045000628074709": 3,
+    "3525045000612121530": 1,
+    "3525045000627032188": 1,
+    "3525045000625100622": 1,
+    "3525045000633910128": 2,
+    "3525045000630418441": 3,
+    "3525045000578056486": 1,
+    "3525045000566681116": 2,
+    "3525045000526296256": 1,
+    "3525045000053667600": 2,
+    "3525045000511880161": 1,
+    "3525045000614159505": 1,
+    "3525045000626460093": 1,
+    "3525045000628609615": 2,
+    "3525045000573928378": 1,
+    "3525045000516354275": 1,
+    "3525045000620620931": 1,
+    "3525045000551532404": 1,
+    "3525045000408599588": 2,
+    "3525045000639884293": 1,
+    "3525045000636380233": 1,
+    "3525045000545668197": 3,
+    "3525045000631372239": 1,
+    "3525045000620547457": 1,
+    "3525045000630200352": 1,
+    "3525045000611857693": 2,
+    "3525045000612031877": 1,
+    "3525045000625764077": 1,
+    "3525045000625100316": 1,
+    "3525045000618029667": 1,
+    "3525045000636647300": 2,
+    "3525045000380249726": 2,
+    "3525045000636267094": 1,
+    "3525045000641040256": 1,
+    "3525045000613613127": 1,
+    "3525045000584582097": 1,
+    "3525045000582917522": 3,
+    "3525045000574224853": 1,
+    "3525045000566038619": 1,
+    "3525045000571369060": 1,
+    "3525045000565388760": 1,
+    "3525045000578206456": 1,
+    "3525045000519591730": 1,
+    "3525045000587145112": 1,
+    "3525045000580033399": 2,
+    "3525045000606936298": 1,
+    "3525045000576815598": 1,
+    "3525045000549028530": 1,
+    "3525045000417780328": 1,
+    "3525045000600341137": 2,
+    "3525045000574325023": 1,
+    "3525045000571370193": 2,
+    "3525045000584897633": 2,
+    "3525045000583179634": 1,
+    "3525045000393270954": 1,
+    "3525045000544680587": 2,
+    "3525045000502956105": 1,
+    "3525045000546325033": 1,
+    "3525045000555178278": 5,
+    "3525045000518381480": 1,
+    "3525045000560331298": 1,
+    "3525045000375387064": 1,
+    "3525045000551150124": 1,
+    "3525045000550487339": 1,
+    "3525045000558472543": 1,
+    "3525045000548627594": 1,
+    "3525045000548725405": 1,
+    "3525045000533674268": 1,
+    "3525045000561231540": 1,
+    "3525045000524890802": 1,
+    "3525045000575010551": 1,
+    "3525045000570622533": 1,
+    "3525045000551934673": 1,
+    "3525045000244460061": 1,
+    "3525045000577650270": 1,
+    "3525045000518035782": 1,
+    "3525045000540756094": 1,
+    "3525045000068536437": 1,
+    "3525045000533201089": 1,
+    "3525045000025416632": 1,
+    "3525045000508295196": 1,
+    "3525045000513109886": 1,
+    "3525045000508358018": 2,
+    "3525045000459175562": 2,
+    "3525045000511180274": 1,
+    "3525045000528255980": 1,
     "3525045000495419503": 2,
     "3525045000495404771": 1,
     "3525045000533201920": 1,
@@ -17099,10 +17302,11 @@
     "3525045000461676230": 3,
     "3525045000521214256": 1,
     "3525045000506213377": 2,
+    "3525045000516683281": 1,
     "3525045000363350205": 1,
     "3525045000487258080": 1,
-    "3525045000516683281": 1,
     "3525045000516029681": 1,
+    "3525045000521739559": 1,
     "3525045000502787792": 1,
     "3525045000480962031": 3,
     "3525045000474892437": 1,
@@ -17110,20 +17314,20 @@
     "3525045000496045152": 1,
     "3525045000416193121": 1,
     "3525045000485523432": 1,
-    "3525045000496031529": 2,
     "3525045000118266356": 1,
+    "3525045000496031529": 2,
     "3525045000489102394": 1,
     "3525045000439364137": 1,
     "3525045000493783261": 1,
+    "3525045000475481802": 1,
+    "3525045000481159391": 1,
     "3525045000472081471": 1,
     "3525045000470731263": 1,
-    "3525045000481159391": 1,
-    "3525045000475481802": 1,
     "3525045000480768693": 1,
     "3525045000240002125": 1,
+    "3525045000415003356": 3,
     "3525045000444464521": 1,
     "3525045000467374314": 2,
-    "3525045000415003356": 3,
     "3525045000471379141": 1,
     "3525045000458170452": 1,
     "3525045000476572360": 1,
@@ -17137,38 +17341,58 @@
     "3525045000457440491": 1,
     "3525045000432988699": 1,
     "3525045000256468003": 1,
-    "3525045000347552003": 1,
     "3525045000118231219": 3,
-    "3525045000271929046": 2,
-    "3525045000437102308": 1,
-    "3525045000272607068": 3,
-    "3525045000242976354": 3,
+    "3525045000347552003": 1,
     "3525045000339943001": 1,
+    "3525045000242976354": 3,
     "3525045000397673553": 3,
     "3525045000606476589": 1,
     "3525045000427802077": 1,
     "3525045000434973052": 1,
     "3525045000403780168": 1,
+    "3525045000324636081": 2,
     "3525045000269312009": 1,
     "3525045000235830314": 3,
-    "3525045000324636081": 2,
     "3525045000402924413": 1,
     "3525045000344765038": 3,
     "3525045000407862390": 1,
-    "3525045000657870401": 1,
-    "3525045000690262125": 1,
+    "3525045000437102308": 1,
+    "3525045000690262260": 1,
+    "3525045000674170070": 1,
+    "3525045000682665834": 1,
+    "3525045000690942403": 1,
+    "3525045000660524591": 2,
     "3525045000660585218": 2,
+    "3525045000683334293": 1,
+    "3525045000670635106": 1,
+    "3525045000684468413": 1,
+    "3525045000681857528": 1,
+    "3525045000628574151": 1,
+    "3525045000688396323": 1,
+    "3525045000682620905": 2,
+    "3525045000648820001": 1,
+    "3525045000124350083": 1,
+    "3525045000657824196": 1,
+    "3525045000682777487": 1,
+    "3525045000690262125": 1,
+    "3525045000688266438": 1,
+    "3525045000689761269": 1,
+    "3525045000684353184": 1,
+    "3525045000677303084": 1,
+    "3525045000646690022": 2,
+    "3525045000349800122": 3,
+    "3525045000653514113": 1,
+    "3525045000670458276": 1,
+    "3525045000657870401": 1,
     "3525045000674627018": 1,
     "3525045000647972055": 1,
     "3525045000677653420": 2,
-    "3525045000688396323": 1,
     "3525045000684462054": 1,
     "3525045000687137956": 1,
     "3525045000670730133": 1,
     "3525045000674466460": 1,
     "3525045000667186013": 1,
     "3525045000668541840": 1,
-    "3525045000648820001": 1,
     "3525045000678740272": 1,
     "3525045000676278494": 2,
     "3525045000577986714": 2,
@@ -17323,999 +17547,28 @@
     "3525045000305241089": 1,
     "3525045000273930332": 1,
     "3525045000269328164": 1,
-    "3525045000269769123": 1,
     "3525045000290867113": 1,
     "3525045000245690057": 1,
-    "3525045000284088656": 1,
     "3525045000280950272": 1,
     "3525045000286507171": 1,
     "3525045000282352111": 1,
-    "3525045000285278203": 1,
-    "3525045000245409001": 1,
-    "3525045000248745369": 1,
     "3525045000261339399": 1,
-    "3525045000250380671": 1,
-    "3525045000259942184": 1
+    "3525045000250380671": 1
   },
   "implementaciones_resumen": {
-    "3525045000684353184": [
-      1,
-      1,
-      0
-    ],
-    "3525045000682777487": [
-      1,
-      1,
-      0
-    ],
-    "3525045000677303084": [
-      1,
-      1,
-      0
-    ],
-    "3525045000689761269": [
-      1,
-      1,
-      0
-    ],
-    "3525045000688266438": [
-      1,
-      1,
-      0
-    ],
-    "3525045000646690022": [
-      2,
-      1,
-      0
-    ],
-    "3525045000684468413": [
-      1,
-      1,
-      0
-    ],
-    "3525045000118274992": [
-      1,
-      1,
-      0
-    ],
-    "3525045000660524591": [
-      1,
-      1,
-      0
-    ],
-    "3525045000349800122": [
-      3,
-      0,
-      1
-    ],
-    "3525045000670635106": [
-      1,
-      1,
-      0
-    ],
-    "3525045000666619636": [
-      1,
-      0,
-      0
-    ],
-    "3525045000664793653": [
-      1,
-      1,
-      0
-    ],
-    "3525045000653514113": [
-      1,
-      1,
-      0
-    ],
-    "3525045000290684093": [
-      2,
-      1,
-      1
-    ],
-    "3525045000682620905": [
-      2,
-      1,
-      0
-    ],
-    "3525045000681857528": [
-      1,
-      1,
-      0
-    ],
-    "3525045000676853936": [
-      1,
-      1,
-      0
-    ],
-    "3525045000670458276": [
-      1,
-      1,
-      0
-    ],
-    "3525045000664574077": [
-      1,
-      1,
-      0
-    ],
-    "3525045000681840460": [
-      1,
-      1,
-      0
-    ],
-    "3525045000687897077": [
-      1,
-      1,
-      0
-    ],
-    "3525045000673842457": [
-      1,
-      1,
-      0
-    ],
-    "3525045000672390408": [
-      2,
-      1,
-      0
-    ],
-    "3525045000675403136": [
+    "3525045000272607068": [
       3,
       1,
-      0
-    ],
-    "3525045000645829047": [
-      1,
-      1,
-      0
-    ],
-    "3525045000598015098": [
-      1,
-      0,
-      1
-    ],
-    "3525045000669488208": [
-      1,
-      1,
-      0
-    ],
-    "3525045000649620311": [
-      1,
-      1,
-      0
-    ],
-    "3525045000678740369": [
-      2,
-      1,
-      0
-    ],
-    "3525045000616641169": [
-      2,
-      1,
-      0
-    ],
-    "3525045000668118093": [
-      2,
-      1,
-      0
-    ],
-    "3525045000625553101": [
-      1,
-      1,
-      0
-    ],
-    "3525045000642410276": [
-      1,
-      1,
-      0
-    ],
-    "3525045000633910449": [
-      1,
-      1,
-      0
-    ],
-    "3525045000646996779": [
-      1,
-      0,
-      1
-    ],
-    "3525045000668929159": [
-      1,
-      1,
-      0
-    ],
-    "3525045000677049004": [
-      1,
-      1,
-      0
-    ],
-    "3525045000672920288": [
-      1,
-      1,
-      0
-    ],
-    "3525045000297122001": [
-      1,
-      1,
-      0
-    ],
-    "3525045000672591418": [
-      1,
-      1,
-      0
-    ],
-    "3525045000647219629": [
-      3,
-      1,
-      0
-    ],
-    "3525045000627573323": [
-      1,
-      1,
-      0
-    ],
-    "3525045000638366322": [
-      1,
-      0,
-      1
-    ],
-    "3525045000602058423": [
-      1,
-      1,
-      0
-    ],
-    "3525045000629886007": [
-      2,
-      1,
-      0
-    ],
-    "3525045000653101267": [
-      1,
-      1,
-      0
-    ],
-    "3525045000666610145": [
-      1,
-      1,
-      0
-    ],
-    "3525045000629322699": [
-      1,
-      1,
-      0
-    ],
-    "3525045000641620017": [
-      1,
-      1,
-      0
-    ],
-    "3525045000657179255": [
-      3,
-      0,
-      1
-    ],
-    "3525045000653007084": [
-      2,
-      1,
-      0
-    ],
-    "3525045000635505348": [
-      2,
-      0,
-      1
-    ],
-    "3525045000672861200": [
-      1,
-      1,
-      0
-    ],
-    "3525045000659754080": [
-      1,
-      1,
-      0
-    ],
-    "3525045000661691058": [
-      2,
-      1,
-      0
-    ],
-    "3525045000669488110": [
-      1,
-      1,
-      0
-    ],
-    "3525045000634119041": [
-      1,
-      1,
-      0
-    ],
-    "3525045000488297431": [
-      1,
-      0,
-      1
-    ],
-    "3525045000630204344": [
-      2,
-      1,
-      0
-    ],
-    "3525045000094546230": [
-      1,
-      1,
-      0
-    ],
-    "3525045000674491198": [
-      1,
-      1,
-      0
-    ],
-    "3525045000094546145": [
-      4,
-      1,
-      1
-    ],
-    "3525045000660101549": [
-      1,
-      1,
-      0
-    ],
-    "3525045000646504074": [
-      1,
-      0,
-      1
-    ],
-    "3525045000657233438": [
-      3,
-      0,
-      1
-    ],
-    "3525045000667573186": [
-      1,
-      1,
-      0
-    ],
-    "3525045000659202629": [
-      2,
-      1,
-      0
-    ],
-    "3525045000576839450": [
-      1,
-      1,
-      0
-    ],
-    "3525045000010332421": [
-      2,
-      1,
-      0
-    ],
-    "3525045000674530014": [
-      1,
-      1,
-      0
-    ],
-    "3525045000650473001": [
-      4,
-      0,
-      1
-    ],
-    "3525045000676870182": [
-      1,
-      1,
-      0
-    ],
-    "3525045000647219305": [
-      1,
-      0,
-      1
-    ],
-    "3525045000651533322": [
-      2,
-      0,
-      1
-    ],
-    "3525045000661355382": [
-      1,
-      1,
-      0
-    ],
-    "3525045000645797107": [
-      4,
-      0,
       2
-    ],
-    "3525045000629903007": [
-      1,
-      1,
-      0
-    ],
-    "3525045000635884135": [
-      1,
-      1,
-      0
-    ],
-    "3525045000634837015": [
-      1,
-      1,
-      0
-    ],
-    "3525045000656218114": [
-      1,
-      1,
-      0
-    ],
-    "3525045000637601153": [
-      2,
-      1,
-      0
-    ],
-    "3525045000664574094": [
-      1,
-      1,
-      0
-    ],
-    "3525045000634303511": [
-      1,
-      0,
-      1
-    ],
-    "3525045000644858138": [
-      1,
-      1,
-      0
-    ],
-    "3525045000053592412": [
-      2,
-      0,
-      1
-    ],
-    "3525045000641985007": [
-      1,
-      1,
-      0
-    ],
-    "3525045000637352158": [
-      1,
-      0,
-      1
-    ],
-    "3525045000394740282": [
-      1,
-      0,
-      1
-    ],
-    "3525045000678091042": [
-      2,
-      1,
-      0
-    ],
-    "3525045000589982025": [
-      1,
-      1,
-      0
-    ],
-    "3525045000647681177": [
-      1,
-      0,
-      1
-    ],
-    "3525045000672920081": [
-      3,
-      1,
-      0
-    ],
-    "3525045000661710158": [
-      1,
-      1,
-      0
-    ],
-    "3525045000659788861": [
-      1,
-      1,
-      0
-    ],
-    "3525045000620978660": [
-      1,
-      0,
-      1
-    ],
-    "3525045000636267094": [
-      1,
-      1,
-      0
-    ],
-    "3525045000380249726": [
-      2,
-      0,
-      1
-    ],
-    "3525045000260992026": [
-      12,
-      2,
-      6
-    ],
-    "3525045000644833146": [
-      2,
-      0,
-      1
-    ],
-    "3525045000641040256": [
-      1,
-      0,
-      1
-    ],
-    "3525045000636164502": [
-      1,
-      0,
-      1
-    ],
-    "3525045000637538654": [
-      1,
-      0,
-      1
-    ],
-    "3525045000618987130": [
-      1,
-      0,
-      1
-    ],
-    "3525045000600047493": [
-      1,
-      0,
-      1
-    ],
-    "3525045000631372459": [
-      1,
-      0,
-      1
-    ],
-    "3525045000629049003": [
-      1,
-      0,
-      1
-    ],
-    "3525045000536386049": [
-      1,
-      1,
-      0
-    ],
-    "3525045000631328402": [
-      1,
-      0,
-      1
-    ],
-    "3525045000640256202": [
-      1,
-      0,
-      0
-    ],
-    "3525045000612121530": [
-      1,
-      1,
-      0
-    ],
-    "3525045000631723177": [
-      3,
-      0,
-      1
-    ],
-    "3525045000628074709": [
-      3,
-      1,
-      1
-    ],
-    "3525045000627032188": [
-      1,
-      1,
-      0
-    ],
-    "3525045000625100622": [
-      1,
-      0,
-      1
-    ],
-    "3525045000633910128": [
-      2,
-      0,
-      1
-    ],
-    "3525045000630418441": [
-      3,
-      1,
-      1
-    ],
-    "3525045000566681116": [
-      2,
-      0,
-      1
-    ],
-    "3525045000578056486": [
-      1,
-      1,
-      0
-    ],
-    "3525045000526296256": [
-      1,
-      1,
-      0
-    ],
-    "3525045000053667600": [
-      2,
-      1,
-      0
-    ],
-    "3525045000511880161": [
-      1,
-      0,
-      1
-    ],
-    "3525045000626460093": [
-      1,
-      0,
-      1
-    ],
-    "3525045000614159505": [
-      1,
-      1,
-      0
-    ],
-    "3525045000628609615": [
-      2,
-      1,
-      1
-    ],
-    "3525045000516354275": [
-      1,
-      0,
-      0
-    ],
-    "3525045000573928378": [
-      1,
-      0,
-      1
-    ],
-    "3525045000620620931": [
-      1,
-      0,
-      1
-    ],
-    "3525045000551532404": [
-      1,
-      0,
-      1
-    ],
-    "3525045000408599588": [
-      2,
-      0,
-      1
-    ],
-    "3525045000639884293": [
-      1,
-      0,
-      1
-    ],
-    "3525045000636380233": [
-      1,
-      0,
-      1
-    ],
-    "3525045000545668197": [
-      3,
-      1,
-      0
-    ],
-    "3525045000631372239": [
-      1,
-      1,
-      0
-    ],
-    "3525045000620547457": [
-      1,
-      0,
-      1
-    ],
-    "3525045000630200352": [
-      1,
-      0,
-      1
-    ],
-    "3525045000611857693": [
-      2,
-      0,
-      1
-    ],
-    "3525045000612031877": [
-      1,
-      0,
-      1
-    ],
-    "3525045000625100316": [
-      1,
-      0,
-      1
-    ],
-    "3525045000625764077": [
-      1,
-      1,
-      0
-    ],
-    "3525045000618029667": [
-      1,
-      1,
-      0
-    ],
-    "3525045000636647300": [
-      2,
-      1,
-      0
-    ],
-    "3525045000613613127": [
-      1,
-      0,
-      1
-    ],
-    "3525045000584582097": [
-      1,
-      0,
-      1
-    ],
-    "3525045000582917522": [
-      3,
-      0,
-      2
-    ],
-    "3525045000566038619": [
-      1,
-      0,
-      1
-    ],
-    "3525045000571369060": [
-      1,
-      0,
-      1
-    ],
-    "3525045000574224853": [
-      1,
-      0,
-      1
-    ],
-    "3525045000565388760": [
-      1,
-      0,
-      1
-    ],
-    "3525045000578206456": [
-      1,
-      0,
-      1
-    ],
-    "3525045000519591730": [
-      1,
-      0,
-      1
-    ],
-    "3525045000587145112": [
-      1,
-      0,
-      1
-    ],
-    "3525045000606936298": [
-      1,
-      0,
-      0
-    ],
-    "3525045000580033399": [
-      2,
-      0,
-      2
-    ],
-    "3525045000576815598": [
-      1,
-      0,
-      1
-    ],
-    "3525045000549028530": [
-      1,
-      0,
-      1
-    ],
-    "3525045000574325023": [
-      1,
-      0,
-      1
-    ],
-    "3525045000417780328": [
-      1,
-      1,
-      0
-    ],
-    "3525045000600341137": [
-      2,
-      0,
-      1
-    ],
-    "3525045000571370193": [
-      2,
-      0,
-      1
-    ],
-    "3525045000583179634": [
-      1,
-      0,
-      1
-    ],
-    "3525045000584897633": [
-      2,
-      0,
-      1
-    ],
-    "3525045000393270954": [
-      1,
-      0,
-      1
-    ],
-    "3525045000546325033": [
-      1,
-      0,
-      1
-    ],
-    "3525045000502956105": [
-      1,
-      0,
-      1
-    ],
-    "3525045000544680587": [
-      2,
-      0,
-      2
-    ],
-    "3525045000540756094": [
-      1,
-      0,
-      1
-    ],
-    "3525045000068536437": [
-      1,
-      0,
-      1
-    ],
-    "3525045000555178278": [
-      5,
-      1,
-      1
-    ],
-    "3525045000560331298": [
-      1,
-      0,
-      1
-    ],
-    "3525045000518381480": [
-      1,
-      0,
-      1
-    ],
-    "3525045000375387064": [
-      1,
-      0,
-      1
-    ],
-    "3525045000550487339": [
-      1,
-      0,
-      1
-    ],
-    "3525045000551150124": [
-      1,
-      0,
-      1
-    ],
-    "3525045000558472543": [
-      1,
-      0,
-      1
-    ],
-    "3525045000548627594": [
-      1,
-      0,
-      1
-    ],
-    "3525045000548725405": [
-      1,
-      0,
-      1
-    ],
-    "3525045000533674268": [
-      1,
-      0,
-      1
-    ],
-    "3525045000561231540": [
-      1,
-      0,
-      1
-    ],
-    "3525045000524890802": [
-      1,
-      0,
-      0
-    ],
-    "3525045000551934673": [
-      1,
-      0,
-      1
-    ],
-    "3525045000575010551": [
-      1,
-      0,
-      1
-    ],
-    "3525045000570622533": [
-      1,
-      0,
-      1
-    ],
-    "3525045000244460061": [
-      1,
-      0,
-      1
-    ],
-    "3525045000577650270": [
-      1,
-      0,
-      1
-    ],
-    "3525045000518035782": [
-      1,
-      0,
-      1
-    ],
-    "3525045000521739559": [
-      1,
-      0,
-      1
-    ],
-    "3525045000025416632": [
-      1,
-      0,
-      1
-    ],
-    "3525045000508295196": [
-      1,
-      0,
-      1
-    ],
-    "3525045000533201089": [
-      1,
-      0,
-      1
-    ],
-    "3525045000513109886": [
-      1,
-      0,
-      1
-    ],
-    "3525045000511180274": [
-      1,
-      0,
-      0
-    ],
-    "3525045000508358018": [
-      2,
-      0,
-      1
-    ],
-    "3525045000459175562": [
-      2,
-      1,
-      1
-    ],
-    "3525045000528255980": [
-      1,
-      0,
-      1
     ],
     "3525045000190806015": [
       1,
       0,
+      1
+    ],
+    "3525045000290684093": [
+      2,
+      1,
       1
     ],
     "3525045000272438148": [
@@ -18328,7 +17581,22 @@
       0,
       1
     ],
+    "3525045000414531883": [
+      2,
+      0,
+      2
+    ],
     "3525045000300440282": [
+      1,
+      0,
+      1
+    ],
+    "3525045000271929046": [
+      2,
+      0,
+      2
+    ],
+    "3525045000269769123": [
       1,
       0,
       1
@@ -18348,6 +17616,11 @@
       0,
       1
     ],
+    "3525045000284088656": [
+      1,
+      0,
+      1
+    ],
     "3525045000304434060": [
       1,
       0,
@@ -18358,12 +17631,27 @@
       0,
       1
     ],
+    "3525045000285278203": [
+      1,
+      0,
+      1
+    ],
     "3525045000281759171": [
       1,
       0,
       1
     ],
     "3525045000184006083": [
+      1,
+      0,
+      1
+    ],
+    "3525045000245409001": [
+      1,
+      0,
+      1
+    ],
+    "3525045000248745369": [
       1,
       0,
       1
@@ -18384,6 +17672,11 @@
       1
     ],
     "3525045000249785250": [
+      1,
+      0,
+      1
+    ],
+    "3525045000259942184": [
       1,
       0,
       1
@@ -18578,11 +17871,6 @@
       0,
       1
     ],
-    "3525045000414531883": [
-      2,
-      0,
-      2
-    ],
     "3525045000200663021": [
       1,
       0,
@@ -18597,6 +17885,11 @@
       1,
       0,
       1
+    ],
+    "3525045000260992026": [
+      12,
+      2,
+      6
     ],
     "3525045000446689264": [
       2,
@@ -18703,6 +17996,896 @@
       0,
       1
     ],
+    "3525045000687897077": [
+      1,
+      1,
+      0
+    ],
+    "3525045000681840460": [
+      1,
+      1,
+      0
+    ],
+    "3525045000678740369": [
+      2,
+      1,
+      0
+    ],
+    "3525045000616641169": [
+      2,
+      1,
+      0
+    ],
+    "3525045000664793653": [
+      1,
+      1,
+      0
+    ],
+    "3525045000668118093": [
+      2,
+      1,
+      0
+    ],
+    "3525045000649620311": [
+      1,
+      1,
+      0
+    ],
+    "3525045000118274992": [
+      1,
+      1,
+      0
+    ],
+    "3525045000633910449": [
+      1,
+      1,
+      0
+    ],
+    "3525045000625553101": [
+      1,
+      1,
+      0
+    ],
+    "3525045000642410276": [
+      1,
+      1,
+      0
+    ],
+    "3525045000677049004": [
+      1,
+      1,
+      0
+    ],
+    "3525045000672920288": [
+      1,
+      1,
+      0
+    ],
+    "3525045000672591418": [
+      1,
+      1,
+      0
+    ],
+    "3525045000646996779": [
+      1,
+      0,
+      1
+    ],
+    "3525045000668929159": [
+      1,
+      1,
+      0
+    ],
+    "3525045000647219629": [
+      3,
+      1,
+      0
+    ],
+    "3525045000602058423": [
+      1,
+      1,
+      0
+    ],
+    "3525045000297122001": [
+      1,
+      1,
+      0
+    ],
+    "3525045000638366322": [
+      1,
+      0,
+      1
+    ],
+    "3525045000627573323": [
+      1,
+      1,
+      0
+    ],
+    "3525045000629886007": [
+      2,
+      1,
+      0
+    ],
+    "3525045000653101267": [
+      1,
+      1,
+      0
+    ],
+    "3525045000629322699": [
+      1,
+      1,
+      0
+    ],
+    "3525045000666610145": [
+      1,
+      1,
+      0
+    ],
+    "3525045000094546145": [
+      4,
+      1,
+      1
+    ],
+    "3525045000653007084": [
+      2,
+      1,
+      0
+    ],
+    "3525045000672861200": [
+      1,
+      1,
+      0
+    ],
+    "3525045000669488110": [
+      1,
+      1,
+      0
+    ],
+    "3525045000657179255": [
+      3,
+      0,
+      1
+    ],
+    "3525045000659754080": [
+      1,
+      1,
+      0
+    ],
+    "3525045000641620017": [
+      1,
+      1,
+      0
+    ],
+    "3525045000635505348": [
+      2,
+      0,
+      1
+    ],
+    "3525045000661691058": [
+      2,
+      1,
+      0
+    ],
+    "3525045000630204344": [
+      2,
+      1,
+      0
+    ],
+    "3525045000488297431": [
+      1,
+      0,
+      1
+    ],
+    "3525045000634119041": [
+      1,
+      1,
+      0
+    ],
+    "3525045000010332421": [
+      2,
+      1,
+      0
+    ],
+    "3525045000094546230": [
+      1,
+      1,
+      0
+    ],
+    "3525045000674491198": [
+      1,
+      1,
+      0
+    ],
+    "3525045000660101549": [
+      1,
+      1,
+      0
+    ],
+    "3525045000646504074": [
+      1,
+      0,
+      1
+    ],
+    "3525045000576839450": [
+      1,
+      1,
+      0
+    ],
+    "3525045000674530014": [
+      1,
+      1,
+      0
+    ],
+    "3525045000657233438": [
+      3,
+      0,
+      1
+    ],
+    "3525045000667573186": [
+      1,
+      0,
+      1
+    ],
+    "3525045000659202629": [
+      2,
+      1,
+      0
+    ],
+    "3525045000676853936": [
+      1,
+      1,
+      0
+    ],
+    "3525045000676870182": [
+      1,
+      1,
+      0
+    ],
+    "3525045000650473001": [
+      4,
+      0,
+      1
+    ],
+    "3525045000647219305": [
+      1,
+      0,
+      1
+    ],
+    "3525045000666619636": [
+      1,
+      0,
+      0
+    ],
+    "3525045000651533322": [
+      2,
+      0,
+      1
+    ],
+    "3525045000645797107": [
+      4,
+      0,
+      2
+    ],
+    "3525045000661355382": [
+      1,
+      1,
+      0
+    ],
+    "3525045000635884135": [
+      1,
+      1,
+      0
+    ],
+    "3525045000629903007": [
+      1,
+      1,
+      0
+    ],
+    "3525045000656218114": [
+      1,
+      1,
+      0
+    ],
+    "3525045000634837015": [
+      1,
+      1,
+      0
+    ],
+    "3525045000637601153": [
+      2,
+      1,
+      0
+    ],
+    "3525045000673842457": [
+      1,
+      1,
+      0
+    ],
+    "3525045000664574094": [
+      1,
+      1,
+      0
+    ],
+    "3525045000634303511": [
+      1,
+      0,
+      1
+    ],
+    "3525045000644858138": [
+      1,
+      1,
+      0
+    ],
+    "3525045000053592412": [
+      2,
+      0,
+      1
+    ],
+    "3525045000678091042": [
+      2,
+      1,
+      0
+    ],
+    "3525045000672920081": [
+      3,
+      1,
+      0
+    ],
+    "3525045000641985007": [
+      1,
+      1,
+      0
+    ],
+    "3525045000664574077": [
+      1,
+      1,
+      0
+    ],
+    "3525045000637352158": [
+      1,
+      0,
+      1
+    ],
+    "3525045000394740282": [
+      1,
+      0,
+      1
+    ],
+    "3525045000675403136": [
+      3,
+      1,
+      0
+    ],
+    "3525045000645829047": [
+      1,
+      1,
+      0
+    ],
+    "3525045000661710158": [
+      1,
+      1,
+      0
+    ],
+    "3525045000672390408": [
+      2,
+      1,
+      0
+    ],
+    "3525045000589982025": [
+      1,
+      1,
+      0
+    ],
+    "3525045000647681177": [
+      1,
+      0,
+      1
+    ],
+    "3525045000659788861": [
+      1,
+      1,
+      0
+    ],
+    "3525045000620978660": [
+      1,
+      0,
+      1
+    ],
+    "3525045000598015098": [
+      1,
+      0,
+      1
+    ],
+    "3525045000644833146": [
+      2,
+      0,
+      1
+    ],
+    "3525045000669488208": [
+      1,
+      1,
+      0
+    ],
+    "3525045000631372459": [
+      1,
+      0,
+      1
+    ],
+    "3525045000636164502": [
+      1,
+      0,
+      1
+    ],
+    "3525045000629049003": [
+      1,
+      0,
+      1
+    ],
+    "3525045000637538654": [
+      1,
+      0,
+      1
+    ],
+    "3525045000631328402": [
+      1,
+      0,
+      1
+    ],
+    "3525045000618987130": [
+      1,
+      0,
+      1
+    ],
+    "3525045000600047493": [
+      1,
+      0,
+      1
+    ],
+    "3525045000631723177": [
+      3,
+      0,
+      1
+    ],
+    "3525045000640256202": [
+      1,
+      0,
+      0
+    ],
+    "3525045000536386049": [
+      1,
+      0,
+      1
+    ],
+    "3525045000628074709": [
+      3,
+      1,
+      1
+    ],
+    "3525045000612121530": [
+      1,
+      1,
+      0
+    ],
+    "3525045000627032188": [
+      1,
+      1,
+      0
+    ],
+    "3525045000625100622": [
+      1,
+      0,
+      1
+    ],
+    "3525045000633910128": [
+      2,
+      0,
+      1
+    ],
+    "3525045000630418441": [
+      3,
+      1,
+      1
+    ],
+    "3525045000578056486": [
+      1,
+      1,
+      0
+    ],
+    "3525045000566681116": [
+      2,
+      0,
+      1
+    ],
+    "3525045000526296256": [
+      1,
+      1,
+      0
+    ],
+    "3525045000053667600": [
+      2,
+      1,
+      0
+    ],
+    "3525045000511880161": [
+      1,
+      0,
+      1
+    ],
+    "3525045000614159505": [
+      1,
+      1,
+      0
+    ],
+    "3525045000626460093": [
+      1,
+      0,
+      1
+    ],
+    "3525045000628609615": [
+      2,
+      1,
+      1
+    ],
+    "3525045000573928378": [
+      1,
+      0,
+      1
+    ],
+    "3525045000516354275": [
+      1,
+      0,
+      0
+    ],
+    "3525045000620620931": [
+      1,
+      0,
+      1
+    ],
+    "3525045000551532404": [
+      1,
+      0,
+      1
+    ],
+    "3525045000408599588": [
+      2,
+      0,
+      1
+    ],
+    "3525045000639884293": [
+      1,
+      0,
+      1
+    ],
+    "3525045000636380233": [
+      1,
+      0,
+      1
+    ],
+    "3525045000545668197": [
+      3,
+      1,
+      0
+    ],
+    "3525045000631372239": [
+      1,
+      1,
+      0
+    ],
+    "3525045000620547457": [
+      1,
+      0,
+      1
+    ],
+    "3525045000630200352": [
+      1,
+      0,
+      1
+    ],
+    "3525045000611857693": [
+      2,
+      0,
+      1
+    ],
+    "3525045000612031877": [
+      1,
+      0,
+      1
+    ],
+    "3525045000625764077": [
+      1,
+      1,
+      0
+    ],
+    "3525045000625100316": [
+      1,
+      0,
+      1
+    ],
+    "3525045000618029667": [
+      1,
+      1,
+      0
+    ],
+    "3525045000636647300": [
+      2,
+      1,
+      0
+    ],
+    "3525045000380249726": [
+      2,
+      0,
+      1
+    ],
+    "3525045000636267094": [
+      1,
+      1,
+      0
+    ],
+    "3525045000641040256": [
+      1,
+      0,
+      1
+    ],
+    "3525045000613613127": [
+      1,
+      0,
+      1
+    ],
+    "3525045000584582097": [
+      1,
+      0,
+      1
+    ],
+    "3525045000582917522": [
+      3,
+      0,
+      2
+    ],
+    "3525045000574224853": [
+      1,
+      0,
+      1
+    ],
+    "3525045000566038619": [
+      1,
+      0,
+      1
+    ],
+    "3525045000571369060": [
+      1,
+      0,
+      1
+    ],
+    "3525045000565388760": [
+      1,
+      0,
+      1
+    ],
+    "3525045000578206456": [
+      1,
+      0,
+      1
+    ],
+    "3525045000519591730": [
+      1,
+      0,
+      1
+    ],
+    "3525045000587145112": [
+      1,
+      0,
+      1
+    ],
+    "3525045000580033399": [
+      2,
+      0,
+      2
+    ],
+    "3525045000606936298": [
+      1,
+      0,
+      0
+    ],
+    "3525045000576815598": [
+      1,
+      0,
+      1
+    ],
+    "3525045000549028530": [
+      1,
+      0,
+      1
+    ],
+    "3525045000417780328": [
+      1,
+      1,
+      0
+    ],
+    "3525045000600341137": [
+      2,
+      0,
+      1
+    ],
+    "3525045000574325023": [
+      1,
+      0,
+      1
+    ],
+    "3525045000571370193": [
+      2,
+      0,
+      1
+    ],
+    "3525045000584897633": [
+      2,
+      0,
+      1
+    ],
+    "3525045000583179634": [
+      1,
+      0,
+      1
+    ],
+    "3525045000393270954": [
+      1,
+      0,
+      1
+    ],
+    "3525045000544680587": [
+      2,
+      0,
+      2
+    ],
+    "3525045000502956105": [
+      1,
+      0,
+      1
+    ],
+    "3525045000546325033": [
+      1,
+      0,
+      1
+    ],
+    "3525045000555178278": [
+      5,
+      1,
+      1
+    ],
+    "3525045000518381480": [
+      1,
+      0,
+      1
+    ],
+    "3525045000560331298": [
+      1,
+      0,
+      1
+    ],
+    "3525045000375387064": [
+      1,
+      0,
+      1
+    ],
+    "3525045000551150124": [
+      1,
+      0,
+      1
+    ],
+    "3525045000550487339": [
+      1,
+      0,
+      1
+    ],
+    "3525045000558472543": [
+      1,
+      0,
+      1
+    ],
+    "3525045000548627594": [
+      1,
+      0,
+      1
+    ],
+    "3525045000548725405": [
+      1,
+      0,
+      1
+    ],
+    "3525045000533674268": [
+      1,
+      0,
+      1
+    ],
+    "3525045000561231540": [
+      1,
+      0,
+      1
+    ],
+    "3525045000524890802": [
+      1,
+      0,
+      0
+    ],
+    "3525045000575010551": [
+      1,
+      0,
+      1
+    ],
+    "3525045000570622533": [
+      1,
+      0,
+      1
+    ],
+    "3525045000551934673": [
+      1,
+      0,
+      1
+    ],
+    "3525045000244460061": [
+      1,
+      0,
+      1
+    ],
+    "3525045000577650270": [
+      1,
+      0,
+      1
+    ],
+    "3525045000518035782": [
+      1,
+      0,
+      1
+    ],
+    "3525045000540756094": [
+      1,
+      0,
+      1
+    ],
+    "3525045000068536437": [
+      1,
+      0,
+      1
+    ],
+    "3525045000533201089": [
+      1,
+      0,
+      1
+    ],
+    "3525045000025416632": [
+      1,
+      0,
+      1
+    ],
+    "3525045000508295196": [
+      1,
+      0,
+      1
+    ],
+    "3525045000513109886": [
+      1,
+      0,
+      1
+    ],
+    "3525045000508358018": [
+      2,
+      0,
+      1
+    ],
+    "3525045000459175562": [
+      2,
+      1,
+      1
+    ],
+    "3525045000511180274": [
+      1,
+      0,
+      0
+    ],
+    "3525045000528255980": [
+      1,
+      0,
+      1
+    ],
     "3525045000495419503": [
       2,
       0,
@@ -18738,6 +18921,11 @@
       0,
       1
     ],
+    "3525045000516683281": [
+      1,
+      0,
+      1
+    ],
     "3525045000363350205": [
       1,
       0,
@@ -18748,12 +18936,12 @@
       0,
       1
     ],
-    "3525045000516683281": [
+    "3525045000516029681": [
       1,
       0,
       1
     ],
-    "3525045000516029681": [
+    "3525045000521739559": [
       1,
       0,
       1
@@ -18793,14 +18981,14 @@
       0,
       1
     ],
-    "3525045000496031529": [
-      2,
-      1,
-      0
-    ],
     "3525045000118266356": [
       1,
       0,
+      0
+    ],
+    "3525045000496031529": [
+      2,
+      1,
       0
     ],
     "3525045000489102394": [
@@ -18818,6 +19006,16 @@
       0,
       0
     ],
+    "3525045000475481802": [
+      1,
+      0,
+      0
+    ],
+    "3525045000481159391": [
+      1,
+      0,
+      0
+    ],
     "3525045000472081471": [
       1,
       0,
@@ -18827,16 +19025,6 @@
       1,
       0,
       1
-    ],
-    "3525045000481159391": [
-      1,
-      0,
-      0
-    ],
-    "3525045000475481802": [
-      1,
-      0,
-      0
     ],
     "3525045000480768693": [
       1,
@@ -18848,6 +19036,11 @@
       0,
       1
     ],
+    "3525045000415003356": [
+      3,
+      0,
+      1
+    ],
     "3525045000444464521": [
       1,
       0,
@@ -18855,11 +19048,6 @@
     ],
     "3525045000467374314": [
       2,
-      0,
-      1
-    ],
-    "3525045000415003356": [
-      3,
       0,
       1
     ],
@@ -18928,40 +19116,25 @@
       0,
       1
     ],
-    "3525045000347552003": [
-      1,
-      0,
-      1
-    ],
     "3525045000118231219": [
       3,
       0,
       1
     ],
-    "3525045000271929046": [
-      2,
-      0,
-      2
-    ],
-    "3525045000437102308": [
+    "3525045000347552003": [
       1,
       0,
       1
-    ],
-    "3525045000272607068": [
-      3,
-      1,
-      2
-    ],
-    "3525045000242976354": [
-      3,
-      0,
-      2
     ],
     "3525045000339943001": [
       1,
       0,
       1
+    ],
+    "3525045000242976354": [
+      3,
+      0,
+      2
     ],
     "3525045000397673553": [
       3,
@@ -18988,6 +19161,11 @@
       0,
       1
     ],
+    "3525045000324636081": [
+      2,
+      0,
+      1
+    ],
     "3525045000269312009": [
       1,
       0,
@@ -18996,11 +19174,6 @@
     "3525045000235830314": [
       3,
       1,
-      1
-    ],
-    "3525045000324636081": [
-      2,
-      0,
       1
     ],
     "3525045000402924413": [
@@ -19018,7 +19191,92 @@
       0,
       1
     ],
-    "3525045000657870401": [
+    "3525045000437102308": [
+      1,
+      0,
+      1
+    ],
+    "3525045000690262260": [
+      1,
+      1,
+      0
+    ],
+    "3525045000674170070": [
+      1,
+      1,
+      0
+    ],
+    "3525045000682665834": [
+      1,
+      1,
+      0
+    ],
+    "3525045000690942403": [
+      1,
+      1,
+      0
+    ],
+    "3525045000660524591": [
+      2,
+      1,
+      0
+    ],
+    "3525045000660585218": [
+      2,
+      1,
+      0
+    ],
+    "3525045000683334293": [
+      1,
+      1,
+      0
+    ],
+    "3525045000670635106": [
+      1,
+      1,
+      0
+    ],
+    "3525045000684468413": [
+      1,
+      1,
+      0
+    ],
+    "3525045000681857528": [
+      1,
+      1,
+      0
+    ],
+    "3525045000628574151": [
+      1,
+      1,
+      0
+    ],
+    "3525045000688396323": [
+      1,
+      1,
+      0
+    ],
+    "3525045000682620905": [
+      2,
+      1,
+      0
+    ],
+    "3525045000648820001": [
+      1,
+      1,
+      0
+    ],
+    "3525045000124350083": [
+      1,
+      1,
+      0
+    ],
+    "3525045000657824196": [
+      1,
+      1,
+      0
+    ],
+    "3525045000682777487": [
       1,
       1,
       0
@@ -19028,8 +19286,48 @@
       1,
       0
     ],
-    "3525045000660585218": [
+    "3525045000688266438": [
+      1,
+      1,
+      0
+    ],
+    "3525045000689761269": [
+      1,
+      1,
+      0
+    ],
+    "3525045000684353184": [
+      1,
+      1,
+      0
+    ],
+    "3525045000677303084": [
+      1,
+      1,
+      0
+    ],
+    "3525045000646690022": [
       2,
+      1,
+      0
+    ],
+    "3525045000349800122": [
+      3,
+      0,
+      1
+    ],
+    "3525045000653514113": [
+      1,
+      1,
+      0
+    ],
+    "3525045000670458276": [
+      1,
+      1,
+      0
+    ],
+    "3525045000657870401": [
+      1,
       1,
       0
     ],
@@ -19045,11 +19343,6 @@
     ],
     "3525045000677653420": [
       2,
-      1,
-      0
-    ],
-    "3525045000688396323": [
-      1,
       1,
       0
     ],
@@ -19079,11 +19372,6 @@
       0
     ],
     "3525045000668541840": [
-      1,
-      1,
-      0
-    ],
-    "3525045000648820001": [
       1,
       1,
       0
@@ -19858,22 +20146,12 @@
       0,
       1
     ],
-    "3525045000269769123": [
-      1,
-      0,
-      1
-    ],
     "3525045000290867113": [
       1,
       0,
       1
     ],
     "3525045000245690057": [
-      1,
-      0,
-      1
-    ],
-    "3525045000284088656": [
       1,
       0,
       1
@@ -19893,32 +20171,12 @@
       0,
       1
     ],
-    "3525045000285278203": [
-      1,
-      0,
-      1
-    ],
-    "3525045000245409001": [
-      1,
-      0,
-      1
-    ],
-    "3525045000248745369": [
-      1,
-      0,
-      1
-    ],
     "3525045000261339399": [
       1,
       0,
       1
     ],
     "3525045000250380671": [
-      1,
-      0,
-      1
-    ],
-    "3525045000259942184": [
       1,
       0,
       1
