@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-08T08:57:55-06:00",
+  "generado": "2026-12-08T16:27:08-06:00",
   "fuente": "Zoho CRM · Deals",
   "propietario": "KAM México",
   "territorio": "México",
@@ -10,30 +10,6 @@
   ],
   "total": 524,
   "deals": [
-    {
-      "id": "3525045000688402155",
-      "trato": "DASHBOARD BI DHL",
-      "cuenta": "DHL Transportes",
-      "cuenta_id": "3525045000351895249",
-      "kam": "Dafne de la Rosa",
-      "correo_kam": "ddelarosa@geovictoria.com",
-      "etapa": "1. Trato Creado",
-      "cerrado": false,
-      "producto": "Dashboard BI",
-      "valor": 4000,
-      "owner": "KAM México",
-      "creado": "2026-11-26T12:58:59-06:00",
-      "modificado": "2026-11-26T14:29:29-06:00",
-      "tipo": "Cross-sell",
-      "mes_cierre": null,
-      "moneda": "MXN",
-      "usuarios": 400,
-      "precio_usuario": 10,
-      "razon_perdida": "",
-      "razon_perdida_otro": "",
-      "fecha_perdido": null,
-      "fecha_facturando": null
-    },
     {
       "id": "3525045000688402126",
       "trato": "ACCESO DHL",
@@ -59,24 +35,24 @@
       "fecha_facturando": null
     },
     {
-      "id": "3525045000675413388",
-      "trato": "Centro de Operaciones",
-      "cuenta": "Grupo Automotriz Geisha México",
-      "cuenta_id": "3525045000461676230",
+      "id": "3525045000688402155",
+      "trato": "DASHBOARD BI DHL",
+      "cuenta": "DHL Transportes",
+      "cuenta_id": "3525045000351895249",
       "kam": "Dafne de la Rosa",
       "correo_kam": "ddelarosa@geovictoria.com",
-      "etapa": "3. En Levantamiento",
+      "etapa": "1. Trato Creado",
       "cerrado": false,
-      "producto": "Centro de Operaciones",
-      "valor": 12560,
-      "owner": "KAM México",
-      "creado": "2026-10-23T17:54:20-06:00",
-      "modificado": "2026-11-06T14:43:45-06:00",
+      "producto": "Dashboard BI",
+      "valor": 4000,
+      "owner": "Dafne De La Rosa",
+      "creado": "2026-11-26T12:58:59-06:00",
+      "modificado": "2026-12-08T15:58:37-06:00",
       "tipo": "Cross-sell",
       "mes_cierre": null,
       "moneda": "MXN",
-      "usuarios": 1570,
-      "precio_usuario": 8,
+      "usuarios": 400,
+      "precio_usuario": 10,
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
@@ -203,30 +179,6 @@
       "fecha_facturando": null
     },
     {
-      "id": "3525045000656787052",
-      "trato": "Cross - ALERTASJYT",
-      "cuenta": "J&T EXPRESS",
-      "cuenta_id": "3525045000260992026",
-      "kam": "Dafne de la Rosa",
-      "correo_kam": "",
-      "etapa": "5. Piloto",
-      "cerrado": false,
-      "producto": "Alertas",
-      "valor": 16000,
-      "owner": "KAM México",
-      "creado": "2026-08-28T09:58:37-06:00",
-      "modificado": "2026-11-06T14:42:41-06:00",
-      "tipo": "Cross-sell",
-      "mes_cierre": null,
-      "moneda": "MXN",
-      "usuarios": 2000,
-      "precio_usuario": 8,
-      "razon_perdida": "Cierre por Inactividad",
-      "razon_perdida_otro": "",
-      "fecha_perdido": "2026-09-27T06:02:00-06:00",
-      "fecha_facturando": null
-    },
-    {
       "id": "3525045000656377118",
       "trato": "Cross - CALENDARIO INTELIGENTEJYT",
       "cuenta": "J&T EXPRESS",
@@ -269,30 +221,6 @@
       "moneda": "MXN",
       "usuarios": 480,
       "precio_usuario": 9,
-      "razon_perdida": "",
-      "razon_perdida_otro": "",
-      "fecha_perdido": null,
-      "fecha_facturando": null
-    },
-    {
-      "id": "3525045000669682284",
-      "trato": "Alertas TOUS",
-      "cuenta": "TOUS",
-      "cuenta_id": "3525045000117623797",
-      "kam": "Dafne de la Rosa",
-      "correo_kam": "ddelarosa@geovictoria.com",
-      "etapa": "5. Piloto",
-      "cerrado": false,
-      "producto": "Alertas",
-      "valor": 4056,
-      "owner": "KAM México",
-      "creado": "2026-10-07T16:43:43-06:00",
-      "modificado": "2026-11-06T14:43:29-06:00",
-      "tipo": "Cross-sell",
-      "mes_cierre": null,
-      "moneda": "MXN",
-      "usuarios": 507,
-      "precio_usuario": 8,
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
@@ -419,30 +347,6 @@
       "fecha_facturando": null
     },
     {
-      "id": "3525045000669682291",
-      "trato": "Centro de Operaciones",
-      "cuenta": "Grupo ferrocarrilero del sureste",
-      "cuenta_id": "3525045000478422670",
-      "kam": "Dafne de la Rosa",
-      "correo_kam": "ddelarosa@geovictoria.com",
-      "etapa": "5. Piloto",
-      "cerrado": false,
-      "producto": "Centro de Operaciones",
-      "valor": 0,
-      "owner": "KAM México",
-      "creado": "2026-10-07T16:49:04-06:00",
-      "modificado": "2026-11-06T14:43:29-06:00",
-      "tipo": "Cross-sell",
-      "mes_cierre": null,
-      "moneda": "MXN",
-      "usuarios": 804,
-      "precio_usuario": 0,
-      "razon_perdida": "",
-      "razon_perdida_otro": "",
-      "fecha_perdido": null,
-      "fecha_facturando": null
-    },
-    {
       "id": "3525045000647942371",
       "trato": "UP Selling",
       "cuenta": "Saavi energia",
@@ -467,30 +371,6 @@
       "fecha_facturando": null
     },
     {
-      "id": "3525045000680403114",
-      "trato": "UP Selling",
-      "cuenta": "Saavi energia",
-      "cuenta_id": "3525045000136022031",
-      "kam": "Dafne de la Rosa",
-      "correo_kam": "ddelarosa@geovictoria.com",
-      "etapa": "6. Listo para Cierre",
-      "cerrado": false,
-      "producto": "Control de Acceso",
-      "valor": 5280,
-      "owner": "KAM México",
-      "creado": "2026-11-05T12:59:29-06:00",
-      "modificado": "2026-11-06T14:44:04-06:00",
-      "tipo": "Cross-sell",
-      "mes_cierre": null,
-      "moneda": "MXN",
-      "usuarios": 480,
-      "precio_usuario": 11,
-      "razon_perdida": "Cierre por Inactividad",
-      "razon_perdida_otro": "",
-      "fecha_perdido": null,
-      "fecha_facturando": null
-    },
-    {
       "id": "3525045000652108042",
       "trato": "Tiendas Externas Modulo Accesos",
       "cuenta": "Amer Sports",
@@ -509,30 +389,6 @@
       "moneda": "MXN",
       "usuarios": 135,
       "precio_usuario": 27.01,
-      "razon_perdida": "",
-      "razon_perdida_otro": "",
-      "fecha_perdido": null,
-      "fecha_facturando": null
-    },
-    {
-      "id": "3525045000654561001",
-      "trato": "MODULO DE VACACIONES",
-      "cuenta": "FLORES Y PLANTAS LA FINCA (BODEGA DE FLORES)",
-      "cuenta_id": "3525045000438864094",
-      "kam": "Dafne de la Rosa",
-      "correo_kam": "",
-      "etapa": "6. Listo para Cierre",
-      "cerrado": false,
-      "producto": "Módulo Vacaciones",
-      "valor": 2520,
-      "owner": "KAM México",
-      "creado": "2026-08-19T16:37:55-06:00",
-      "modificado": "2026-11-06T14:42:31-06:00",
-      "tipo": "Cross-sell",
-      "mes_cierre": null,
-      "moneda": "MXN",
-      "usuarios": 210,
-      "precio_usuario": 12,
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
@@ -2051,6 +1907,30 @@
       "fecha_facturando": null
     },
     {
+      "id": "3525045000656787052",
+      "trato": "Cross - ALERTASJYT",
+      "cuenta": "J&T EXPRESS",
+      "cuenta_id": "3525045000260992026",
+      "kam": "Dafne de la Rosa",
+      "correo_kam": "",
+      "etapa": "Cierre Perdido",
+      "cerrado": true,
+      "producto": "Alertas",
+      "valor": 16000,
+      "owner": "KAM México",
+      "creado": "2026-08-28T09:58:37-06:00",
+      "modificado": "2026-12-08T15:55:23-06:00",
+      "tipo": "Cross-sell",
+      "mes_cierre": null,
+      "moneda": "MXN",
+      "usuarios": 2000,
+      "precio_usuario": 8,
+      "razon_perdida": "Cierre por Inactividad",
+      "razon_perdida_otro": "",
+      "fecha_perdido": "2026-09-27T06:02:00-06:00",
+      "fecha_facturando": null
+    },
+    {
       "id": "3525045000626482031",
       "trato": "UP Selling Próximas Aperturas Regional",
       "cuenta": "IDINSA",
@@ -2072,6 +1952,30 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-06-11T07:01:00-06:00",
+      "fecha_facturando": null
+    },
+    {
+      "id": "3525045000675413388",
+      "trato": "Centro de Operaciones",
+      "cuenta": "Grupo Automotriz Geisha México",
+      "cuenta_id": "3525045000461676230",
+      "kam": "Dafne de la Rosa",
+      "correo_kam": "ddelarosa@geovictoria.com",
+      "etapa": "Cierre Perdido",
+      "cerrado": true,
+      "producto": "Centro de Operaciones",
+      "valor": 12560,
+      "owner": "KAM México",
+      "creado": "2026-10-23T17:54:20-06:00",
+      "modificado": "2026-12-08T15:56:01-06:00",
+      "tipo": "Cross-sell",
+      "mes_cierre": null,
+      "moneda": "MXN",
+      "usuarios": 1570,
+      "precio_usuario": 8,
+      "razon_perdida": "No tiene necesidad/dolores",
+      "razon_perdida_otro": "",
+      "fecha_perdido": "2026-12-08T15:55:00-06:00",
       "fecha_facturando": null
     },
     {
@@ -2363,6 +2267,30 @@
       "fecha_facturando": null
     },
     {
+      "id": "3525045000680403114",
+      "trato": "UP Selling",
+      "cuenta": "Saavi energia",
+      "cuenta_id": "3525045000136022031",
+      "kam": "Dafne de la Rosa",
+      "correo_kam": "ddelarosa@geovictoria.com",
+      "etapa": "Cierre Perdido",
+      "cerrado": true,
+      "producto": "Control de Acceso",
+      "valor": 5280,
+      "owner": "KAM México",
+      "creado": "2026-11-05T12:59:29-06:00",
+      "modificado": "2026-12-08T16:10:19-06:00",
+      "tipo": "Cross-sell",
+      "mes_cierre": null,
+      "moneda": "MXN",
+      "usuarios": 480,
+      "precio_usuario": 11,
+      "razon_perdida": "Cierre por Inactividad",
+      "razon_perdida_otro": "",
+      "fecha_perdido": "2026-12-08T16:10:00-06:00",
+      "fecha_facturando": null
+    },
+    {
       "id": "3525045000559543001",
       "trato": "MODULO DE VACACIONES / PERMISOS",
       "cuenta": "COPERVA",
@@ -2480,6 +2408,30 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-05-31T07:00:00-06:00",
+      "fecha_facturando": null
+    },
+    {
+      "id": "3525045000669682284",
+      "trato": "Alertas TOUS",
+      "cuenta": "TOUS",
+      "cuenta_id": "3525045000117623797",
+      "kam": "Dafne de la Rosa",
+      "correo_kam": "ddelarosa@geovictoria.com",
+      "etapa": "Cierre Perdido",
+      "cerrado": true,
+      "producto": "Alertas",
+      "valor": 4056,
+      "owner": "KAM México",
+      "creado": "2026-10-07T16:43:43-06:00",
+      "modificado": "2026-12-08T16:14:00-06:00",
+      "tipo": "Cross-sell",
+      "mes_cierre": null,
+      "moneda": "MXN",
+      "usuarios": 507,
+      "precio_usuario": 8,
+      "razon_perdida": "No tiene necesidad/dolores",
+      "razon_perdida_otro": "",
+      "fecha_perdido": "2026-12-08T16:14:00-06:00",
       "fecha_facturando": null
     },
     {
@@ -2672,6 +2624,30 @@
       "razon_perdida": "No están preparados / lo evaluarán más adelante",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-11-04T12:17:00-06:00",
+      "fecha_facturando": null
+    },
+    {
+      "id": "3525045000654561001",
+      "trato": "MODULO DE VACACIONES",
+      "cuenta": "FLORES Y PLANTAS LA FINCA (BODEGA DE FLORES)",
+      "cuenta_id": "3525045000438864094",
+      "kam": "Dafne de la Rosa",
+      "correo_kam": "",
+      "etapa": "Cierre Perdido",
+      "cerrado": true,
+      "producto": "Módulo Vacaciones",
+      "valor": 2520,
+      "owner": "KAM México",
+      "creado": "2026-08-19T16:37:55-06:00",
+      "modificado": "2026-12-08T15:58:08-06:00",
+      "tipo": "Cross-sell",
+      "mes_cierre": null,
+      "moneda": "MXN",
+      "usuarios": 210,
+      "precio_usuario": 12,
+      "razon_perdida": "No se pudo volver a contactar",
+      "razon_perdida_otro": "",
+      "fecha_perdido": "2026-12-08T15:58:00-06:00",
       "fecha_facturando": null
     },
     {
@@ -3464,6 +3440,30 @@
       "razon_perdida": "Otro",
       "razon_perdida_otro": "BAJA",
       "fecha_perdido": "2026-11-04T12:28:00-06:00",
+      "fecha_facturando": null
+    },
+    {
+      "id": "3525045000669682291",
+      "trato": "Centro de Operaciones",
+      "cuenta": "Grupo ferrocarrilero del sureste",
+      "cuenta_id": "3525045000478422670",
+      "kam": "Dafne de la Rosa",
+      "correo_kam": "ddelarosa@geovictoria.com",
+      "etapa": "Cierre Perdido",
+      "cerrado": true,
+      "producto": "Centro de Operaciones",
+      "valor": 0,
+      "owner": "KAM México",
+      "creado": "2026-10-07T16:49:04-06:00",
+      "modificado": "2026-12-08T15:58:39-06:00",
+      "tipo": "Cross-sell",
+      "mes_cierre": null,
+      "moneda": "MXN",
+      "usuarios": 804,
+      "precio_usuario": 0,
+      "razon_perdida": "No tiene necesidad/dolores",
+      "razon_perdida_otro": "",
+      "fecha_perdido": "2026-12-08T15:58:00-06:00",
       "fecha_facturando": null
     },
     {
@@ -7607,7 +7607,7 @@
       "valor": 2224,
       "owner": "KAM México",
       "creado": "2026-12-07T15:40:14-06:00",
-      "modificado": "2026-12-07T15:42:33-06:00",
+      "modificado": "2026-12-08T16:01:27-06:00",
       "tipo": "Cross-sell",
       "mes_cierre": null,
       "moneda": "MXN",
@@ -9839,7 +9839,7 @@
       "valor": 16000,
       "owner": "KAM México",
       "creado": "2026-10-08T11:11:32-06:00",
-      "modificado": "2026-12-01T11:54:38-06:00",
+      "modificado": "2026-12-08T11:58:32-06:00",
       "tipo": "Cross-sell",
       "mes_cierre": null,
       "moneda": "MXN",
@@ -9995,30 +9995,6 @@
       "fecha_facturando": null
     },
     {
-      "id": "3525045000419259092",
-      "trato": "Dashbord BI - Grupo CB",
-      "cuenta": "Grupo CB",
-      "cuenta_id": "3525045000195414026",
-      "kam": "Raúl Campos",
-      "correo_kam": "rcampos@geovictoria.com",
-      "etapa": "Cierre Perdido",
-      "cerrado": true,
-      "producto": "Dashboard BI",
-      "valor": 10800,
-      "owner": "KAM México",
-      "creado": "2025-01-16T13:31:53-06:00",
-      "modificado": "2026-11-06T14:33:59-06:00",
-      "tipo": "Cross-sell",
-      "mes_cierre": null,
-      "moneda": "MXN",
-      "usuarios": 900,
-      "precio_usuario": 12,
-      "razon_perdida": "Cierre por Inactividad",
-      "razon_perdida_otro": "",
-      "fecha_perdido": "2025-04-16T16:00:00-06:00",
-      "fecha_facturando": null
-    },
-    {
       "id": "3525045000490984216",
       "trato": "BI DICIPA",
       "cuenta": "dicipa",
@@ -10040,6 +10016,30 @@
       "razon_perdida": "No están preparados / lo evaluarán más adelante",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-10-30T16:21:00-06:00",
+      "fecha_facturando": null
+    },
+    {
+      "id": "3525045000419259092",
+      "trato": "Dashbord BI - Grupo CB",
+      "cuenta": "Grupo CB",
+      "cuenta_id": "3525045000195414026",
+      "kam": "Raúl Campos",
+      "correo_kam": "rcampos@geovictoria.com",
+      "etapa": "Cierre Perdido",
+      "cerrado": true,
+      "producto": "Dashboard BI",
+      "valor": 10800,
+      "owner": "KAM México",
+      "creado": "2025-01-16T13:31:53-06:00",
+      "modificado": "2026-11-06T14:33:59-06:00",
+      "tipo": "Cross-sell",
+      "mes_cierre": null,
+      "moneda": "MXN",
+      "usuarios": 900,
+      "precio_usuario": 12,
+      "razon_perdida": "Cierre por Inactividad",
+      "razon_perdida_otro": "",
+      "fecha_perdido": "2025-04-16T16:00:00-06:00",
       "fecha_facturando": null
     },
     {
@@ -12637,6 +12637,30 @@
       "fecha_facturando": null
     },
     {
+      "id": "3525045000688431241",
+      "trato": "Al Aire (accesos)",
+      "cuenta": "Al Aire",
+      "cuenta_id": "3525045000681857528",
+      "kam": "",
+      "correo_kam": "",
+      "etapa": "7. Implementando",
+      "cerrado": false,
+      "producto": "Control de Acceso",
+      "valor": 1000,
+      "owner": "Alfredo Fuentes",
+      "creado": "2026-11-26T13:18:49-06:00",
+      "modificado": "2026-12-08T09:48:09-06:00",
+      "tipo": "",
+      "mes_cierre": null,
+      "moneda": "MXN",
+      "usuarios": 100,
+      "precio_usuario": 10,
+      "razon_perdida": "",
+      "razon_perdida_otro": "",
+      "fecha_perdido": null,
+      "fecha_facturando": null
+    },
+    {
       "id": "3525045000600341500",
       "trato": "Alliance Solutions Vacaciones",
       "cuenta": "Alliance Solutions",
@@ -13171,13 +13195,13 @@
       "cuenta_id": "3525045000375387064",
       "kam": "",
       "correo_kam": "",
-      "etapa": "7. Implementando",
+      "etapa": "8. Facturando",
       "cerrado": false,
       "producto": "Integraciones Victoria Connect",
       "valor": 2160,
       "owner": "Karla Guerrero",
       "creado": "2026-04-23T17:13:06-06:00",
-      "modificado": "2026-11-23T16:34:46-06:00",
+      "modificado": "2026-12-08T12:57:07-06:00",
       "tipo": "Cross-sell",
       "mes_cierre": null,
       "moneda": "MXN",
@@ -13186,7 +13210,7 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-08-31T06:01:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": "2026-12-08T12:57:00-06:00"
     },
     {
       "id": "3525045000643914083",
@@ -13483,13 +13507,13 @@
       "cuenta_id": "3525045000664574077",
       "kam": "",
       "correo_kam": "",
-      "etapa": "7. Implementando",
+      "etapa": "8. Facturando",
       "cerrado": false,
       "producto": "Marcaje WhatsApp",
       "valor": 8750,
       "owner": "Karla Guerrero",
       "creado": "2026-11-12T16:00:28-06:00",
-      "modificado": "2026-11-23T16:30:40-06:00",
+      "modificado": "2026-12-08T12:55:45-06:00",
       "tipo": "Venta Nueva",
       "mes_cierre": null,
       "moneda": "MXN",
@@ -13498,7 +13522,7 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": null
+      "fecha_facturando": "2026-12-08T12:55:00-06:00"
     },
     {
       "id": "3525045000592716431",
@@ -13705,10 +13729,10 @@
       "valor": 2910.96,
       "owner": "Alejandra Anzaldo",
       "creado": "2026-12-03T16:19:38-06:00",
-      "modificado": "2026-12-07T13:54:22-06:00",
+      "modificado": "2026-12-08T09:09:29-06:00",
       "tipo": "",
       "mes_cierre": null,
-      "moneda": "USD",
+      "moneda": "MXN",
       "usuarios": 622,
       "precio_usuario": 4.68,
       "razon_perdida": "",
@@ -13825,8 +13849,8 @@
       "valor": 6493.68,
       "owner": "Alejandra Anzaldo",
       "creado": "2026-12-07T13:13:21-06:00",
-      "modificado": "2026-12-07T15:49:40-06:00",
-      "tipo": "",
+      "modificado": "2026-12-08T16:21:49-06:00",
+      "tipo": "Venta Nueva",
       "mes_cierre": null,
       "moneda": "MXN",
       "usuarios": 622,
@@ -14615,9 +14639,9 @@
       "cerrado": false,
       "producto": "Módulo Vacaciones",
       "valor": 0,
-      "owner": "Karla Guerrero",
+      "owner": "Laura Medina",
       "creado": "2026-12-03T13:21:39-06:00",
-      "modificado": "2026-12-03T13:33:23-06:00",
+      "modificado": "2026-12-08T13:41:27-06:00",
       "tipo": "",
       "mes_cierre": null,
       "moneda": "MXN",
@@ -15403,13 +15427,13 @@
       "cuenta_id": "3525045000647972055",
       "kam": "",
       "correo_kam": "",
-      "etapa": "7. Implementando",
+      "etapa": "8. Facturando",
       "cerrado": false,
       "producto": "Módulo Vacaciones",
       "valor": 6070,
       "owner": "Alejandra Anzaldo",
       "creado": "2026-12-01T14:11:46-06:00",
-      "modificado": "2026-12-01T14:17:16-06:00",
+      "modificado": "2026-12-08T11:36:18-06:00",
       "tipo": "",
       "mes_cierre": null,
       "moneda": "MXN",
@@ -15418,7 +15442,7 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": null
+      "fecha_facturando": "2026-12-08T11:36:00-06:00"
     },
     {
       "id": "3525045000641063336",
@@ -15451,13 +15475,13 @@
       "cuenta_id": "3525045000634119041",
       "kam": "",
       "correo_kam": "",
-      "etapa": "7. Implementando",
+      "etapa": "8. Facturando",
       "cerrado": false,
       "producto": "Módulo Vacaciones",
       "valor": 10000,
       "owner": "Karla Guerrero",
       "creado": "2026-08-24T12:28:30-06:00",
-      "modificado": "2026-12-02T10:35:28-06:00",
+      "modificado": "2026-12-08T12:57:52-06:00",
       "tipo": "Venta Nueva",
       "mes_cierre": null,
       "moneda": "MXN",
@@ -15466,7 +15490,7 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": null
+      "fecha_facturando": "2026-12-08T12:57:00-06:00"
     },
     {
       "id": "3525045000567531628",
@@ -15711,6 +15735,215 @@
   ],
   "implementaciones": [
     {
+      "id": "3525045000688402121",
+      "nombre": "Implementacion SLYRSA",
+      "cuenta": "SLYRSA",
+      "cuenta_id": "3525045000660585218",
+      "etapa": "3. En Ejecución",
+      "jp": "Ximena Quintero",
+      "fecha_fin": "2027-02-02",
+      "semaforo": "Verde",
+      "modificado": "2026-12-08T16:01:43-06:00"
+    },
+    {
+      "id": "3525045000692803531",
+      "nombre": "CONDOR AIR - ASISTENCIA",
+      "cuenta": "CONDOR AIR",
+      "cuenta_id": "3525045000691590017",
+      "etapa": "0. Sin Asignar",
+      "jp": "",
+      "fecha_fin": null,
+      "semaforo": "",
+      "modificado": "2026-12-08T15:51:46-06:00"
+    },
+    {
+      "id": "3525045000689217297",
+      "nombre": "GOLORREY SA DE CV",
+      "cuenta": "JORGE GONZÁLEZ",
+      "cuenta_id": "3525045000684353184",
+      "etapa": "3. En Ejecución",
+      "jp": "Luis Cervantes",
+      "fecha_fin": null,
+      "semaforo": "Verde",
+      "modificado": "2026-12-08T15:50:08-06:00"
+    },
+    {
+      "id": "3525045000692321470",
+      "nombre": "COMPRESORES Y EQUIPOS",
+      "cuenta": "Compresores y Equipos",
+      "cuenta_id": "3525045000691091374",
+      "etapa": "3. En Ejecución",
+      "jp": "Luis Cervantes",
+      "fecha_fin": null,
+      "semaforo": "Verde",
+      "modificado": "2026-12-08T15:48:31-06:00"
+    },
+    {
+      "id": "3525045000692837002",
+      "nombre": "MEXIMOBILE",
+      "cuenta": "MEXIMOBILE",
+      "cuenta_id": "3525045000655549295",
+      "etapa": "3. En Ejecución",
+      "jp": "Luis Cervantes",
+      "fecha_fin": null,
+      "semaforo": "Verde",
+      "modificado": "2026-12-08T15:48:26-06:00"
+    },
+    {
+      "id": "3525045000689128069",
+      "nombre": "IMPLEMENTACIÓN STEEL DYNAMICS",
+      "cuenta": "STEEL DYNAMICS MEXICO",
+      "cuenta_id": "3525045000677303084",
+      "etapa": "3. En Ejecución",
+      "jp": "Luis Cervantes",
+      "fecha_fin": null,
+      "semaforo": "Verde",
+      "modificado": "2026-12-08T15:34:54-06:00"
+    },
+    {
+      "id": "3525045000679150385",
+      "nombre": "Implementacion Rayere",
+      "cuenta": "Farmacéuticos Rayere",
+      "cuenta_id": "3525045000674530014",
+      "etapa": "3. En Ejecución",
+      "jp": "Ximena Quintero",
+      "fecha_fin": "2027-01-12",
+      "semaforo": "Verde",
+      "modificado": "2026-12-08T15:06:03-06:00"
+    },
+    {
+      "id": "3525045000691066018",
+      "nombre": "Codemun",
+      "cuenta": "CODEMUN",
+      "cuenta_id": "3525045000674170070",
+      "etapa": "3. En Ejecución",
+      "jp": "Luis Cervantes",
+      "fecha_fin": null,
+      "semaforo": "Verde",
+      "modificado": "2026-12-08T14:54:04-06:00"
+    },
+    {
+      "id": "3525045000692856001",
+      "nombre": "Reimplementación Modulo de Asistencia",
+      "cuenta": "Take Flight Ventures SAPI de CV",
+      "cuenta_id": "3525045000344765038",
+      "etapa": "0. Sin Asignar",
+      "jp": "",
+      "fecha_fin": null,
+      "semaforo": "",
+      "modificado": "2026-12-08T14:27:05-06:00"
+    },
+    {
+      "id": "3525045000691022196",
+      "nombre": "Auto tanque de mexico - Asistencia",
+      "cuenta": "AUTO TANQUES DE MEXICO",
+      "cuenta_id": "3525045000690262260",
+      "etapa": "3. En Ejecución",
+      "jp": "Luis Cervantes",
+      "fecha_fin": null,
+      "semaforo": "Verde",
+      "modificado": "2026-12-08T13:32:30-06:00"
+    },
+    {
+      "id": "3525045000689341075",
+      "nombre": "Grupo ECODSA",
+      "cuenta": "Grupo ECODSA",
+      "cuenta_id": "3525045000682777487",
+      "etapa": "3. En Ejecución",
+      "jp": "Luis Cervantes",
+      "fecha_fin": null,
+      "semaforo": "Verde",
+      "modificado": "2026-12-08T13:31:16-06:00"
+    },
+    {
+      "id": "3525045000685035147",
+      "nombre": "PRETEXTO RESTAURANTE",
+      "cuenta": "Pretexto Restaurante",
+      "cuenta_id": "3525045000677206660",
+      "etapa": "2. En Planificación",
+      "jp": "Rocío Suárez",
+      "fecha_fin": null,
+      "semaforo": "Verde",
+      "modificado": "2026-12-08T13:29:29-06:00"
+    },
+    {
+      "id": "3525045000692804033",
+      "nombre": "Cruvilam Farmacias Similares",
+      "cuenta": "Distrubuidora Cruvilam",
+      "cuenta_id": "3525045000593366261",
+      "etapa": "0. Sin Asignar",
+      "jp": "",
+      "fecha_fin": null,
+      "semaforo": "",
+      "modificado": "2026-12-08T11:45:49-06:00"
+    },
+    {
+      "id": "3525045000684353172",
+      "nombre": "Implementación | PHARDERMA | Asistencia + WF Vacaciones + WF Permisos",
+      "cuenta": "Pharderma",
+      "cuenta_id": "3525045000576839450",
+      "etapa": "2. En Planificación",
+      "jp": "Rocío Suárez",
+      "fecha_fin": "2027-03-01",
+      "semaforo": "Verde",
+      "modificado": "2026-12-08T11:44:23-06:00"
+    },
+    {
+      "id": "3525045000684356637",
+      "nombre": "Implementacion MARZAM",
+      "cuenta": "Marzam",
+      "cuenta_id": "3525045000118274992",
+      "etapa": "3. En Ejecución",
+      "jp": "Egla Rivas",
+      "fecha_fin": "2027-01-11",
+      "semaforo": "Verde",
+      "modificado": "2026-12-08T11:41:30-06:00"
+    },
+    {
+      "id": "3525045000692835030",
+      "nombre": "SOLUCIONES AMBIENTALES YAAX",
+      "cuenta": "Soluciones Ambientales Yaax",
+      "cuenta_id": "3525045000665859205",
+      "etapa": "0. Sin Asignar",
+      "jp": "",
+      "fecha_fin": null,
+      "semaforo": "",
+      "modificado": "2026-12-08T11:00:00-06:00"
+    },
+    {
+      "id": "3525045000681866053",
+      "nombre": "Geotecnica - Asistencia - Planificador Inteligente",
+      "cuenta": "Geotecnia y Supevision Tecnica sa de cv",
+      "cuenta_id": "3525045000647219467",
+      "etapa": "4. a) En Marcha Blanca (con pendientes)",
+      "jp": "Ximena Quintero",
+      "fecha_fin": "2026-12-29",
+      "semaforo": "Verde",
+      "modificado": "2026-12-08T10:48:20-06:00"
+    },
+    {
+      "id": "3525045000690942501",
+      "nombre": "GND PROPERTIES",
+      "cuenta": "GND PROPERTIES",
+      "cuenta_id": "3525045000690942403",
+      "etapa": "3. En Ejecución",
+      "jp": "Luis Cervantes",
+      "fecha_fin": null,
+      "semaforo": "Verde",
+      "modificado": "2026-12-08T10:06:05-06:00"
+    },
+    {
+      "id": "3525045000636114035",
+      "nombre": "Implementacion Dicka",
+      "cuenta": "DICKA LOGISTICS",
+      "cuenta_id": "3525045000545668197",
+      "etapa": "4. a) En Marcha Blanca (con pendientes)",
+      "jp": "Ximena Quintero",
+      "fecha_fin": "2026-10-27",
+      "semaforo": "Verde",
+      "modificado": "2026-12-08T09:51:00-06:00"
+    },
+    {
       "id": "3525045000682777091",
       "nombre": "Romosa Tolúca",
       "cuenta": "Romosa Toluca s de RL de CV",
@@ -15742,17 +15975,6 @@
       "fecha_fin": null,
       "semaforo": "Verde",
       "modificado": "2026-12-08T04:25:20-06:00"
-    },
-    {
-      "id": "3525045000667086288",
-      "nombre": "CERCA - CENTRO DE ENERGIA RENOVABLE Y CALIDAD AMBIENTAL",
-      "cuenta": "CERCA - CENTRO DE ENERGIA RENOVABLE Y CALIDAD AMBIENTAL",
-      "cuenta_id": "3525045000649620311",
-      "etapa": "4. a) En Marcha Blanca (con pendientes)",
-      "jp": "Luis Cervantes",
-      "fecha_fin": null,
-      "semaforo": "Verde",
-      "modificado": "2026-12-08T04:25:17-06:00"
     },
     {
       "id": "3525045000679217137",
@@ -15832,17 +16054,6 @@
       "modificado": "2026-12-08T04:25:04-06:00"
     },
     {
-      "id": "3525045000684356637",
-      "nombre": "Implementacion MARZAM",
-      "cuenta": "Marzam",
-      "cuenta_id": "3525045000118274992",
-      "etapa": "3. En Ejecución",
-      "jp": "Egla Rivas",
-      "fecha_fin": "2027-01-11",
-      "semaforo": "Verde",
-      "modificado": "2026-12-08T04:25:03-06:00"
-    },
-    {
       "id": "3525045000681852203",
       "nombre": "La Dinastía",
       "cuenta": "La Dinastía S de Rl de CV",
@@ -15863,17 +16074,6 @@
       "fecha_fin": null,
       "semaforo": "Verde",
       "modificado": "2026-12-08T04:25:00-06:00"
-    },
-    {
-      "id": "3525045000660541105",
-      "nombre": "Sicop Asistencia Equipo",
-      "cuenta": "SICOP",
-      "cuenta_id": "3525045000647219629",
-      "etapa": "4. a) En Marcha Blanca (con pendientes)",
-      "jp": "Egla Rivas",
-      "fecha_fin": "2026-12-04",
-      "semaforo": "Verde",
-      "modificado": "2026-12-08T04:24:59-06:00"
     },
     {
       "id": "3525045000670462522",
@@ -16083,50 +16283,6 @@
       "fecha_fin": null,
       "semaforo": "Verde",
       "modificado": "2026-12-08T04:24:01-06:00"
-    },
-    {
-      "id": "3525045000691022196",
-      "nombre": "Auto tanque de mexico - Asistencia",
-      "cuenta": "AUTO TANQUES DE MEXICO",
-      "cuenta_id": "3525045000690262260",
-      "etapa": "3. En Ejecución",
-      "jp": "Luis Cervantes",
-      "fecha_fin": null,
-      "semaforo": "Verde",
-      "modificado": "2026-12-08T04:23:57-06:00"
-    },
-    {
-      "id": "3525045000689341075",
-      "nombre": "Grupo ECODSA",
-      "cuenta": "Grupo ECODSA",
-      "cuenta_id": "3525045000682777487",
-      "etapa": "3. En Ejecución",
-      "jp": "Luis Cervantes",
-      "fecha_fin": null,
-      "semaforo": "Verde",
-      "modificado": "2026-12-08T04:23:49-06:00"
-    },
-    {
-      "id": "3525045000684353172",
-      "nombre": "Implementación | PHARDERMA | Asistencia + WF Vacaciones + WF Permisos",
-      "cuenta": "Pharderma",
-      "cuenta_id": "3525045000576839450",
-      "etapa": "2. En Planificación",
-      "jp": "Rocío Suárez",
-      "fecha_fin": "2027-03-01",
-      "semaforo": "Verde",
-      "modificado": "2026-12-08T04:23:48-06:00"
-    },
-    {
-      "id": "3525045000679150385",
-      "nombre": "Implementacion Rayere",
-      "cuenta": "Farmacéuticos Rayere",
-      "cuenta_id": "3525045000674530014",
-      "etapa": "3. En Ejecución",
-      "jp": "Ximena Quintero",
-      "fecha_fin": "2027-01-12",
-      "semaforo": "Verde",
-      "modificado": "2026-12-08T04:23:46-06:00"
     },
     {
       "id": "3525045000667485658",
@@ -16470,17 +16626,6 @@
       "modificado": "2026-12-08T04:21:17-06:00"
     },
     {
-      "id": "3525045000636114035",
-      "nombre": "Implementacion Dicka",
-      "cuenta": "DICKA LOGISTICS",
-      "cuenta_id": "3525045000545668197",
-      "etapa": "4. a) En Marcha Blanca (con pendientes)",
-      "jp": "Ximena Quintero",
-      "fecha_fin": "2026-10-27",
-      "semaforo": "Verde",
-      "modificado": "2026-12-08T04:20:31-06:00"
-    },
-    {
       "id": "3525045000641549109",
       "nombre": "Soluciones en Mantenimiento Industrial MAQUI",
       "cuenta": "Soluciones en Mantenimiento Industrial MAQUI",
@@ -16602,17 +16747,6 @@
       "modificado": "2026-12-08T04:02:05-06:00"
     },
     {
-      "id": "3525045000692321470",
-      "nombre": "COMPRESORES Y EQUIPOS",
-      "cuenta": "Compresores y Equipos",
-      "cuenta_id": "3525045000691091374",
-      "etapa": "0. Sin Asignar",
-      "jp": "",
-      "fecha_fin": null,
-      "semaforo": "",
-      "modificado": "2026-12-07T17:44:10-06:00"
-    },
-    {
       "id": "3525045000691022096",
       "nombre": "Bell - Asistencia y planificador",
       "cuenta": "Bell Fragances & Flavors",
@@ -16666,17 +16800,6 @@
       "fecha_fin": null,
       "semaforo": "Verde",
       "modificado": "2026-12-07T16:49:19-06:00"
-    },
-    {
-      "id": "3525045000688402121",
-      "nombre": "Implementacion SLYRSA",
-      "cuenta": "SLYRSA",
-      "cuenta_id": "3525045000660585218",
-      "etapa": "3. En Ejecución",
-      "jp": "Ximena Quintero",
-      "fecha_fin": "2027-02-02",
-      "semaforo": "Verde",
-      "modificado": "2026-12-07T16:45:39-06:00"
     },
     {
       "id": "3525045000679871043",
@@ -16776,17 +16899,6 @@
       "fecha_fin": null,
       "semaforo": "Verde",
       "modificado": "2026-12-07T13:08:54-06:00"
-    },
-    {
-      "id": "3525045000690942501",
-      "nombre": "GND PROPERTIES",
-      "cuenta": "GND PROPERTIES",
-      "cuenta_id": "3525045000690942403",
-      "etapa": "3. En Ejecución",
-      "jp": "Luis Cervantes",
-      "fecha_fin": null,
-      "semaforo": "Verde",
-      "modificado": "2026-12-07T13:08:32-06:00"
     },
     {
       "id": "3525045000692320014",
@@ -16965,39 +17077,6 @@
       "modificado": "2026-12-04T16:52:20-06:00"
     },
     {
-      "id": "3525045000689217297",
-      "nombre": "GOLORREY SA DE CV",
-      "cuenta": "JORGE GONZÁLEZ",
-      "cuenta_id": "3525045000684353184",
-      "etapa": "3. En Ejecución",
-      "jp": "Luis Cervantes",
-      "fecha_fin": null,
-      "semaforo": "Verde",
-      "modificado": "2026-12-04T15:50:35-06:00"
-    },
-    {
-      "id": "3525045000689128069",
-      "nombre": "IMPLEMENTACIÓN STEEL DYNAMICS",
-      "cuenta": "STEEL DYNAMICS MEXICO",
-      "cuenta_id": "3525045000677303084",
-      "etapa": "3. En Ejecución",
-      "jp": "Luis Cervantes",
-      "fecha_fin": null,
-      "semaforo": "Verde",
-      "modificado": "2026-12-04T15:43:13-06:00"
-    },
-    {
-      "id": "3525045000691066018",
-      "nombre": "Codemun",
-      "cuenta": "CODEMUN",
-      "cuenta_id": "3525045000674170070",
-      "etapa": "3. En Ejecución",
-      "jp": "Luis Cervantes",
-      "fecha_fin": null,
-      "semaforo": "Verde",
-      "modificado": "2026-12-04T14:54:12-06:00"
-    },
-    {
       "id": "3525045000690389070",
       "nombre": "ASISTENCIA - CI-3 RESERVA",
       "cuenta": "CI-3 RESERVA",
@@ -17051,17 +17130,6 @@
       "fecha_fin": "2027-02-17",
       "semaforo": "Verde",
       "modificado": "2026-12-02T14:55:57-06:00"
-    },
-    {
-      "id": "3525045000669321152",
-      "nombre": "Implementación | TEQUECHONGOS | Asistencia+ WF Vacaciones + WF Permisos",
-      "cuenta": "TEQUECHONGOS MÉXICO",
-      "cuenta_id": "3525045000629886007",
-      "etapa": "4. a) En Marcha Blanca (con pendientes)",
-      "jp": "Rocío Suárez",
-      "fecha_fin": "2027-01-22",
-      "semaforo": "Verde",
-      "modificado": "2026-12-01T18:04:45-06:00"
     },
     {
       "id": "3525045000689761208",
@@ -17174,17 +17242,6 @@
       "modificado": "2026-11-26T08:57:39-06:00"
     },
     {
-      "id": "3525045000681866053",
-      "nombre": "Geotecnica - Asistencia - Planificador Inteligente",
-      "cuenta": "Geotecnia y Supevision Tecnica sa de cv",
-      "cuenta_id": "3525045000647219467",
-      "etapa": "4. a) En Marcha Blanca (con pendientes)",
-      "jp": "Ximena Quintero",
-      "fecha_fin": "2026-12-29",
-      "semaforo": "Verde",
-      "modificado": "2026-11-25T18:12:50-06:00"
-    },
-    {
       "id": "3525045000684325421",
       "nombre": "rh cuspide",
       "cuenta": "RH CUSPIDE",
@@ -17194,17 +17251,6 @@
       "fecha_fin": "2026-12-25",
       "semaforo": "Verde",
       "modificado": "2026-11-25T12:47:23-06:00"
-    },
-    {
-      "id": "3525045000685035147",
-      "nombre": "PRETEXTO RESTAURANTE",
-      "cuenta": "Pretexto Restaurante",
-      "cuenta_id": "3525045000677206660",
-      "etapa": "2. En Planificación",
-      "jp": "Rocío Suárez",
-      "fecha_fin": null,
-      "semaforo": "Verde",
-      "modificado": "2026-11-23T16:42:22-06:00"
     },
     {
       "id": "3525045000649628008",
@@ -17306,17 +17352,6 @@
       "modificado": "2026-11-04T14:29:19-06:00"
     },
     {
-      "id": "3525045000644825010",
-      "nombre": "Migración permisos y vacaciones - Converse",
-      "cuenta": "CONVERSE",
-      "cuenta_id": "3525045000191388216",
-      "etapa": "Detenida",
-      "jp": "Egla Rivas",
-      "fecha_fin": null,
-      "semaforo": "Verde",
-      "modificado": "2026-10-13T11:46:33-06:00"
-    },
-    {
       "id": "3525045000629854006",
       "nombre": "SIES Implementación",
       "cuenta": "SOCIEDAD INDUSTRIAL EQUIPOS Y SERVICIOS SAPI DE CV",
@@ -17340,12 +17375,17 @@
     }
   ],
   "implementaciones_por_cuenta": {
+    "3525045000407719946": 2,
     "3525045000278421021": 1,
     "3525045000310206169": 1,
     "3525045000330710682": 1,
     "3525045000337586202": 1,
     "3525045000401973718": 1,
+    "3525045000232456045": 1,
+    "3525045000324925136": 1,
     "3525045000301538549": 1,
+    "3525045000313669160": 1,
+    "3525045000305828624": 1,
     "3525045000273615028": 2,
     "3525045000293694064": 1,
     "3525045000305241089": 1,
@@ -17447,6 +17487,21 @@
     "3525045000118304484": 2,
     "3525045000297139312": 3,
     "3525045000136022031": 1,
+    "3525045000528255980": 1,
+    "3525045000495419503": 2,
+    "3525045000495404771": 1,
+    "3525045000461676230": 3,
+    "3525045000522024087": 1,
+    "3525045000533201920": 1,
+    "3525045000506213377": 2,
+    "3525045000521214256": 1,
+    "3525045000363350205": 1,
+    "3525045000516683281": 1,
+    "3525045000487258080": 1,
+    "3525045000516029681": 1,
+    "3525045000521739559": 1,
+    "3525045000502787792": 1,
+    "3525045000480962031": 3,
     "3525045000474892437": 1,
     "3525045000493980360": 1,
     "3525045000496045152": 1,
@@ -17492,16 +17547,14 @@
     "3525045000324636081": 2,
     "3525045000235830314": 3,
     "3525045000402924413": 1,
-    "3525045000344765038": 3,
+    "3525045000344765038": 4,
     "3525045000407862390": 1,
     "3525045000437102308": 1,
-    "3525045000691091374": 1,
     "3525045000683334293": 1,
     "3525045000657824196": 1,
     "3525045000647972055": 1,
     "3525045000676278494": 2,
     "3525045000124350083": 1,
-    "3525045000660585218": 2,
     "3525045000648820001": 1,
     "3525045000653514113": 1,
     "3525045000657233438": 4,
@@ -17511,7 +17564,6 @@
     "3525045000684324963": 1,
     "3525045000688240091": 1,
     "3525045000688329980": 1,
-    "3525045000690942403": 1,
     "3525045000654367517": 2,
     "3525045000685276003": 3,
     "3525045000684462054": 1,
@@ -17527,15 +17579,11 @@
     "3525045000690262125": 1,
     "3525045000688266438": 1,
     "3525045000628074709": 3,
-    "3525045000684353184": 1,
-    "3525045000677303084": 1,
-    "3525045000674170070": 1,
     "3525045000684468413": 1,
     "3525045000681857528": 1,
     "3525045000688396323": 1,
     "3525045000682620905": 2,
     "3525045000349800122": 3,
-    "3525045000629886007": 2,
     "3525045000657870401": 1,
     "3525045000674627018": 1,
     "3525045000650473001": 4,
@@ -17547,11 +17595,9 @@
     "3525045000668541840": 1,
     "3525045000678740272": 1,
     "3525045000577986714": 2,
-    "3525045000647219467": 1,
     "3525045000684325337": 1,
     "3525045000675403136": 3,
-    "3525045000461676230": 3,
-    "3525045000677206660": 1,
+    "3525045000660585218": 2,
     "3525045000645797107": 4,
     "3525045000094546145": 4,
     "3525045000335018351": 1,
@@ -17564,7 +17610,6 @@
     "3525045000678740369": 2,
     "3525045000616641169": 2,
     "3525045000672920081": 3,
-    "3525045000480962031": 3,
     "3525045000668240238": 1,
     "3525045000641973236": 3,
     "3525045000630204344": 2,
@@ -17577,7 +17622,6 @@
     "3525045000443231435": 1,
     "3525045000630418441": 3,
     "3525045000625528007": 2,
-    "3525045000191388216": 2,
     "3525045000629830440": 1,
     "3525045000399720662": 1,
     "3525045000643797007": 1,
@@ -17599,20 +17643,33 @@
     "3525045000626989025": 1,
     "3525045000621373229": 1,
     "3525045000580033399": 2,
-    "3525045000651533322": 2,
-    "3525045000623155264": 1,
-    "3525045000561747184": 1,
-    "3525045000642369739": 1,
-    "3525045000569606644": 1,
-    "3525045000687897077": 1,
+    "3525045000629886007": 2,
+    "3525045000691590017": 1,
+    "3525045000684353184": 1,
+    "3525045000691091374": 1,
+    "3525045000655549295": 1,
+    "3525045000677303084": 1,
+    "3525045000191388216": 2,
+    "3525045000674530014": 1,
+    "3525045000674170070": 1,
     "3525045000649620311": 1,
+    "3525045000690262260": 1,
+    "3525045000682777487": 1,
+    "3525045000677206660": 1,
+    "3525045000593366261": 1,
+    "3525045000576839450": 1,
+    "3525045000118274992": 1,
+    "3525045000665859205": 1,
+    "3525045000647219467": 1,
+    "3525045000690942403": 1,
+    "3525045000545668197": 3,
+    "3525045000687897077": 1,
     "3525045000681840460": 1,
     "3525045000633910449": 1,
     "3525045000664793653": 1,
     "3525045000625553101": 1,
     "3525045000642410276": 1,
     "3525045000677049004": 1,
-    "3525045000118274992": 1,
     "3525045000672920288": 1,
     "3525045000646996779": 1,
     "3525045000672591418": 1,
@@ -17635,13 +17692,10 @@
     "3525045000674491198": 1,
     "3525045000646504074": 1,
     "3525045000660101549": 1,
-    "3525045000690262260": 1,
-    "3525045000682777487": 1,
-    "3525045000576839450": 1,
     "3525045000667573186": 1,
-    "3525045000674530014": 1,
     "3525045000676870182": 1,
     "3525045000676853936": 1,
+    "3525045000651533322": 2,
     "3525045000666619636": 1,
     "3525045000647219305": 1,
     "3525045000661355382": 1,
@@ -17693,7 +17747,6 @@
     "3525045000551532404": 1,
     "3525045000408599588": 2,
     "3525045000639884293": 1,
-    "3525045000545668197": 3,
     "3525045000636380233": 1,
     "3525045000631372239": 1,
     "3525045000630200352": 1,
@@ -17754,19 +17807,10 @@
     "3525045000513109886": 1,
     "3525045000508358018": 2,
     "3525045000511180274": 1,
-    "3525045000528255980": 1,
-    "3525045000495419503": 2,
-    "3525045000495404771": 1,
-    "3525045000522024087": 1,
-    "3525045000533201920": 1,
-    "3525045000506213377": 2,
-    "3525045000521214256": 1,
-    "3525045000363350205": 1,
-    "3525045000516683281": 1,
-    "3525045000487258080": 1,
-    "3525045000516029681": 1,
-    "3525045000521739559": 1,
-    "3525045000502787792": 1,
+    "3525045000623155264": 1,
+    "3525045000561747184": 1,
+    "3525045000642369739": 1,
+    "3525045000569606644": 1,
     "3525045000587091816": 1,
     "3525045000561747482": 1,
     "3525045000348478718": 2,
@@ -17870,14 +17914,14 @@
     "3525045000185322073": 1,
     "3525045000409940100": 1,
     "3525045000416558176": 1,
-    "3525045000414155312": 2,
-    "3525045000407719946": 2,
-    "3525045000232456045": 1,
-    "3525045000324925136": 1,
-    "3525045000313669160": 1,
-    "3525045000305828624": 1
+    "3525045000414155312": 2
   },
   "implementaciones_resumen": {
+    "3525045000407719946": [
+      2,
+      0,
+      1
+    ],
     "3525045000278421021": [
       1,
       0,
@@ -17903,7 +17947,27 @@
       0,
       1
     ],
+    "3525045000232456045": [
+      1,
+      0,
+      1
+    ],
+    "3525045000324925136": [
+      1,
+      0,
+      1
+    ],
     "3525045000301538549": [
+      1,
+      0,
+      1
+    ],
+    "3525045000313669160": [
+      1,
+      0,
+      1
+    ],
+    "3525045000305828624": [
       1,
       0,
       1
@@ -18413,6 +18477,81 @@
       0,
       1
     ],
+    "3525045000528255980": [
+      1,
+      0,
+      1
+    ],
+    "3525045000495419503": [
+      2,
+      0,
+      1
+    ],
+    "3525045000495404771": [
+      1,
+      0,
+      1
+    ],
+    "3525045000461676230": [
+      3,
+      0,
+      1
+    ],
+    "3525045000522024087": [
+      1,
+      0,
+      1
+    ],
+    "3525045000533201920": [
+      1,
+      0,
+      1
+    ],
+    "3525045000506213377": [
+      2,
+      0,
+      1
+    ],
+    "3525045000521214256": [
+      1,
+      0,
+      1
+    ],
+    "3525045000363350205": [
+      1,
+      0,
+      1
+    ],
+    "3525045000516683281": [
+      1,
+      0,
+      1
+    ],
+    "3525045000487258080": [
+      1,
+      0,
+      1
+    ],
+    "3525045000516029681": [
+      1,
+      0,
+      1
+    ],
+    "3525045000521739559": [
+      1,
+      0,
+      1
+    ],
+    "3525045000502787792": [
+      1,
+      0,
+      1
+    ],
+    "3525045000480962031": [
+      3,
+      1,
+      1
+    ],
     "3525045000474892437": [
       1,
       0,
@@ -18639,8 +18778,8 @@
       1
     ],
     "3525045000344765038": [
-      3,
-      0,
+      4,
+      1,
       3
     ],
     "3525045000407862390": [
@@ -18652,11 +18791,6 @@
       1,
       0,
       1
-    ],
-    "3525045000691091374": [
-      1,
-      1,
-      0
     ],
     "3525045000683334293": [
       1,
@@ -18680,11 +18814,6 @@
     ],
     "3525045000124350083": [
       1,
-      1,
-      0
-    ],
-    "3525045000660585218": [
-      2,
       1,
       0
     ],
@@ -18729,11 +18858,6 @@
       0
     ],
     "3525045000688329980": [
-      1,
-      1,
-      0
-    ],
-    "3525045000690942403": [
       1,
       1,
       0
@@ -18813,21 +18937,6 @@
       1,
       1
     ],
-    "3525045000684353184": [
-      1,
-      1,
-      0
-    ],
-    "3525045000677303084": [
-      1,
-      1,
-      0
-    ],
-    "3525045000674170070": [
-      1,
-      1,
-      0
-    ],
     "3525045000684468413": [
       1,
       1,
@@ -18852,11 +18961,6 @@
       3,
       0,
       1
-    ],
-    "3525045000629886007": [
-      2,
-      1,
-      0
     ],
     "3525045000657870401": [
       1,
@@ -18913,11 +19017,6 @@
       0,
       1
     ],
-    "3525045000647219467": [
-      1,
-      1,
-      0
-    ],
     "3525045000684325337": [
       1,
       1,
@@ -18928,13 +19027,8 @@
       1,
       0
     ],
-    "3525045000461676230": [
-      3,
-      0,
-      1
-    ],
-    "3525045000677206660": [
-      1,
+    "3525045000660585218": [
+      2,
       1,
       0
     ],
@@ -18998,11 +19092,6 @@
       1,
       0
     ],
-    "3525045000480962031": [
-      3,
-      1,
-      1
-    ],
     "3525045000668240238": [
       1,
       0,
@@ -19061,11 +19150,6 @@
     "3525045000625528007": [
       2,
       0,
-      0
-    ],
-    "3525045000191388216": [
-      2,
-      1,
       0
     ],
     "3525045000629830440": [
@@ -19155,8 +19239,8 @@
     ],
     "3525045000647219629": [
       3,
-      1,
-      0
+      0,
+      1
     ],
     "3525045000626989025": [
       1,
@@ -19173,37 +19257,107 @@
       0,
       2
     ],
-    "3525045000651533322": [
+    "3525045000629886007": [
       2,
       0,
       1
     ],
-    "3525045000623155264": [
+    "3525045000691590017": [
       1,
+      1,
+      0
+    ],
+    "3525045000684353184": [
+      1,
+      1,
+      0
+    ],
+    "3525045000691091374": [
+      1,
+      1,
+      0
+    ],
+    "3525045000655549295": [
+      1,
+      1,
+      0
+    ],
+    "3525045000677303084": [
+      1,
+      1,
+      0
+    ],
+    "3525045000191388216": [
+      2,
       0,
       0
     ],
-    "3525045000561747184": [
+    "3525045000674530014": [
       1,
-      0,
+      1,
       0
     ],
-    "3525045000642369739": [
-      1,
-      0,
-      0
-    ],
-    "3525045000569606644": [
-      1,
-      0,
-      0
-    ],
-    "3525045000687897077": [
+    "3525045000674170070": [
       1,
       1,
       0
     ],
     "3525045000649620311": [
+      1,
+      0,
+      1
+    ],
+    "3525045000690262260": [
+      1,
+      1,
+      0
+    ],
+    "3525045000682777487": [
+      1,
+      1,
+      0
+    ],
+    "3525045000677206660": [
+      1,
+      1,
+      0
+    ],
+    "3525045000593366261": [
+      1,
+      1,
+      0
+    ],
+    "3525045000576839450": [
+      1,
+      1,
+      0
+    ],
+    "3525045000118274992": [
+      1,
+      1,
+      0
+    ],
+    "3525045000665859205": [
+      1,
+      1,
+      0
+    ],
+    "3525045000647219467": [
+      1,
+      1,
+      0
+    ],
+    "3525045000690942403": [
+      1,
+      1,
+      0
+    ],
+    "3525045000545668197": [
+      3,
+      1,
+      0
+    ],
+    "3525045000687897077": [
       1,
       1,
       0
@@ -19234,11 +19388,6 @@
       0
     ],
     "3525045000677049004": [
-      1,
-      1,
-      0
-    ],
-    "3525045000118274992": [
       1,
       1,
       0
@@ -19353,30 +19502,10 @@
       1,
       0
     ],
-    "3525045000690262260": [
-      1,
-      1,
-      0
-    ],
-    "3525045000682777487": [
-      1,
-      1,
-      0
-    ],
-    "3525045000576839450": [
-      1,
-      1,
-      0
-    ],
     "3525045000667573186": [
       1,
       0,
       1
-    ],
-    "3525045000674530014": [
-      1,
-      1,
-      0
     ],
     "3525045000676870182": [
       1,
@@ -19387,6 +19516,11 @@
       1,
       1,
       0
+    ],
+    "3525045000651533322": [
+      2,
+      0,
+      1
     ],
     "3525045000666619636": [
       1,
@@ -19642,11 +19776,6 @@
       1,
       0,
       1
-    ],
-    "3525045000545668197": [
-      3,
-      1,
-      0
     ],
     "3525045000636380233": [
       1,
@@ -19948,70 +20077,25 @@
       0,
       0
     ],
-    "3525045000528255980": [
+    "3525045000623155264": [
       1,
       0,
-      1
+      0
     ],
-    "3525045000495419503": [
-      2,
-      0,
-      1
-    ],
-    "3525045000495404771": [
+    "3525045000561747184": [
       1,
       0,
-      1
+      0
     ],
-    "3525045000522024087": [
+    "3525045000642369739": [
       1,
       0,
-      1
+      0
     ],
-    "3525045000533201920": [
+    "3525045000569606644": [
       1,
       0,
-      1
-    ],
-    "3525045000506213377": [
-      2,
-      0,
-      1
-    ],
-    "3525045000521214256": [
-      1,
-      0,
-      1
-    ],
-    "3525045000363350205": [
-      1,
-      0,
-      1
-    ],
-    "3525045000516683281": [
-      1,
-      0,
-      1
-    ],
-    "3525045000487258080": [
-      1,
-      0,
-      1
-    ],
-    "3525045000516029681": [
-      1,
-      0,
-      1
-    ],
-    "3525045000521739559": [
-      1,
-      0,
-      1
-    ],
-    "3525045000502787792": [
-      1,
-      0,
-      1
+      0
     ],
     "3525045000587091816": [
       1,
@@ -20532,31 +20616,6 @@
       2,
       0,
       0
-    ],
-    "3525045000407719946": [
-      2,
-      0,
-      1
-    ],
-    "3525045000232456045": [
-      1,
-      0,
-      1
-    ],
-    "3525045000324925136": [
-      1,
-      0,
-      1
-    ],
-    "3525045000313669160": [
-      1,
-      0,
-      1
-    ],
-    "3525045000305828624": [
-      1,
-      0,
-      1
     ]
   }
 }
