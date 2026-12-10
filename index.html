@@ -314,8 +314,8 @@ table.mx .mx-h{vertical-align:bottom;padding:4px 0 6px;min-width:34px;max-width:
 table.mx .mx-h span{writing-mode:vertical-rl;transform:rotate(180deg);font-size:10.5px;font-weight:600;color:var(--color-text-secondary);white-space:nowrap;display:inline-block;max-height:120px;overflow:hidden;text-overflow:ellipsis;}
 table.mx .hm-emp{min-width:230px;max-width:260px;padding:6px 10px;font-size:12px;}
 table.mx .mx-tog{cursor:pointer;}table.mx .mx-tog:hover{color:var(--accent-text);}
-table.mx .mx-acc{color:inherit;text-decoration:none;}
-table.mx .mx-acc:hover{color:var(--accent-text);text-decoration:underline;}
+.mx-acc{color:inherit;text-decoration:none;}
+.mx-acc:hover{color:var(--accent-text);text-decoration:underline;}
 .mx-comc{background-image:repeating-linear-gradient(135deg,rgba(255,255,255,.22) 0 4px,transparent 4px 8px)!important;}
 .mx-link-mal{font-size:10.5px;color:#A32D2D;font-weight:700;cursor:help;}
 .mx-impl{text-decoration:none;margin-right:4px;font-size:12px;cursor:pointer;}
@@ -349,6 +349,11 @@ tr.mx-link:hover td{background:var(--color-background-tertiary);}
    (ver minStep en lineChartSVG) y este contenedor es el que se desliza. overscroll-behavior-x evita que el
    gesto se propague al modal y lo cierre de lado en trackpad. */
 .chart-scroll{overflow-x:auto;overflow-y:hidden;overscroll-behavior-x:contain;}
+/* 🔥 retención: botón en el detalle de la cuenta */
+.ret-btn{display:inline-flex;align-items:center;gap:5px;font-size:12px;padding:4px 11px;border-radius:999px;border:0.5px solid var(--color-border-secondary);background:transparent;color:var(--color-text-secondary);cursor:pointer;font-family:inherit;}
+.ret-btn:hover{border-color:#C9452B;color:#A3301A;}
+.ret-btn.on{background:#FDEDE8;border-color:#C9452B;color:#A3301A;font-weight:600;}
+@media (prefers-color-scheme:dark){.ret-btn:hover{border-color:#FF8077;color:#FF9E96;}.ret-btn.on{background:rgba(255,128,119,.16);border-color:#FF8077;color:#FF9E96;}}
 .chart-scroll::-webkit-scrollbar{height:8px;}
 .chart-scroll::-webkit-scrollbar-thumb{background:var(--color-border-secondary);border-radius:4px;}
 .chart-scroll::-webkit-scrollbar-track{background:transparent;}
@@ -1756,9 +1761,11 @@ let APOYO={}; // apoyo/{key}/{persona} = {autor,fecha} — cuentas donde alguien
 let TIEMPO_OP={}; // tiempo_operativo/{pushId} = {kam,clienteId,clienteNombre,minutos,motivo,fecha,nota,creado,autor}
 const TIEMPO_KAMS=['Dafne de la Rosa','Raúl Campos','Karla Patiño'];
 let TAREAS={}; // tareas/{pushId} = {cuentaKey,cuentaNombre,cuentaId,responsable,texto,fechaLimite,+campos de Tony,creado,autor}
-const TAREA_RESPONSABLES=['Fer','Raúl','Dafne','Tony','Karla'];
-// Campos de seguimiento de CS que solo aplican a las tareas de Tony. Catálogo cerrado: se eligen de una lista
-// para que la vista de tareas y el Excel sean agrupables. Se guarda el texto tal cual, no un código.
+const TAREA_RESPONSABLES=['Fer','Raúl','Dafne','Tony','Kenia','Karla'];
+// Tony (José Antonio Garnica) y Kenia son Customer Success. Sus tareas se crean con los mismos campos que las
+// de todos (responsable, texto, fecha límite): el bloque de campos de CS se quitó del formulario el 10-dic-2026
+// a pedido de Fernanda. El catálogo sigue acá SOLO para leer las tareas que ya se habían creado con esos
+// campos: se siguen mostrando en las tarjetas y salen en el Excel si alguna tarea descargada los trae.
 const TAREA_CAMPOS_TONY=[
   // sin opts = texto libre. `titulo` marca el campo que hace de encabezado de la tarea: se pinta como
   // título en las tarjetas en vez de ir en la línea de metadatos con el resto.
@@ -1769,7 +1776,6 @@ const TAREA_CAMPOS_TONY=[
   {k:'estadoTarea',label:'Estado de tarea',opts:['Pendiente','En Proceso','Agendado','Realizado','Cancelado','Reagendado']},
   {k:'estadoLlamada',label:'Estado de llamada',opts:['Pendiente','Contactado','Sin Respuesta','Reprogramado','Contacto Erróneo']}
 ];
-const esTareaTony=r=>String(r||'').trim().toLowerCase()==='tony';
 let TAREA_CUENTA_UID=null; // cuenta abierta en el modal, para refrescar su lista cuando llega un cambio de Firebase
 async function saveTarea(entry){
   if(!fbDb){toast('Necesitas las anotaciones de equipo conectadas para esto — ver pestaña Datos.',true);return false;}
@@ -1837,7 +1843,38 @@ function getAnnot(a){return ANNOTATIONS[annotKey(a)]||null;}
 function applyAnnotationsToAccounts(){ACCOUNTS.forEach(a=>{a._anot=getAnnot(a);a._anotExcluir=!!(a._anot&&a._anot.estado==='excluir');});applyGestionToAccounts();}
 // marca en cada cuenta si tiene apoyo de Tony — separado de si es su CS formal o no. No cambia css/kam/cartera,
 // solo agrega esta bandera para que la vista de Tony (y quien más la necesite) sepa que él también participa ahí.
-function applyApoyoToAccounts(){ACCOUNTS.forEach(a=>{const ap=APOYO[annotKey(a)];a._apoyoTony=!!(ap&&ap.tony);});}
+function applyApoyoToAccounts(){ACCOUNTS.forEach(a=>{const ap=APOYO[annotKey(a)];a._apoyoTony=!!(ap&&ap.tony);a._retencion=(ap&&ap.retencion)||null;});}
+// 🔥 Retención: se marca a mano desde el detalle de la cuenta y se ve como 🔥 en los listados.
+// Vive en apoyo/{key}/retencion —el mismo nodo donde ya vivía el apoyo de Tony— a propósito: es otra marca
+// puesta a mano sobre una cuenta, llega por el listener de `apoyo` que ya existe (se sincroniza sola entre
+// quienes tengan el tablero abierto) y no hace falta tocar las reglas de la base para un nodo nuevo.
+async function toggleRetencion(a){
+  if(!fbDb){toast('Necesitas las anotaciones de equipo conectadas para esto — ver pestaña Datos.',true);return;}
+  const key=annotKey(a),activo=!a._retencion;
+  const ev={evento:activo?'agregado':'quitado',autor:getAutor(),fecha:Date.now()};
+  try{
+    if(activo)await fbDb.ref('apoyo/'+key+'/retencion').set({autor:ev.autor,fecha:ev.fecha});
+    else await fbDb.ref('apoyo/'+key+'/retencion').remove();
+    await fbDb.ref('apoyo_historial/'+key+'/retencion').push(ev); // queda el rastro de cada entrada y salida
+    a._retencion=activo?{autor:ev.autor,fecha:ev.fecha}:null;
+    pintaRetencion(a);
+    toast(activo?'🔥 Cuenta marcada en retención.':'Se quitó la marca de retención.');
+  }catch(e){toast('No se pudo guardar: '+e.message,true);}
+}
+// el botón y el título del modal se repintan al toque, sin esperar el eco de Firebase ni re-abrir el detalle
+function pintaRetencion(a){
+  const btn=$('retencionBtn');
+  if(btn){btn.outerHTML=retencionBtnHTML(a);const nuevo=$('retencionBtn');if(nuevo)nuevo.onclick=()=>toggleRetencion(a);}
+  const h=document.querySelector('#modal .modal-head h2');
+  if(h)h.textContent=(a._retencion?'🔥 ':'')+nombreCuenta(a);
+}
+function retencionBtnHTML(a){
+  const r=a._retencion;
+  const tip=r?`En retención desde el ${r.fecha?new Date(r.fecha).toLocaleDateString('es-MX'):'—'}${r.autor?' · la marcó '+r.autor:''} — clic para quitar la marca`:'Marcar esta cuenta como en retención: aparece con 🔥 en el listado de cuentas';
+  return`<button class="ret-btn${r?' on':''}" id="retencionBtn" title="${esc(tip)}">🔥 ${r?'En retención':'Marcar en retención'}</button>`;
+}
+// 🔥 delante del nombre en los listados, para las cuentas marcadas en retención
+const fuegoRet=a=>a._retencion?'<span title="Cuenta en retención" style="margin-right:3px">🔥</span>':'';
 async function toggleApoyoTony(a,activo){
   if(!fbDb){toast('Necesitas las anotaciones de equipo conectadas para esto — ver pestaña Datos.',true);return;}
   const key=annotKey(a);
@@ -2275,7 +2312,7 @@ function drawCuTable(){
     const sem=a.health?`<span class="dot" style="background:${a.health.flag==='critico'?'#E24B4A':a.health.flag==='atencion'?'#EF9F27':'#639922'}"></span>`:'';
     const score=a._score||0;
     const scoreHtml=`<span style="font-weight:600;color:${score>=55?'#E24B4A':score>=35?'#854F0B':'var(--color-text-secondary)'}">${score}</span>`;
-    html+=`<tr onclick="openDetail('${a._uid}')"><td style="max-width:190px"><div style="font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${esc(a.cliente)}</div>${a.grupo?`<div style="font-size:11px;color:var(--color-text-secondary)">${esc(a.grupo)}</div>`:''}</td><td>${carteraBadge(a.cartera)}</td><td style="font-size:12px;color:var(--color-text-secondary);white-space:nowrap">${esc(a.kam)}</td><td>${csOf(a)?`<span class="badge b-teal">${esc(csOf(a))}</span>`:'<span style="color:var(--color-text-secondary);font-size:11px">—</span>'}</td><td style="font-weight:500;white-space:nowrap">${fmtUSD(a.mrr)}</td><td>${scoreHtml}</td><td>${sparkline(a.meses)}</td><td>${fugaCell(a)}</td><td>${sem}${a.cuadrante?`<span class="badge b-gray">${esc(a.cuadrante)}</span>`:'<span style="color:var(--color-text-secondary);font-size:11px">—</span>'}</td><td>${crossCell(a)}</td></tr>`;
+    html+=`<tr onclick="openDetail('${a._uid}')"><td style="max-width:190px"><div style="font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${fuegoRet(a)}${esc(a.cliente)}</div>${a.grupo?`<div style="font-size:11px;color:var(--color-text-secondary)">${esc(a.grupo)}</div>`:''}</td><td>${carteraBadge(a.cartera)}</td><td style="font-size:12px;color:var(--color-text-secondary);white-space:nowrap">${esc(a.kam)}</td><td>${csOf(a)?`<span class="badge b-teal">${esc(csOf(a))}</span>`:'<span style="color:var(--color-text-secondary);font-size:11px">—</span>'}</td><td style="font-weight:500;white-space:nowrap">${fmtUSD(a.mrr)}</td><td>${scoreHtml}</td><td>${sparkline(a.meses)}</td><td>${fugaCell(a)}</td><td>${sem}${a.cuadrante?`<span class="badge b-gray">${esc(a.cuadrante)}</span>`:'<span style="color:var(--color-text-secondary);font-size:11px">—</span>'}</td><td>${crossCell(a)}</td></tr>`;
   });
   html+='</tbody>';$('cuTable').innerHTML=html;
   $('cuCount').textContent=`${rows.length} cuentas mostradas de ${ACCOUNTS.length}.`;
@@ -2696,7 +2733,7 @@ function renderKamTab(kam,sectionId){
   <div class="card"><h3>Prepipe, pipe y forecast <span class="legend" style="font-weight:400">· deals abiertos en Zoho</span></h3><div id="${sectionId}-pipe"></div></div>
   <div class="card" id="${sectionId}-meta"></div>
   <div class="card"><h3>Deals abiertos en Zoho</h3>
-  <p class="legend">Deals ${kam?'de '+esc(kamShort(kam)):'del equipo'} en Zoho en etapas 1 a 7, agrupados por <strong>Mes cierre Cross/UP</strong> (el mes en que se debería cerrar). Los que no tienen ese campo van al final, en «Sin mes de cierre». Marca los de <strong>cross</strong> para simularlos en la meta de arriba (parte rayada). Clic en la fila para abrir el deal en Zoho. Los <strong>referidos</strong> (propietario en Zoho distinto de KAM México y del KAM, p. ej. un comercial) no se cuentan como propios: se ven solo en el selector <strong>Referido</strong> y no entran al pipe, a las métricas de cierre ni a perdidos.</p>
+  <p class="legend">Deals ${kam?'de '+esc(kamShort(kam)):'del equipo'} en Zoho en etapas 1 a 7, agrupados por <strong>Mes cierre Cross/UP</strong> (el mes en que se debería cerrar). Los que no tienen ese campo van al final, en «Sin mes de cierre». Marca los de <strong>cross</strong> para simularlos en la meta de arriba (parte rayada). Clic en el nombre del cliente para abrir el detalle de la cuenta (y desde ahí su ficha en Zoho); clic en el resto de la fila abre el deal en Zoho. Los <strong>referidos</strong> (propietario en Zoho distinto de KAM México y del KAM, p. ej. un comercial) no se cuentan como propios: se ven solo en el selector <strong>Referido</strong> y no entran al pipe, a las métricas de cierre ni a perdidos.</p>
   <div class="kz-filtros" style="display:flex;gap:8px;flex-wrap:wrap;margin:8px 0">
     ${[['todo','Todo'],['cross','Cross'],['upsell','Up'],['arriendo','Arriendo'],['referido',`Referido (${abiertosRef.length})`]].map(([k,l])=>{const on=dealsProyFilter===k;return`<button class="toggle-chip" data-filtro="${k}"${k==='referido'?' title="Deals donde el KAM aparece en Zoho pero el propietario es otra persona (p. ej. comercial): son referidos, no cuentan como propios"':''} style="background:${on?'#E6F1FB':'transparent'};color:${on?'#185FA5':'var(--color-text-secondary)'};border-color:${on?'#185FA5':'var(--color-border-secondary)'}">${l}</button>`;}).join('')}
   </div>
@@ -2710,7 +2747,7 @@ function renderKamTab(kam,sectionId){
     return `<div style="margin-top:14px">
       <p style="font-weight:600;font-size:13px;margin-bottom:6px">${k==='sin'?'Sin mes de cierre':esc(pfMesLabel(k))} <span class="legend" style="font-weight:400">· ${arr.length} deal${arr.length===1?'':'s'} · ${fmtMXN(tot)}</span></p>
       <div class="table-wrap"><table><thead><tr><th class="nosort" style="width:28px"></th>${thDeal('cliente','Cliente')}${thDeal('producto','Producto')}${thDeal('categoria','Tipo')}${thDeal('etapa','Etapa')}${thDeal('usuarios','Usuarios')}${thDeal('precio','Precio/usuario')}${thDeal('mxn','MXN')}${thDeal('usd','USD')}</tr></thead><tbody>
-        ${arr.map(d=>{const c=kzCategoria(d);const usd=(d.moneda||'').toUpperCase()==='USD';return`<tr class="kz-row" data-url="${mxDealUrl(d)}" style="cursor:pointer"><td><input type="checkbox" class="kz-chk" data-id="${esc(d.id)}"${sel.has(d.id)?' checked':''} style="width:15px;height:15px;cursor:pointer"></td><td style="max-width:170px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis" title="${esc(d.trato)}">${esc(d.cuenta||'—')}<div class="legend">${esc(d.trato)}${kam?'':' · '+esc(kamShort(d.kam))}</div></td><td style="font-size:12px">${esc(d.producto||'—')}</td><td><span class="badge ${c==='cross'?'b-blue':'b-gray'}">${c==='cross'?'Cross':c==='upsell'?'Up':'Arriendo'}</span></td><td><span class="badge" style="background:${ETAPA_COLOR[d.etapa]||'#67718c'};color:#fff">${esc(mxEtapaCorta(d.etapa))}</span></td><td>${d.usuarios!=null?Math.round(d.usuarios).toLocaleString('en-US'):'—'}</td><td>${d.precio_usuario!=null?'$'+(+d.precio_usuario).toLocaleString('en-US',{maximumFractionDigits:2})+(usd?' USD':''):'—'}</td><td style="font-weight:500">${fmtUSD(kzMXN(d))}</td><td style="font-weight:500">${fmtUSD(kzUSD(d))}</td></tr>`;}).join('')}
+        ${arr.map(d=>{const c=kzCategoria(d);const usd=(d.moneda||'').toUpperCase()==='USD';return`<tr class="kz-row" data-url="${mxDealUrl(d)}" style="cursor:pointer"><td><input type="checkbox" class="kz-chk" data-id="${esc(d.id)}"${sel.has(d.id)?' checked':''} style="width:15px;height:15px;cursor:pointer"></td><td style="max-width:170px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis" title="${esc(d.trato)}">${mxCuentaLink(d._acc,esc(d.cuenta||'—'))}<div class="legend">${esc(d.trato)}${kam?'':' · '+esc(kamShort(d.kam))}</div></td><td style="font-size:12px">${esc(d.producto||'—')}</td><td><span class="badge ${c==='cross'?'b-blue':'b-gray'}">${c==='cross'?'Cross':c==='upsell'?'Up':'Arriendo'}</span></td><td><span class="badge" style="background:${ETAPA_COLOR[d.etapa]||'#67718c'};color:#fff">${esc(mxEtapaCorta(d.etapa))}</span></td><td>${d.usuarios!=null?Math.round(d.usuarios).toLocaleString('en-US'):'—'}</td><td>${d.precio_usuario!=null?'$'+(+d.precio_usuario).toLocaleString('en-US',{maximumFractionDigits:2})+(usd?' USD':''):'—'}</td><td style="font-weight:500">${fmtUSD(kzMXN(d))}</td><td style="font-weight:500">${fmtUSD(kzUSD(d))}</td></tr>`;}).join('')}
       </tbody></table></div>
     </div>`;
   }).join(''):`<p class="legend" style="margin-top:8px">Sin deals abiertos ${dealsProyFilter==='todo'?'':dealsProyFilter==='referido'?'referidos ':'de esta categoría '}para este KAM.</p>`}
@@ -2729,7 +2766,7 @@ function renderKamTab(kam,sectionId){
     const tc=r=>r.mxn&&r.usd?r.mxn/r.usd:TC_Q4;
     return`<div class="meta-fact" style="margin-top:12px"><p style="font-weight:600;font-size:13px;margin-bottom:6px">Deals facturados en ${KAM_META_Q} <span class="legend" style="font-weight:400">· ${xFact.length} cuenta${xFact.length===1?'':'n'} para la meta · ${fmtMXN(qMetaMXN)}${xFuera.length?` · ${xFuera.length} no cuenta${xFuera.length===1?'':'n'} (no es cross)`:''} · clic en una tarjeta de % para ocultar</span></p>
       <div class="table-wrap"><table><thead><tr><th class="nosort">Cliente</th><th class="nosort">Producto</th><th class="nosort">Tipo</th><th class="nosort">Estado</th><th class="nosort">Usuarios</th><th class="nosort">Precio/usuario</th><th class="nosort">MXN</th><th class="nosort">USD</th><th class="nosort">Mes</th><th class="nosort">Factura</th></tr></thead><tbody>
-      ${filas.map(({r,cuenta})=>{const c=r.categoria;return`<tr style="cursor:default;${cuenta?'':'opacity:.55'}"${cuenta?'':' title="No cuenta para la meta: la meta es solo cross"'}><td style="max-width:170px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis" title="${esc(r.cliente||'')}">${esc(r.cliente||'—')}${kam?'':`<div class="legend">${esc(kamShort(r.kam))}</div>`}</td><td style="font-size:12px">${esc(r.producto||'—')}</td><td><span class="badge ${c==='cross'?'b-blue':'b-gray'}">${c==='cross'?'Cross':c==='upsell'?'Up':'Arriendo'}</span>${cuenta?'':'<div class="legend">no cuenta</div>'}</td><td><span class="badge" style="background:${ETAPA_COLOR['8. Facturando']||'#639922'};color:#fff">${esc(r.estado)}</span></td><td>${r.usuarios!=null?Math.round(r.usuarios).toLocaleString('en-US'):'—'}</td><td>${r.valorUsuario!=null?'$'+(+r.valorUsuario).toLocaleString('en-US',{maximumFractionDigits:2}):'—'}</td><td style="font-weight:500">${fmtUSD(xMXN(r))}</td><td style="font-weight:500">${fmtUSD(r.usd!=null?r.usd:xMXN(r)/tc(r))}</td><td>${esc(r.mes||'—')}</td><td style="white-space:nowrap">${esc(r.factura||'—')}</td></tr>`;}).join('')}
+      ${filas.map(({r,cuenta})=>{const c=r.categoria;return`<tr style="cursor:default;${cuenta?'':'opacity:.55'}"${cuenta?'':' title="No cuenta para la meta: la meta es solo cross"'}><td style="max-width:170px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis" title="${esc(r.cliente||'')}">${mxCuentaLink(accPorNombre(r.cliente),esc(r.cliente||'—'))}${kam?'':`<div class="legend">${esc(kamShort(r.kam))}</div>`}</td><td style="font-size:12px">${esc(r.producto||'—')}</td><td><span class="badge ${c==='cross'?'b-blue':'b-gray'}">${c==='cross'?'Cross':c==='upsell'?'Up':'Arriendo'}</span>${cuenta?'':'<div class="legend">no cuenta</div>'}</td><td><span class="badge" style="background:${ETAPA_COLOR['8. Facturando']||'#639922'};color:#fff">${esc(r.estado)}</span></td><td>${r.usuarios!=null?Math.round(r.usuarios).toLocaleString('en-US'):'—'}</td><td>${r.valorUsuario!=null?'$'+(+r.valorUsuario).toLocaleString('en-US',{maximumFractionDigits:2}):'—'}</td><td style="font-weight:500">${fmtUSD(xMXN(r))}</td><td style="font-weight:500">${fmtUSD(r.usd!=null?r.usd:xMXN(r)/tc(r))}</td><td>${esc(r.mes||'—')}</td><td style="white-space:nowrap">${esc(r.factura||'—')}</td></tr>`;}).join('')}
       </tbody></table></div></div>`;
   }
   function drawMeta(){
@@ -2758,7 +2795,7 @@ function renderKamTab(kam,sectionId){
     chk.onclick=e=>e.stopPropagation();
     chk.onchange=()=>{if(chk.checked)sel.add(chk.dataset.id);else sel.delete(chk.dataset.id);updateDealsSelectedSummary();};
   });
-  $(sectionId).onclick=e=>{const r=e.target.closest('.kz-row');if(r&&!e.target.closest('input'))window.open(r.dataset.url,'_blank','noopener');};
+  $(sectionId).onclick=e=>{const r=e.target.closest('.kz-row');if(r&&!e.target.closest('input')&&!e.target.closest('a'))window.open(r.dataset.url,'_blank','noopener');};
   $q('.kz-limpiar').onclick=()=>{sel.clear();document.querySelectorAll('#'+sectionId+' .kz-chk').forEach(c=>{c.checked=false;});updateDealsSelectedSummary();};
   document.querySelectorAll('#'+sectionId+' th[data-sort-deal]').forEach(th=>{
     th.style.cursor='pointer';
@@ -2786,6 +2823,7 @@ function renderKams(){
   document.querySelectorAll('#subnav-kams [data-kam]').forEach(b=>{b.classList.toggle('active',b.dataset.kam===KAMS_SEL);
     b.onclick=()=>{KAMS_SEL=b.dataset.kam;renderKams();};});
   mxState.kam=KAMS_SEL;
+  mxBuild(); // empareja cada deal con su cuenta (d._acc): la tabla de deals de abajo la usa para enlazar el nombre
   renderKamTab(KAMS_SEL,'kam-body');
   renderMatriz();
 }
@@ -3390,6 +3428,20 @@ function mxCeldaHTML(c,ref){
   return`<td class="mx-c mx-${t}${com?' mx-comc':''}${c.estancado?' mx-stale':''}" data-r="${ref}" title="${esc(tip)}">${txt}${n}</td>`;
 }
 
+// cuenta de la cartera que corresponde a un nombre suelto (filas de la hoja Ventas 2026, que no traen id):
+// mismo criterio de nombres que usa la pestaña de Fuga
+function accPorNombre(nombre){
+  if(!nombre)return null;
+  const hit=matchFugaToAccount({cliente:nombre});
+  if(hit)return hit;
+  // el Excel suele traer el nombre corto («Grupo Ferrocarrilero» por «GRUPO FERROCARRILERO DEL SURESTE»):
+  // se acepta que uno sea prefijo del otro, pero SOLO si no hay más de un candidato — con dos o más es
+  // preferible dejar el nombre sin enlace que abrir la cuenta equivocada.
+  const l=mxLoose(nombre);
+  if(l.length<5)return null;
+  const cand=ACCOUNTS.filter(a=>{const x=mxLoose(a.cliente);return x===l||x.startsWith(l+' ')||l.startsWith(x+' ');});
+  return cand.length===1?cand[0]:null;
+}
 function mxCuentaLink(a,html){
   // clic → detalle de la cuenta (ahí está el enlace a Zoho)
   if(!a)return html;
@@ -3439,7 +3491,7 @@ function renderMatriz(){
     ${DEALS_DATA.length?`<p class="status-line" style="margin:-6px 0 12px">Deals de Zoho al ${esc((DEALS_META.generado||'').slice(0,10))} · ${DEALS_DATA.length} deals de KAM + ${DEALS_COMERCIAL.length} módulos vendidos por comercial</p>`:'<p class="legend">Todavía no hay deals-mx.json cargado — la matriz solo muestra lo del Excel.</p>'}
   <div class="card" style="padding:.5rem;position:relative"><h3 style="margin:.4rem .5rem .6rem">Matriz por cliente</h3>
   <button class="mx-info-btn${mxState.info?' on':''}" id="mxInfoBtn" title="Ver cómo se lee la matriz">ⓘ Infografía</button>
-  <div class="note-box" id="mxInfo" style="margin:0 .5rem .7rem"${mxState.info?'':' hidden'}><strong>Matriz de módulos complementarios.</strong> Una fila por cliente (las razones sociales se juntan por la columna <strong>Grupo</strong> de MARE MX; si no tiene grupo, la razón social es el cliente). <strong>Manda Zoho</strong>: si hay un deal del módulo, su etapa define el color. Si Zoho no tiene nada, se usa lo que dice el Excel (columnas AT–BH) y la celda va con <strong>borde punteado</strong>. Clic en una celda para ir al deal en Zoho. Clic en el nombre para abrir la cuenta en Zoho; la flecha ▸ despliega sus razones sociales. 🔧 = la cuenta tiene una implementación abierta en Zoho (etapas 0 a 4 o Detenida); clic en 🔧 la abre. Fila <strong>morada</strong> = además es <strong>cliente nuevo</strong>: es su primera y única implementación. Si ya tuvo otras, va solo la 🔧, sin color. El número verde junto al nombre = cuántos módulos complementarios tiene contratados (celdas verdes). <span class="mx-sinmod">⊘</span> = no tiene ningún módulo complementario contratado (ninguna celda verde). <span class="mx-warn">⚠</span> = no tiene ningún deal abierto en Zoho (de ningún producto). No se muestran las razones sociales con cuadrante MARE <strong>Recuperar</strong>.<br>
+  <div class="note-box" id="mxInfo" style="margin:0 .5rem .7rem"${mxState.info?'':' hidden'}><strong>Matriz de módulos complementarios.</strong> Una fila por cliente (las razones sociales se juntan por la columna <strong>Grupo</strong> de MARE MX; si no tiene grupo, la razón social es el cliente). <strong>Manda Zoho</strong>: si hay un deal del módulo, su etapa define el color. Si Zoho no tiene nada, se usa lo que dice el Excel (columnas AT–BH) y la celda va con <strong>borde punteado</strong>. Clic en una celda para ir al deal en Zoho. Clic en el nombre para abrir el detalle de la cuenta (y desde ahí, su ficha en Zoho); la flecha ▸ despliega sus razones sociales. 🔧 = la cuenta tiene una implementación abierta en Zoho (etapas 0 a 4 o Detenida); clic en 🔧 la abre. Fila <strong>morada</strong> = además es <strong>cliente nuevo</strong>: es su primera y única implementación. Si ya tuvo otras, va solo la 🔧, sin color. El número verde junto al nombre = cuántos módulos complementarios tiene contratados (celdas verdes). <span class="mx-sinmod">⊘</span> = no tiene ningún módulo complementario contratado (ninguna celda verde). <span class="mx-warn">⚠</span> = no tiene ningún deal abierto en Zoho (de ningún producto). No se muestran las razones sociales con cuadrante MARE <strong>Recuperar</strong>.<br>
   <span class="mx-leg mx-zv">✓</span> facturando · <span class="mx-leg mx-zv mx-comc">C</span> vendido por comercial (no KAM) · <span class="mx-leg mx-zy">4</span> deal abierto (el número es la etapa) · <span class="mx-leg mx-zy mx-stale">4</span> abierto y sin movimiento hace más de ${MX_ESTANCADO_DIAS} días · <span class="mx-leg mx-zc">❄</span> facturación congelada · <span class="mx-leg mx-zr">✕</span> perdido · <span class="mx-leg mx-xy">OP</span> oportunidad en el Excel sin deal · <span class="mx-leg mx-xr">✕</span> sin oportunidad según Excel · <span class="mx-leg mx-xv">✓</span> OK según Excel, sin deal en Zoho · <span class="mx-leg"></span> nada</div>
   ${kpisHTML}
   <div class="controls" style="margin:0 .5rem .6rem">
@@ -3460,21 +3512,22 @@ function renderMatriz(){
         c.ds.forEach(d=>{if(d.etapa==='8. Facturando'){nFd++;usdF+=kzUSD(d)||0;}else if(mxAbierto(d)&&!d._com){nA++;usdA+=kzUSD(d)||0;}});});
       return{i,nombre:m[1],fz,fx,f:fz+fx,usdF,nFd,nA,usdA};});
     const gNom=g=>(g.miembros.length>1&&g.miembros[0].grupo)||g.miembros[0].cliente;
+    const gAcc=g=>g.miembros.slice().sort((x,y)=>(y.mrr||0)-(x.mrr||0))[0]; // la razón social más grande del grupo
     // detalle al hacer clic en un producto: cuentas con el módulo facturando y deals abiertos de ese módulo
     const detalle=i=>{
       const fact=C.filter(g=>g.celdas[i].s==='zv'||g.celdas[i].s==='xv').sort((x,y)=>(y.mrr||0)-(x.mrr||0));
       const ab=[];C.forEach(g=>g.celdas[i].ds.forEach(d=>{if(mxAbierto(d)&&!d._com)ab.push({g,d});}));
       ab.sort((x,y)=>etapaRank(y.d.etapa)-etapaRank(x.d.etapa)||kzUSD(y.d)-kzUSD(x.d));
       const tFact=fact.length?`<table><thead><tr><th class="nosort">Cliente</th><th class="nosort">Fuente</th><th class="nosort">Deal facturando (USD)</th><th class="nosort">MRR cliente</th><th class="nosort">KAM</th></tr></thead><tbody>${fact.map(g=>{const c=g.celdas[i];const df=c.ds.filter(d=>d.etapa==='8. Facturando');const usd=df.reduce((t,d)=>t+(kzUSD(d)||0),0);
-        return`<tr${df.length?` class="mx-link" data-url="${mxDealUrl(df[0])}"`:' style="cursor:default"'}><td style="font-weight:500">${esc(gNom(g))}${df.length?`<div class="legend">${esc(df.map(d=>d.trato).join(' · '))}</div>`:''}</td><td>${c.s==='zv'?(df.some(d=>d._com)?'Zoho (comercial)':'Zoho'):'<span class="legend">Solo Excel (OK)</span>'}</td><td>${df.length?fmtUSD(usd):'—'}</td><td>${fmtUSD(g.mrr||0)}</td><td>${esc(g.kams.map(kamShort).join(', '))}</td></tr>`;}).join('')}</tbody></table>`:'<p class="legend">Ninguna cuenta lo tiene facturando.</p>';
-      const tAb=ab.length?`<table><thead><tr><th class="nosort">Cliente</th><th class="nosort">Etapa</th><th class="nosort">Sin mover</th><th class="nosort">USD</th><th class="nosort">KAM</th></tr></thead><tbody>${ab.map(({g,d})=>{const dd=mxDias(d);return`<tr class="mx-link" data-url="${mxDealUrl(d)}"><td style="font-weight:500">${esc(gNom(g))}<div class="legend">${esc(d.trato)}</div></td><td><span class="badge" style="background:${ETAPA_COLOR[d.etapa]||'#67718c'};color:#fff">${esc(mxEtapaCorta(d.etapa))}</span></td><td>${dd==null?'—':dd+' días'}</td><td>${fmtUSD(kzUSD(d))}</td><td>${esc(kamShort(d.kam))}</td></tr>`;}).join('')}</tbody></table>`:'<p class="legend">No hay deals abiertos de este módulo.</p>';
+        return`<tr${df.length?` class="mx-link" data-url="${mxDealUrl(df[0])}"`:' style="cursor:default"'}><td style="font-weight:500">${mxCuentaLink(gAcc(g),esc(gNom(g)))}${df.length?`<div class="legend">${esc(df.map(d=>d.trato).join(' · '))}</div>`:''}</td><td>${c.s==='zv'?(df.some(d=>d._com)?'Zoho (comercial)':'Zoho'):'<span class="legend">Solo Excel (OK)</span>'}</td><td>${df.length?fmtUSD(usd):'—'}</td><td>${fmtUSD(g.mrr||0)}</td><td>${esc(g.kams.map(kamShort).join(', '))}</td></tr>`;}).join('')}</tbody></table>`:'<p class="legend">Ninguna cuenta lo tiene facturando.</p>';
+      const tAb=ab.length?`<table><thead><tr><th class="nosort">Cliente</th><th class="nosort">Etapa</th><th class="nosort">Sin mover</th><th class="nosort">USD</th><th class="nosort">KAM</th></tr></thead><tbody>${ab.map(({g,d})=>{const dd=mxDias(d);return`<tr class="mx-link" data-url="${mxDealUrl(d)}"><td style="font-weight:500">${mxCuentaLink(d._acc||gAcc(g),esc(gNom(g)))}<div class="legend">${esc(d.trato)}</div></td><td><span class="badge" style="background:${ETAPA_COLOR[d.etapa]||'#67718c'};color:#fff">${esc(mxEtapaCorta(d.etapa))}</span></td><td>${dd==null?'—':dd+' días'}</td><td>${fmtUSD(kzUSD(d))}</td><td>${esc(kamShort(d.kam))}</td></tr>`;}).join('')}</tbody></table>`:'<p class="legend">No hay deals abiertos de este módulo.</p>';
       return`<tr class="mxp-det"><td colspan="6" style="background:var(--color-background-secondary);padding:10px 12px">
         <p style="font-weight:600;font-size:13px;margin:0 0 6px">Facturando · ${fact.length} cuenta${fact.length===1?'':'s'}</p><div class="table-wrap">${tFact}</div>
         <p style="font-weight:600;font-size:13px;margin:14px 0 6px">Deals abiertos · ${ab.length}</p><div class="table-wrap">${tAb}</div></td></tr>`;};
     const tot=k=>filas.reduce((t,r)=>t+r[k],0);
     const pct=n=>C.length?Math.round(n/C.length*100)+'%':'—';
     return`<div class="card" id="mxProductos"><h3>Resumen por producto cruzado <span class="legend" style="font-weight:400">· cuentas facturando, deals abiertos y USD${mxState.kam?' · '+esc(kamShort(mxState.kam)):''}</span></h3>
-      <p class="legend" style="margin:8px 0">Sobre los ${C.length} clientes de la matriz. <strong>Cuentas facturando</strong> = celda verde: ✓ en Zoho (deal en 8. Facturando) u OK del Excel cuando Zoho no tiene deal. <strong>USD</strong> = valor de los deals en Zoho (TC ${TC_Q4}). Los abiertos son etapas 1 a 7 de los KAM (sin lo de comercial). Clic en un producto para ver sus cuentas; clic en una cuenta abre el deal en Zoho.</p>
+      <p class="legend" style="margin:8px 0">Sobre los ${C.length} clientes de la matriz. <strong>Cuentas facturando</strong> = celda verde: ✓ en Zoho (deal en 8. Facturando) u OK del Excel cuando Zoho no tiene deal. <strong>USD</strong> = valor de los deals en Zoho (TC ${TC_Q4}). Los abiertos son etapas 1 a 7 de los KAM (sin lo de comercial). Clic en un producto para ver sus cuentas; clic en el nombre de una cuenta abre su detalle, y clic en el resto de la fila abre el deal en Zoho.</p>
       <div class="table-wrap"><table><thead><tr><th class="nosort">Producto</th><th class="nosort">Cuentas facturando</th><th class="nosort">Penetración</th><th class="nosort">USD facturando</th><th class="nosort">Deals abiertos</th><th class="nosort">USD en abiertos</th></tr></thead><tbody>
       ${filas.sort((a,b)=>b.f-a.f||b.nA-a.nA).map(r=>{const on=mxState.prodSel===r.i;return`<tr class="mxp-row" data-prod="${r.i}" style="cursor:pointer${on?';background:var(--accent-soft)':''}" title="Clic para ver las cuentas"><td style="font-weight:500">${on?'▾':'▸'} ${esc(r.nombre)}</td><td><strong>${r.f}</strong>${r.fx?` <span class="legend">(${r.fz} Zoho · ${r.fx} solo Excel)</span>`:''}</td><td>${pct(r.f)}</td><td>${r.usdF?fmtUSD(r.usdF)+` <span class="legend">${r.nFd} deal${r.nFd===1?'':'s'}</span>`:'—'}</td><td>${r.nA||'—'}</td><td>${r.usdA?fmtUSD(r.usdA):'—'}</td></tr>${on?detalle(r.i):''}`;}).join('')}
       <tr style="cursor:default;font-weight:700"><td>Total</td><td>${tot('f')}</td><td></td><td>${fmtUSD(tot('usdF'))}</td><td>${tot('nA')}</td><td>${fmtUSD(tot('usdA'))}</td></tr>
@@ -3530,7 +3583,9 @@ function drawMatriz(){
   const ref=o=>{MX.refs.push(o);return MX.refs.length-1;};
   const body=rows.map(g=>{
     const multi=g.miembros.length>1,open=!!mxState.abiertos[g.key];
-    const zp=g.miembros.find(m=>m.zohoId&&!m._linkDudoso)||g.miembros.find(m=>m._linkDudoso);
+    // para el detalle basta cualquier razón social del grupo: antes, si ninguna tenía id de Zoho, el nombre
+    // se quedaba sin enlace y no había forma de abrir la cuenta desde la matriz
+    const zp=g.miembros.find(m=>m.zohoId&&!m._linkDudoso)||g.miembros.find(m=>m._linkDudoso)||g.miembros[0];
     const head=`<tr class="mx-row${g.implNuevo?' mx-impl-row':''}"><td class="hm-emp mx-name" title="${esc(mxSaludTitle(g.miembros))}">${g.impl.length?mxImplIcono(g.impl,g.implTotal):''}${multi?`<span class="mx-tog" data-g="${esc(g.key)}" title="Ver razones sociales">${open?'▾':'▸'}</span>`:''}<span class="mx-nmod${g.nMods?'':' cero'}" title="${g.nMods} módulo${g.nMods===1?'':'s'} complementario${g.nMods===1?'':'s'} contratado${g.nMods===1?'':'s'}">${g.nMods}</span>${g.sinModulo?MX_ICON_SINMOD:''}${g.sinAbierto?'<span class="mx-warn" title="Sin ningún deal abierto en Zoho">⚠</span>':''}${mxCuentaLink(zp,`<b>${esc(g.nombre)}</b>`)}${g.miembros.some(m=>m._linkDudoso)?mxLinkIcono(g.miembros.find(m=>m._linkDudoso)):''}${g.sub?`<div class="legend" style="text-transform:none">${esc(g.sub)}${g.miembros.length>1?' y '+(g.miembros.length-1)+' más':''}</div>`:''}${multi?` <span class="legend">${g.miembros.length} RS</span>`:''}<div class="legend">${esc(g.kams.map(kamShort).join(', '))} · ${fmtUSD(g.mrr)}</div></td>${g.celdas.map(c=>mxCeldaHTML(c,ref({ds:c.ds,raws:c.raws,accs:g.miembros,nombre:g.nombre}))).join('')}</tr>`;
     const subs=multi&&open?g.miembros.map(a=>`<tr class="mx-sub${a._impl.length&&g.implNuevo?' mx-impl-row':''}"><td class="hm-emp" title="${esc(a.cliente+'\n'+mxSaludTitle([a]))}">↳ ${a._impl.length?mxImplIcono(a._impl,Math.max(a._impl.length,IMPL_CONTEO[a.zohoId]||0)):''}${MATRIZ_MODS.some((m,mi)=>{const r=g.celdas[mi].rs.find(x=>x.a===a);return r&&(r.s==='zv'||r.s==='xv');})?'':MX_ICON_SINMOD}${a._deals.some(mxAbierto)?'':'<span class="mx-warn" title="Sin ningún deal abierto en Zoho">⚠</span>'}${mxCuentaLink(a,esc(a.cliente))}${a._linkDudoso?mxLinkIcono(a):''}<div class="legend">${esc(kamShort(a.kam))} · ${fmtUSD(a.mrr)}</div></td>${MATRIZ_MODS.map((m,mi)=>{const r=g.celdas[mi].rs.find(x=>x.a===a);return mxCeldaHTML({s:r.s,ds:r.ds,raws:r.raw?[{a,raw:r.raw}]:[],estancado:r.ds.some(d=>mxAbierto(d)&&!d._com)&&r.ds.filter(d=>mxAbierto(d)&&!d._com).every(d=>(mxDias(d)||0)>MX_ESTANCADO_DIAS),etapa:r.ds.filter(mxAbierto).sort((x,y)=>etapaRank(y.etapa)-etapaRank(x.etapa))[0]?.etapa||null},ref({ds:r.ds,raws:r.raw?[{a,raw:r.raw}]:[],accs:[a],nombre:a.cliente}));}).join('')}</tr>`).join(''):'';
     return head+subs;
@@ -3547,7 +3602,7 @@ function drawMxAbiertos(){
   $('mxTipoDeals').querySelectorAll('.toggle-chip').forEach(b=>b.onclick=e=>{e.stopPropagation();mxState.tipoDeals=b.dataset.tipo;drawMxAbiertos();});
   if(mxState.tipoDeals!=='todo')ds=ds.filter(d=>kzCategoria(d)===mxState.tipoDeals);
   ds.sort((a,b)=>(mxDias(b)||0)-(mxDias(a)||0));
-  $('mxAbiertos').innerHTML=ds.length?`<table><thead><tr><th class="nosort">Cliente</th><th class="nosort">Módulo</th><th class="nosort">Etapa</th><th class="nosort">Sin mover</th><th class="nosort">Usuarios</th><th class="nosort">Precio/usuario</th><th class="nosort">Valor</th><th class="nosort">USD (TC ${TC_Q4})</th><th class="nosort">KAM</th></tr></thead><tbody>${ds.map(d=>{const dd=mxDias(d);const cli=d._acc?(d._acc.grupo||d._acc.cliente):d.cuenta;return`<tr class="mx-link" data-url="${mxDealUrl(d)}"><td style="font-weight:500">${esc(cli)}<div class="legend">${esc(d.trato)}</div></td><td>${esc(MATRIZ_MODS[mxModIdx(d)][1])}</td><td><span class="badge" style="background:${ETAPA_COLOR[d.etapa]||'#67718c'};color:#fff">${esc(mxEtapaCorta(d.etapa))}</span></td><td><span class="badge ${dd>MX_ESTANCADO_DIAS*2?'b-red':dd>MX_ESTANCADO_DIAS?'b-amber':'b-green'}">${dd==null?'—':dd+' días'}</span></td>${mxUsuariosPrecioTD(d)}<td>${mxValorTxt(d)}</td><td>${fmtUSD(kzUSD(d))}</td><td>${esc(kamShort(d.kam))}</td></tr>`;}).join('')}</tbody></table>`:'<p class="legend">No hay deals abiertos de estos módulos.</p>';
+  $('mxAbiertos').innerHTML=ds.length?`<table><thead><tr><th class="nosort">Cliente</th><th class="nosort">Módulo</th><th class="nosort">Etapa</th><th class="nosort">Sin mover</th><th class="nosort">Usuarios</th><th class="nosort">Precio/usuario</th><th class="nosort">Valor</th><th class="nosort">USD (TC ${TC_Q4})</th><th class="nosort">KAM</th></tr></thead><tbody>${ds.map(d=>{const dd=mxDias(d);const cli=d._acc?(d._acc.grupo||d._acc.cliente):d.cuenta;return`<tr class="mx-link" data-url="${mxDealUrl(d)}"><td style="font-weight:500">${mxCuentaLink(d._acc,esc(cli))}<div class="legend">${esc(d.trato)}</div></td><td>${esc(MATRIZ_MODS[mxModIdx(d)][1])}</td><td><span class="badge" style="background:${ETAPA_COLOR[d.etapa]||'#67718c'};color:#fff">${esc(mxEtapaCorta(d.etapa))}</span></td><td><span class="badge ${dd>MX_ESTANCADO_DIAS*2?'b-red':dd>MX_ESTANCADO_DIAS?'b-amber':'b-green'}">${dd==null?'—':dd+' días'}</span></td>${mxUsuariosPrecioTD(d)}<td>${mxValorTxt(d)}</td><td>${fmtUSD(kzUSD(d))}</td><td>${esc(kamShort(d.kam))}</td></tr>`;}).join('')}</tbody></table>`:'<p class="legend">No hay deals abiertos de estos módulos.</p>';
 }
 
 // Métricas de cierre (pestaña KAMs): de los deals que se cerraron en el período, qué % llegó a facturar.
@@ -3618,11 +3673,11 @@ function drawPerdidos(boxId,deals,conKam){
     <div style="display:flex;gap:6px;flex-wrap:wrap;margin:0 0 8px"><span class="legend" style="align-self:center">Razón:</span>${chip('razon','','Todas',!st.razon)}${Object.entries(cRaz).sort((a,b)=>b[1]-a[1]).map(([r,n])=>chip('razon',r,`${r} (${n})`,st.razon===r)).join('')}</div>
     <p class="legend" style="margin:0 0 6px"><strong>${ds.length}</strong> deal${ds.length===1?'':'s'} perdido${ds.length===1?'':'s'} · ${fmtUSD(usd)} (TC ${TC_Q4})</p>
     ${ds.length?`<div class="table-wrap" style="max-height:440px;overflow:auto"><table><thead><tr><th class="nosort">Fecha a perdido</th><th class="nosort">Cliente</th><th class="nosort">Producto</th><th class="nosort">Tipo</th><th class="nosort">Razón</th><th class="nosort">Valor</th><th class="nosort">USD (TC ${TC_Q4})</th>${conKam?'<th class="nosort">KAM</th>':''}</tr></thead><tbody>${ds.map(d=>{const f=perdFecha(d);const cli=d._acc?(d._acc.grupo||d._acc.cliente):d.cuenta;
-      return`<tr class="mx-link perd-row" data-url="${mxDealUrl(d)}" style="cursor:pointer"><td style="white-space:nowrap">${f?esc(f.slice(0,10)):'—'}${f?`<div class="legend">hace ${perdDias(d)} días</div>`:''}</td><td style="font-weight:500">${esc(cli)}<div class="legend">${esc(d.trato)}</div></td><td>${esc(d.producto||'—')}</td><td>${esc({cross:'Cross',upsell:'Up',arriendo:'Arriendo'}[kzCategoria(d)]||'—')}</td><td>${esc(d.razon_perdida||'Sin razón')}${d.razon_perdida_otro?`<div class="legend">${esc(d.razon_perdida_otro)}</div>`:''}</td><td>${mxValorTxt(d)}</td><td>${fmtUSD(kzUSD(d))}</td>${conKam?`<td>${esc(kamShort(d.kam))}</td>`:''}</tr>`;}).join('')}</tbody></table></div>`:'<p class="legend">No hay deals perdidos con estos filtros.</p>'}`;
+      return`<tr class="mx-link perd-row" data-url="${mxDealUrl(d)}" style="cursor:pointer"><td style="white-space:nowrap">${f?esc(f.slice(0,10)):'—'}${f?`<div class="legend">hace ${perdDias(d)} días</div>`:''}</td><td style="font-weight:500">${mxCuentaLink(d._acc,esc(cli))}<div class="legend">${esc(d.trato)}</div></td><td>${esc(d.producto||'—')}</td><td>${esc({cross:'Cross',upsell:'Up',arriendo:'Arriendo'}[kzCategoria(d)]||'—')}</td><td>${esc(d.razon_perdida||'Sin razón')}${d.razon_perdida_otro?`<div class="legend">${esc(d.razon_perdida_otro)}</div>`:''}</td><td>${mxValorTxt(d)}</td><td>${fmtUSD(kzUSD(d))}</td>${conKam?`<td>${esc(kamShort(d.kam))}</td>`:''}</tr>`;}).join('')}</tbody></table></div>`:'<p class="legend">No hay deals perdidos con estos filtros.</p>'}`;
   box.querySelector('.perd-per').onchange=e=>{st.periodo=e.target.value;drawPerdidos(boxId,deals,conKam);};
   box.querySelectorAll('[data-tipo]').forEach(b=>b.onclick=e=>{e.stopPropagation();st.tipo=b.dataset.tipo;drawPerdidos(boxId,deals,conKam);});
   box.querySelectorAll('[data-razon]').forEach(b=>b.onclick=e=>{e.stopPropagation();st.razon=b.dataset.razon;drawPerdidos(boxId,deals,conKam);});
-  box.onclick=e=>{const r=e.target.closest('.perd-row');if(r){e.stopPropagation();window.open(r.dataset.url,'_blank','noopener');}};
+  box.onclick=e=>{const r=e.target.closest('.perd-row');if(r&&!e.target.closest('a')){e.stopPropagation();window.open(r.dataset.url,'_blank','noopener');}};
 }
 
 function drawMxDifs(){
@@ -4133,8 +4188,8 @@ function openDetail(uid){
     ${!h?'<p class="legend" style="margin-top:6px">Sin datos del tablero de salud para esta cuenta.</p>':''}
   </div>`;
   $('modal').innerHTML=`
-    <div class="modal-head"><h2>${esc(nombreCuenta(a))}</h2><button class="close-x" onclick="closeDetail()">×</button></div>
-    <div style="margin-bottom:10px">${carteraBadge(a.cartera)} ${fugaCell(a)} <span class="badge b-gray">${esc(a.kam)}${a._kamReasignado?' · reasignado':''}</span> ${hasCS(a)?`<span class="badge b-teal">Customer Success: ${esc(a.css)}</span>`:'<span class="badge b-gray">Sin Customer Success</span>'} ${a.estado?`<span class="chip">${esc(a.estado)}</span>`:''} ${a.rubro?`<span class="chip">${esc(a.rubro)}</span>`:''} ${zohoCuentaHtml(a)}</div>
+    <div class="modal-head"><h2>${a._retencion?'🔥 ':''}${esc(nombreCuenta(a))}</h2><button class="close-x" onclick="closeDetail()">×</button></div>
+    <div style="margin-bottom:10px">${carteraBadge(a.cartera)} ${fugaCell(a)} <span class="badge b-gray">${esc(a.kam)}${a._kamReasignado?' · reasignado':''}</span> ${hasCS(a)?`<span class="badge b-teal">Customer Success: ${esc(a.css)}</span>`:'<span class="badge b-gray">Sin Customer Success</span>'} ${a.estado?`<span class="chip">${esc(a.estado)}</span>`:''} ${a.rubro?`<span class="chip">${esc(a.rubro)}</span>`:''} ${zohoCuentaHtml(a)} ${retencionBtnHTML(a)}</div>
     ${a.desc?`<p style="font-size:13px;color:var(--color-text-secondary);line-height:1.5;margin-bottom:10px">${esc(a.desc)}</p>`:''}
     ${metricsHtml}
     ${alertsHtml}
@@ -4179,12 +4234,8 @@ function openDetail(uid){
         <div><label class="tarea-label" for="tareaFecha">Fecha límite</label>
           <input type="date" id="tareaFecha" class="tarea-input"></div>
       </div>
-      <label class="tarea-label" for="tareaTexto" id="tareaTextoLbl" style="margin-top:10px">Texto</label>
+      <label class="tarea-label" for="tareaTexto" style="margin-top:10px">Texto</label>
       <textarea id="tareaTexto" class="tarea-input" placeholder="¿Qué hay que hacer en esta cuenta?" style="min-height:64px;resize:vertical"></textarea>
-      <div id="tareaCamposTony" style="display:none;margin-top:10px">
-        <p class="legend" style="margin-bottom:6px">Seguimiento de CS — estos campos solo se piden cuando la tarea es de Tony.</p>
-        <div class="tarea-grid">${TAREA_CAMPOS_TONY.map(c=>`<div><label class="tarea-label" for="tarea_${c.k}">${esc(c.label)}</label>${c.opts?`<select id="tarea_${c.k}" class="tarea-input"><option value="">Sin definir</option>${c.opts.map(o=>`<option value="${esc(o)}">${esc(o)}</option>`).join('')}</select>`:`<input type="text" id="tarea_${c.k}" class="tarea-input" placeholder="Cómo se llama esta tarea">`}</div>`).join('')}</div>
-      </div>
       <div style="margin-top:10px"><button class="btn btn-primary" id="tareaSaveBtn">Crear tarea</button></div>
       <div id="tareaListWrap" style="margin-top:12px"></div>
     </div>
@@ -4206,27 +4257,18 @@ function openDetail(uid){
     el.scrollLeft=target;
   });
   $('apoyoTonyChk').onchange=e=>toggleApoyoTony(a,e.target.checked);
+  $('retencionBtn').onclick=()=>toggleRetencion(a);
   $('anotEstado').value=(a._anot&&a._anot.estado)||'';
   $('anotNota').value=''; // siempre arranca vacío — el último comentario ya se ve abajo en "Historial de comentarios"; precargarlo aquí solo tapaba el placeholder y arriesgaba volver a guardarlo sin querer como si fuera nuevo
   $('anotSaveBtn').onclick=async()=>{const ok=await saveAnnotation(a,$('anotEstado').value,$('anotNota').value.trim());if(ok){closeDetail();}};
   TAREA_CUENTA_UID=uid;
-  // los campos de Tony aparecen y desaparecen según el responsable elegido, sin re-pintar el modal
-  $('tareaResp').onchange=e=>{
-    const tony=esTareaTony(e.target.value);
-    $('tareaCamposTony').style.display=tony?'':'none';
-    // para Tony este texto es la descripción de la causa raíz — así se llama también en el Excel
-    $('tareaTextoLbl').textContent=tony?'Descripción causa raíz':'Texto';
-  };
   $('tareaSaveBtn').onclick=async()=>{
     const resp=$('tareaResp').value,texto=$('tareaTexto').value.trim();
     if(!resp){toast('Elige un responsable para la tarea.',true);return;}
     if(!texto){toast('Escribe de qué se trata la tarea.',true);return;}
     const entry={cuentaKey:annotKey(a),cuentaNombre:a.cliente,cuentaId:a.id||'',responsable:resp,texto,fechaLimite:$('tareaFecha').value||''};
-    // los campos de CS solo se guardan si la tarea es de Tony — si no, ni siquiera están en pantalla
-    if(esTareaTony(resp))TAREA_CAMPOS_TONY.forEach(c=>{const v=$('tarea_'+c.k);if(v&&v.value.trim())entry[c.k]=v.value.trim();});
     if(await saveTarea(entry)){ // se limpia para poder encadenar otra, pero se conserva el responsable
       $('tareaTexto').value='';$('tareaFecha').value='';
-      TAREA_CAMPOS_TONY.forEach(c=>{const v=$('tarea_'+c.k);if(v)v.value='';});
       renderTareasDeCuenta(uid);
     }
   };
@@ -4257,7 +4299,7 @@ function renderTareasDeCuenta(uid){
 function tareaTituloHTML(t){
   return t.nombreTarea?`<div style="font-weight:600">${esc(t.nombreTarea)}</div>`:'';
 }
-// los campos de CS de una tarea de Tony, solo los que vengan llenos
+// campos de CS de las tareas viejas (ya no se piden al crear): se muestran los que vengan llenos
 function tareaExtrasHTML(t){
   const partes=TAREA_CAMPOS_TONY.filter(c=>!c.titulo&&t[c.k]).map(c=>`<strong>${esc(c.label)}:</strong> ${esc(t[c.k])}`);
   return partes.length?`<div class="tarea-extra">${partes.join(' · ')}</div>`:'';
@@ -4380,22 +4422,23 @@ function renderTareas(){
   const buscar=$('tareasBuscar');
   buscar.oninput=e=>{tareasState.q=e.target.value;renderTareas();$('tareasBuscar').focus();};
 }
-// Excel de lo que está filtrado en pantalla. Los 5 campos de Tony van siempre como columnas propias
-// (vacías en las tareas de los demás) para que la hoja se pueda filtrar y tabular sin reacomodar nada.
+// Excel de lo que está filtrado en pantalla. Las columnas de los campos de CS (que ya no se piden al crear una
+// tarea) solo aparecen si alguna de las tareas descargadas las trae: así la hoja no arrastra columnas vacías,
+// pero lo que se registró en su momento tampoco se pierde.
 function tareasDownloadExcel(rows){
   if(!rows||!rows.length){toast('No hay tareas para descargar con estos filtros.',true);return;}
   const hoy=todayISO();
+  const legado=TAREA_CAMPOS_TONY.filter(c=>rows.some(t=>t[c.k]));
   const data=rows.map(t=>{
     const fila={
       'Cuenta':t.cuentaNombre||'',
       'ID Geo':t.cuentaId||'',
       'Responsable':t.responsable||'',
-      'Nombre tarea':t.nombreTarea||'',
-      'Descripción causa raíz':t.texto||'',
+      'Tarea':t.texto||'',
       'Fecha límite':t.fechaLimite||'',
       'Situación':t.hecha?'Lista':!t.fechaLimite?'Sin fecha':t.fechaLimite<hoy?'Vencida':t.fechaLimite===hoy?'Vence hoy':'En plazo'
     };
-    TAREA_CAMPOS_TONY.filter(c=>!c.titulo).forEach(c=>{fila[c.label]=t[c.k]||'';}); // Nombre tarea ya va arriba
+    legado.forEach(c=>{fila[c.label]=t[c.k]||'';});
     fila['Lista']=t.hecha?'Sí':'No';
     fila['Lista el']=t.hechaEl?new Date(t.hechaEl).toLocaleDateString('es-MX'):'';
     fila['Lista por']=t.hechaPor||'';
@@ -4404,7 +4447,9 @@ function tareasDownloadExcel(rows){
     return fila;
   });
   const ws=XLSX.utils.json_to_sheet(data);
-  ws['!cols']=[{wch:34},{wch:14},{wch:12},{wch:30},{wch:46},{wch:13},{wch:12},{wch:18},{wch:24},{wch:24},{wch:14},{wch:16},{wch:7},{wch:12},{wch:12},{wch:12},{wch:14}];
+  ws['!cols']=[{wch:34},{wch:14},{wch:12},{wch:46},{wch:13},{wch:12}]
+    .concat(legado.map(c=>({wch:c.k==='nombreTarea'?30:22})))
+    .concat([{wch:7},{wch:12},{wch:12},{wch:12},{wch:14}]);
   const wb=XLSX.utils.book_new();
   XLSX.utils.book_append_sheet(wb,ws,'Tareas');
   XLSX.writeFile(wb,`tareas_${tareasState.resp?normName(tareasState.resp):'todas'}_${hoy}.xlsx`);
