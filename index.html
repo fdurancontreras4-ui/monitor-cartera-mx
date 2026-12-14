@@ -670,6 +670,46 @@ function saludImplCtl(){
   const chip=(k,l)=>{const on=SALUD_IMPL===k;return`<button class="toggle-chip" onclick="setSaludImpl('${k}')" style="background:${on?'#E6F1FB':'transparent'};color:${on?'#185FA5':'var(--color-text-secondary)'};border-color:${on?'#185FA5':'var(--color-border-secondary)'}">${l}</button>`;};
   return`<div class="controls" style="margin:0 0 10px;align-items:center;gap:6px"><span class="legend" style="font-size:13px">Implementación:</span>${chip('todo','Ver todo')}${chip('excluir','Excluir implementación')}${chip('solo','Solo implementación')}<span class="legend" title="Según Zoho: implementación abierta y ninguna finalizada antes">${n} cuenta${n===1?'':'s'} implementando (CRM)</span></div>`;
 }
+// ---------- Cliente nuevo: su ÚNICA implementación de toda la historia es la que está en curso ----------
+// Más estricto que isImplementando(): aquí no vale que haya implementaciones anteriores, aunque hayan terminado
+// en abandono o rechazo. IMPL_RES[id]=[total, abiertas, finalizadas con éxito] → total 1 y abierta 1.
+// Sirve para descontar del MRR a los clientes que todavía están entrando: facturan, pero aún no terminan de
+// implementar, así que su MRR no es comparable con el de la cartera madura.
+const MESES_FACTURANDO=a=>(a.meses||[]).filter(v=>v!=null&&v>0).length;
+function implEtapaCorta(e){const t=String(e||'').replace(/^\d+\.\s*/,'').replace(/^([a-z])\)\s*/i,'').replace(/^en\s+/i,'');return t||'—';}
+// id de la cuenta de Zoho a la que pertenece esta razón social, para buscarla en el resumen de implementaciones:
+// 1) el link de Zoho de la cartera · 2) la implementación que ya se le emparejó en la matriz · 3) por nombre de
+// la razón social o del grupo contra las implementaciones abiertas (último recurso: así entran los casos en que
+// la implementación está a nombre del corporativo y la cartera trae la razón social suelta).
+function idCuentaImpl(a){
+  if(!IMPL_RES)return null;
+  if(a.zohoId&&IMPL_RES[a.zohoId])return a.zohoId;
+  const im=(a._impl||[]).find(i=>i.cuenta_id&&IMPL_RES[i.cuenta_id]);
+  if(im)return im.cuenta_id;
+  const ks=nameKeys(a.cliente||'').concat(a.grupo?nameKeys(a.grupo):[]);
+  const lo=[mxLoose(a.cliente||''),a.grupo?mxLoose(a.grupo):''].filter(x=>x&&x.length>3);
+  const hit=(IMPL_ZOHO||[]).find(i=>{const ic=i.cuenta||'';return nameKeys(ic).some(k=>ks.includes(k))||lo.includes(mxLoose(ic));});
+  return hit&&IMPL_RES[hit.cuenta_id]?hit.cuenta_id:null;
+}
+function implPrimeraDe(a){
+  const id=idCuentaImpl(a);
+  if(!id)return null;
+  const t=IMPL_RES[id];
+  if(!(t&&t[0]===1&&t[1]===1))return null;
+  const im=(IMPL_ZOHO||[]).find(i=>i.cuenta_id===id)||null;
+  return{id,etapa:im?im.etapa:'',etapaCorta:im?implEtapaCorta(im.etapa):'en curso',fechaFin:im?im.fecha_fin:'',jp:im?im.jp:'',cuentaZoho:im?im.cuenta:'',meses:MESES_FACTURANDO(a)};
+}
+function applyImplPrimeraToAccounts(){ACCOUNTS.forEach(a=>{a._implPrimera=implPrimeraDe(a);});}
+function implPrimeraBadge(a){
+  const p=a._implPrimera;
+  if(!p)return'<span class="legend">—</span>';
+  const tip=`Cliente nuevo: su única implementación en Zoho es la que está en curso (${p.etapa||'abierta'})`
+    +(p.cuentaZoho?` · cuenta en Zoho: ${p.cuentaZoho}`:'')
+    +(p.fechaFin?` · fecha objetivo ${p.fechaFin}`:' · sin fecha objetivo')
+    +(p.jp?` · JP ${p.jp}`:'')
+    +` · lleva ${p.meses} mes${p.meses===1?'':'es'} facturando`;
+  return`<span class="badge b-purple" title="${esc(tip)}">🆕 ${esc(p.etapaCorta)}</span>`;
+}
 // clasifica una cuenta en exactamente una de 4 categorías de gestión, en orden de prioridad — la misma lógica
 // que ya pintaba el fondo de cada tarjeta (gestionClass en prCard), ahora centralizada para reusarla también
 // en el filtro de checkboxes. Si hay nota/responsable pero sin Estado formal elegido (Seguimiento/Resuelta),
@@ -1305,7 +1345,7 @@ function renderResumen(){
   ${HEALTH.loaded?`<div class="note-box" style="font-size:13px"><strong>Salud vigente para todas las métricas:</strong> ${CURRENT_HEALTH_DATE?esc(CURRENT_HEALTH_DATE):'(sin fecha detectada)'} ${CURRENT_HEALTH_FILE?`— archivo <strong>${esc(CURRENT_HEALTH_FILE)}</strong>`:'— archivo no identificado (salud cargada sin nombre de archivo con fecha)'}${CURRENT_HEALTH_SOURCE?` · elegido por: ${esc(CURRENT_HEALTH_SOURCE)}`:''}. Revisa/depura o cambia esto en <strong>Datos → Cartera de salud</strong>.</div>`:''}
   <div class="metrics">
     <div class="metric"><div class="label">Cuentas activas</div><div class="value">${A.length}</div><div class="sub">${SEG_ORDER.map(g=>A.filter(a=>segMRR(a)===g).length+' '+(g==='Enterprise'?'Ent':g==='SMB medium'?'Medium':'Small')).join(' · ')}</div></div>
-    <div class="metric"><div class="label">MRR cartera</div><div class="value">${fmtUSD(mrrTotal)}</div><div class="sub">facturación mensual USD</div></div>
+    <div class="metric"><div class="label">MRR cartera</div><div class="value">${fmtUSD(mrrTotal)}</div><div class="sub">facturación mensual USD${(function(){const n=ACCOUNTS.filter(a=>a._implPrimera),m=n.reduce((t,a)=>t+(a.mrr||0),0);return n.length?`<br><span title="Clientes cuya única implementación en Zoho es la que está en curso — todavía están entrando">🆕 ${fmtUSD(m)} de ${n.length} en 1.ª implementación · sin ellas ${fmtUSD(mrrTotal-m)}</span>`:'';})()}</div></div>
     <div class="metric"><div class="label">Con cross activo</div><div class="value">${Math.round(conCross/N*100)}%</div><div class="sub">${conCross} con módulo OK</div></div>
   </div>
   ${(function(){
@@ -2273,7 +2313,7 @@ function renderTony(){
   buscarInput.oninput=()=>{tonyState.q=buscarInput.value;renderTony();buscarInput.focus();buscarInput.setSelectionRange(buscarInput.value.length,buscarInput.value.length);};
 }
 // ---------- Cuentas ----------
-let cuState={q:'',cartera:'',kam:'',fuga:'',sort:'mrr',dir:-1};
+let cuState={q:'',cartera:'',kam:'',fuga:'',impl:'',sort:'mrr',dir:-1};
 function renderCuentas(){
   ACCOUNTS.forEach(priority); // asegura que _score esté calculado para poder ordenar por Puntaje sin pasar antes por Salud
   const kamOpts=[...new Set(ACCOUNTS.map(a=>a.kam))].sort();
@@ -2283,6 +2323,11 @@ function renderCuentas(){
     <select id="cuCart"><option value="">Toda cartera</option><option>ENTERPRISE</option><option>SMB</option><option>Sin segmento</option></select>
     <select id="cuKam"><option value="">Todo KAM</option>${kamOpts.map(k=>`<option>${esc(k)}</option>`).join('')}</select>
     <select id="cuFuga"><option value="">Toda fuga</option><option>Baja</option><option>Disminución</option><option>Estable</option><option>Crecimiento</option><option>Sin datos</option></select>
+    <select id="cuImpl" title="Cuentas cuya única implementación en Zoho es la que está en curso: clientes nuevos que todavía están entrando">
+      <option value="">Toda implementación</option>
+      <option value="solo">Solo 1.ª implementación</option>
+      <option value="excluir">Sin 1.ª implementación</option>
+    </select>
     <select id="cuSort" title="También puedes hacer clic en cualquier encabezado de la tabla para ordenar por esa columna">
       <option value="mrr:-1">Ordenar: MRR (mayor a menor)</option>
       <option value="mrr:1">Ordenar: MRR (menor a mayor)</option>
@@ -2292,34 +2337,88 @@ function renderCuentas(){
     </select>
   </div>
   <div class="card" style="padding:0.5rem 0.75rem"><div class="table-wrap"><table id="cuTable"></table></div></div>
-  <p class="status-line" id="cuCount"></p>`;
-  $('cuCart').value=cuState.cartera;$('cuKam').value=cuState.kam;$('cuFuga').value=cuState.fuga;
+  <p class="status-line" id="cuCount"></p>
+  <p class="legend" id="cuImplNota" style="margin-top:4px"></p>
+  <div style="margin-top:8px"><button class="btn" id="cuExcelBtn" style="font-size:12px;padding:5px 12px">⬇ Descargar Excel de lo filtrado</button></div>`;
+  $('cuCart').value=cuState.cartera;$('cuKam').value=cuState.kam;$('cuFuga').value=cuState.fuga;$('cuImpl').value=cuState.impl;
   $('cuQ').oninput=e=>{cuState.q=e.target.value;drawCuTable();};
-  ['cuCart','cuKam','cuFuga'].forEach((id,k)=>{$(id).onchange=e=>{cuState[['cartera','kam','fuga'][k]]=e.target.value;drawCuTable();};});
+  ['cuCart','cuKam','cuFuga','cuImpl'].forEach((id,k)=>{$(id).onchange=e=>{cuState[['cartera','kam','fuga','impl'][k]]=e.target.value;drawCuTable();};});
+  $('cuExcelBtn').onclick=()=>cuentasDownloadExcel();
   $('cuSort').onchange=e=>{const[s,d]=e.target.value.split(':');cuState.sort=s;cuState.dir=+d;drawCuTable();};
   drawCuTable();
 }
-function drawCuTable(){
+// las filas que se están viendo en la pestaña Cuentas — las comparten la tabla y la descarga a Excel
+function cuentasFiltradas(){
   let rows=ACCOUNTS.filter(a=>{
     if(cuState.cartera&&a.cartera!==cuState.cartera)return false;
     if(cuState.kam&&a.kam!==cuState.kam)return false;
     if(cuState.fuga&&a.fuga!==cuState.fuga)return false;
+    if(cuState.impl==='solo'&&!a._implPrimera)return false;
+    if(cuState.impl==='excluir'&&a._implPrimera)return false;
     if(cuState.q){const q=cuState.q.toLowerCase();if(!([a.cliente,a.grupo,a.rubro].filter(Boolean).join(' ').toLowerCase().includes(q)))return false;}
     return true;});
   const sg={mrr:a=>a.mrr||0,puntaje:a=>a._score||0,cliente:a=>a.cliente.toLowerCase(),cartera:a=>a.cartera,kam:a=>a.kam,fuga:a=>a.fuga};
   rows.sort((x,y)=>{const f=sg[cuState.sort];let A=f(x),B=f(y);return A<B?-1*cuState.dir:A>B?cuState.dir:0;});
+  return rows;
+}
+function drawCuTable(){
+  const rows=cuentasFiltradas();
   const th=(k,l,cls='')=>`<th class="${cls}" data-sort="${k}">${l}${cuState.sort===k?(cuState.dir>0?' ▲':' ▼'):''}</th>`;
-  let html=`<thead><tr>${th('cliente','Cliente')}${th('cartera','Cartera')}${th('kam','KAM')}<th class="nosort">CS</th>${th('mrr','MRR')}${th('puntaje','Puntaje')}<th class="nosort">Tendencia</th>${th('fuga','Fuga')}<th class="nosort">Semáforo</th><th class="nosort">Cross</th></tr></thead><tbody>`;
+  let html=`<thead><tr>${th('cliente','Cliente')}<th class="nosort" title="Cliente nuevo: su única implementación en Zoho es la que está en curso">1.ª impl.</th>${th('cartera','Cartera')}${th('kam','KAM')}<th class="nosort">CS</th>${th('mrr','MRR')}${th('puntaje','Puntaje')}<th class="nosort">Tendencia</th>${th('fuga','Fuga')}<th class="nosort">Semáforo</th><th class="nosort">Cross</th></tr></thead><tbody>`;
   rows.forEach(a=>{
     const sem=a.health?`<span class="dot" style="background:${a.health.flag==='critico'?'#E24B4A':a.health.flag==='atencion'?'#EF9F27':'#639922'}"></span>`:'';
     const score=a._score||0;
     const scoreHtml=`<span style="font-weight:600;color:${score>=55?'#E24B4A':score>=35?'#854F0B':'var(--color-text-secondary)'}">${score}</span>`;
-    html+=`<tr onclick="openDetail('${a._uid}')"><td style="max-width:190px"><div style="font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${fuegoRet(a)}${esc(a.cliente)}</div>${a.grupo?`<div style="font-size:11px;color:var(--color-text-secondary)">${esc(a.grupo)}</div>`:''}</td><td>${carteraBadge(a.cartera)}</td><td style="font-size:12px;color:var(--color-text-secondary);white-space:nowrap">${esc(a.kam)}</td><td>${csOf(a)?`<span class="badge b-teal">${esc(csOf(a))}</span>`:'<span style="color:var(--color-text-secondary);font-size:11px">—</span>'}</td><td style="font-weight:500;white-space:nowrap">${fmtUSD(a.mrr)}</td><td>${scoreHtml}</td><td>${sparkline(a.meses)}</td><td>${fugaCell(a)}</td><td>${sem}${a.cuadrante?`<span class="badge b-gray">${esc(a.cuadrante)}</span>`:'<span style="color:var(--color-text-secondary);font-size:11px">—</span>'}</td><td>${crossCell(a)}</td></tr>`;
+    html+=`<tr onclick="openDetail('${a._uid}')"><td style="max-width:190px"><div style="font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${fuegoRet(a)}${esc(a.cliente)}</div>${a.grupo?`<div style="font-size:11px;color:var(--color-text-secondary)">${esc(a.grupo)}</div>`:''}</td><td>${implPrimeraBadge(a)}</td><td>${carteraBadge(a.cartera)}</td><td style="font-size:12px;color:var(--color-text-secondary);white-space:nowrap">${esc(a.kam)}</td><td>${csOf(a)?`<span class="badge b-teal">${esc(csOf(a))}</span>`:'<span style="color:var(--color-text-secondary);font-size:11px">—</span>'}</td><td style="font-weight:500;white-space:nowrap">${fmtUSD(a.mrr)}</td><td>${scoreHtml}</td><td>${sparkline(a.meses)}</td><td>${fugaCell(a)}</td><td>${sem}${a.cuadrante?`<span class="badge b-gray">${esc(a.cuadrante)}</span>`:'<span style="color:var(--color-text-secondary);font-size:11px">—</span>'}</td><td>${crossCell(a)}</td></tr>`;
   });
   html+='</tbody>';$('cuTable').innerHTML=html;
-  $('cuCount').textContent=`${rows.length} cuentas mostradas de ${ACCOUNTS.length}.`;
+  // MRR de lo que se está viendo + cuánto de eso es de clientes en su primera implementación: ese es el número
+  // que hay que descontar si se quiere mirar el MRR de la cartera ya madura.
+  const mrrVisto=rows.reduce((t,a)=>t+(a.mrr||0),0);
+  const nuevas=rows.filter(a=>a._implPrimera),mrrNuevas=nuevas.reduce((t,a)=>t+(a.mrr||0),0);
+  $('cuCount').innerHTML=`${rows.length} cuentas mostradas de ${ACCOUNTS.length} · MRR <strong>${fmtUSD(mrrVisto)}</strong>.`;
+  $('cuImplNota').innerHTML=!nuevas.length
+    ?(cuState.impl==='excluir'?'Sin cuentas en primera implementación en esta vista (es el filtro que está puesto).':'Ninguna de estas cuentas está en su primera implementación.')
+    :cuState.impl==='solo'
+      ?`🆕 <strong>${nuevas.length}</strong> cuentas en su primera implementación · <strong>${fmtUSD(mrrNuevas)}</strong> para descontar del MRR.`
+      :`🆕 <strong>${nuevas.length}</strong> en su primera implementación (${fmtUSD(mrrNuevas)}) — MRR sin ellas: <strong>${fmtUSD(mrrVisto-mrrNuevas)}</strong>.`;
   $('cuTable').querySelectorAll('th[data-sort]').forEach(t=>t.onclick=()=>{const k=t.dataset.sort;if(cuState.sort===k)cuState.dir*=-1;else{cuState.sort=k;cuState.dir=(k==='mrr'||k==='puntaje')?-1:1;}drawCuTable();});
   if($('cuSort'))$('cuSort').value=cuState.sort+':'+cuState.dir; // mantiene el select sincronizado aunque se ordene haciendo clic en un encabezado
+}
+
+// Excel de lo que está filtrado en Cuentas. Lleva el campo de primera implementación para poder descontar
+// esas cuentas del MRR en la hoja, sin tener que cruzarlas a mano contra Zoho.
+function cuentasDownloadExcel(){
+  const rows=cuentasFiltradas();
+  if(!rows.length){toast('No hay cuentas para descargar con estos filtros.',true);return;}
+  const data=rows.map(a=>{
+    const p=a._implPrimera;
+    return{
+      'Cliente':a.cliente||'',
+      'Grupo':a.grupo||'',
+      'ID Geo':a.id||'',
+      'Cartera':a.cartera||'',
+      'KAM':a.kam||'',
+      'CS':csOf(a)||'',
+      'MRR USD':Math.round(a.mrr||0),
+      'Primera implementación en curso':p?'Sí':'No',
+      'MRR a descontar':p?Math.round(a.mrr||0):0,
+      'Etapa implementación':p?p.etapa:'',
+      'Fecha objetivo':p?(p.fechaFin||''):'',
+      'JP implementación':p?(p.jp||''):'',
+      'Cuenta en Zoho (implementación)':p?(p.cuentaZoho||''):'',
+      'Meses facturando':MESES_FACTURANDO(a),
+      'Puntaje':a._score||0,
+      'Fuga':a.fuga||'',
+      'Estado de salud':a.health&&a.health.flag?({critico:'Crítico',atencion:'En riesgo',ok:'Saludable'})[a.health.flag]||a.health.flag:'Sin dato'
+    };
+  });
+  const ws=XLSX.utils.json_to_sheet(data);
+  ws['!cols']=[{wch:40},{wch:20},{wch:12},{wch:12},{wch:18},{wch:18},{wch:11},{wch:16},{wch:14},{wch:32},{wch:13},{wch:18},{wch:28},{wch:10},{wch:9},{wch:12},{wch:14}];
+  const wb=XLSX.utils.book_new();
+  XLSX.utils.book_append_sheet(wb,ws,'Cuentas');
+  XLSX.writeFile(wb,`cuentas_${cuState.impl==='solo'?'primera-implementacion_':''}${todayISO()}.xlsx`);
+  toast(`Excel con ${rows.length} cuentas descargado.`);
 }
 
 // ---------- Fuga ----------
@@ -4208,7 +4307,7 @@ function openDetail(uid){
   </div>`;
   $('modal').innerHTML=`
     <div class="modal-head"><h2>${a._retencion?'🔥 ':''}${esc(nombreCuenta(a))}</h2><button class="close-x" onclick="closeDetail()">×</button></div>
-    <div style="margin-bottom:10px">${carteraBadge(a.cartera)} ${fugaCell(a)} <span class="badge b-gray">${esc(a.kam)}${a._kamReasignado?' · reasignado':''}</span> ${hasCS(a)?`<span class="badge b-teal">Customer Success: ${esc(a.css)}</span>`:'<span class="badge b-gray">Sin Customer Success</span>'} ${a.estado?`<span class="chip">${esc(a.estado)}</span>`:''} ${a.rubro?`<span class="chip">${esc(a.rubro)}</span>`:''} ${zohoCuentaHtml(a)} ${retencionBtnHTML(a)}</div>
+    <div style="margin-bottom:10px">${carteraBadge(a.cartera)} ${fugaCell(a)} <span class="badge b-gray">${esc(a.kam)}${a._kamReasignado?' · reasignado':''}</span> ${hasCS(a)?`<span class="badge b-teal">Customer Success: ${esc(a.css)}</span>`:'<span class="badge b-gray">Sin Customer Success</span>'} ${a.estado?`<span class="chip">${esc(a.estado)}</span>`:''} ${a.rubro?`<span class="chip">${esc(a.rubro)}</span>`:''} ${zohoCuentaHtml(a)}${a._implPrimera?' '+implPrimeraBadge(a):''} ${retencionBtnHTML(a)}</div>
     ${a.desc?`<p style="font-size:13px;color:var(--color-text-secondary);line-height:1.5;margin-bottom:10px">${esc(a.desc)}</p>`:''}
     ${metricsHtml}
     ${alertsHtml}
@@ -4475,7 +4574,7 @@ function tareasDownloadExcel(rows){
   toast('Descargando '+rows.length+' tareas…');
 }
 const RENDER={resumen:renderResumen,prioridad:renderPrioridad,priorizar:renderPriorizar,semanal:renderSemanal,tony:renderTony,cuentas:renderCuentas,fuga:renderFuga,disminuciones:renderDisminuciones,facturcritica:renderFacturCritica,cross:renderCross,upsell:renderUpsell,kams:renderKams,tiempoRegistrar:renderTiempoRegistrar,tiempoRecuento:renderTiempoRecuento,implementacion:renderImplementacion,tareas:renderTareas,sinuso:renderSinUso,pipeline:renderPipeline,datos:renderDatos};
-function renderAll(){applyAnnotationsToAccounts();applyApoyoToAccounts();Object.keys(RENDER).forEach(k=>{if($(k).classList.contains('active'))RENDER[k]();});updateSubtitle();}
+function renderAll(){applyAnnotationsToAccounts();applyApoyoToAccounts();applyImplPrimeraToAccounts();Object.keys(RENDER).forEach(k=>{if($(k).classList.contains('active'))RENDER[k]();});updateSubtitle();}
 function updateSubtitle(){$('subtitle').innerHTML=`${ACCOUNTS.length} cuentas · ${SOURCE.length>34?esc(SOURCE.slice(0,34))+'…':esc(SOURCE)}${HEALTH.loaded?` · <span style="color:#3B6D11" title="${CURRENT_HEALTH_FILE?esc(CURRENT_HEALTH_FILE):''}">salud vigente: ${CURRENT_HEALTH_DATE?esc(CURRENT_HEALTH_DATE):'activa'}${CURRENT_HEALTH_FILE?' ('+esc(CURRENT_HEALTH_FILE)+')':''}</span>`:''} · <span title="Última vez que se (re)cargaron los datos">↻ ${fmtReload()}</span>`;}
 // mapa: id de sección real -> id de grupo (pestaña principal) al que pertenece
 const SECTION_GROUP={resumen:'resumen',prioridad:'salud',priorizar:'salud',semanal:'salud',tony:'salud',cuentas:'cuentasg',sinuso:'cuentasg',fuga:'fugag',disminuciones:'fugag',facturcritica:'fugag',cross:'venta',upsell:'venta',kams:'kams',tiempoRegistrar:'tiempo',tiempoRecuento:'tiempo',implementacion:'implementacion',tareas:'tareas',pipeline:'pipeline',datos:'datos'};
