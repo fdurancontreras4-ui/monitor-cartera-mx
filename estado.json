@@ -1,0 +1,18 @@
+{
+  "generado": "2026-12-18T16:51:06-06:00",
+  "cartera": {
+    "archivo": "cartera.xlsx",
+    "publicado": "2026-12-18T13:10:41-06:00",
+    "origen_guardado": "2026-12-18T11:48:00-06:00",
+    "bytes": 721141
+  },
+  "deals": {
+    "archivo": "deals-mx.json",
+    "sincronizado": "2026-12-17T10:24:07-06:00",
+    "total": 538
+  },
+  "salud": {
+    "archivo": "salud-mx-14diciembre.xlsx",
+    "publicado": "2026-12-14T17:44:22-06:00"
+  }
+}

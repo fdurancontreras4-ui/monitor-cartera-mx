@@ -40,5 +40,10 @@ cp "$TMP" "$DESTINO"
 cd "$REPO"
 git add cartera.xlsx
 git commit -q -m "cartera: actualiza desde Cuentas Postventa (guardado $MOD)" -- cartera.xlsx
+# estado.json (qué hora tiene cada dato en el tablero) se arma desde git, así que va después del commit
+# y se funde en él para que se publiquen juntos
+python3 -I "$REPO/scripts/estado-datos.py" | sed 's/^/  /'
+git add estado.json
+git commit -q --amend --no-edit
 git push -q origin main
 echo "  ✓ cartera.xlsx actualizado y publicado (Excel guardado $MOD) · $(git log --oneline -1)"

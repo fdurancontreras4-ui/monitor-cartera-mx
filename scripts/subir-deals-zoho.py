@@ -381,6 +381,9 @@ def publicar(payload, dry_run, push, forzar_commit_vacio=False):
     ok(f"escrito {DESTINO.name}")
 
     git("add", "--", DESTINO.name)
+    # estado.json: cuándo se sincronizó cada fuente (lo lee el tablero y lo muestra bajo el título)
+    subprocess.run([sys.executable, "-I", str(REPO / "scripts" / "estado-datos.py")], check=False)
+    git("add", "--", "estado.json")
     if not git("diff", "--cached", "--name-only") and not forzar_commit_vacio:
         morir("No hay nada que commitear — el archivo ya estaba así.")
     mensaje = f"pipeline: sincroniza deals de Zoho ({payload['total']} deals, {payload['generado'][:10]})"
