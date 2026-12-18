@@ -6,9 +6,20 @@ set -euo pipefail
 ORIGEN="$HOME/Library/CloudStorage/OneDrive-VictoriaS.A/PostVenta/Cuentas Postventa.xlsx"
 REPO="$(cd "$(dirname "$0")/.." && pwd)"
 DESTINO="$REPO/cartera.xlsx"
-DRY=0; [ "${1:-}" = "--dry-run" ] && DRY=1
+DRY=0; for a in "$@"; do [ "$a" = "--dry-run" ] && DRY=1; done
 
 [ -f "$ORIGEN" ] || { echo "✗ No encuentro $ORIGEN (¿OneDrive sincronizado?)"; exit 1; }
+
+# Si OneDrive no está corriendo, la copia local quedó congelada en la última vez que sincronizó.
+# Subir eso es peor que no subir nada: el tablero se vería al día mostrando datos viejos.
+# Con --sin-onedrive se salta esta comprobación (para subir a propósito lo que haya en disco).
+if [ "${1:-}" != "--sin-onedrive" ] && ! pgrep -x OneDrive >/dev/null 2>&1; then
+  echo "✗ OneDrive no está corriendo: «Cuentas Postventa» en este Mac puede estar viejo. No subo nada."
+  echo "  Abre OneDrive (Aplicaciones → OneDrive), espera a que el ícono diga «Actualizado» y vuelve a correr esto."
+  exit 2
+fi
+EDAD=$(( ( $(date +%s) - $(stat -f %m "$ORIGEN") ) / 86400 ))
+[ "$EDAD" -ge 7 ] && echo "  ⚠ el Excel local no cambia hace $EDAD días; si en la nube sí lo editaste, OneDrive no está bajando los cambios."
 TMP="$(mktemp -d)/cartera.xlsx"
 cp "$ORIGEN" "$TMP"   # en OneDrive «solo en la nube» esto fuerza la descarga
 

@@ -5,7 +5,7 @@ Mantiene el tablero de GitHub Pages al día solo: cada pocos minutos mira el Exc
 de cartera.xlsx). GitHub Pages republica el tablero en ~1 minuto.
 
     python3 scripts/auto-cartera.py configurar      # una vez: lo deja corriendo (cada 10 min)
-    python3 scripts/auto-cartera.py configurar --cada 5 --con-deals
+    python3 scripts/auto-cartera.py configurar --cada 5
     python3 scripts/auto-cartera.py estado          # qué hay en el Excel, en el repo y en GitHub
     python3 scripts/auto-cartera.py pasada          # una revisión a mano (es lo que corre launchd)
     python3 scripts/auto-cartera.py desinstalar     # lo apaga
@@ -18,7 +18,11 @@ OneDrive» → Permitir). Es el mismo truco de sincronizar-cartera-mac.py.
 
 El trabajo pesado lo hace scripts/copiar-cartera.sh, que valida el Excel antes de
 pisar nada y hace commit SOLO de cartera.xlsx. El Excel de OneDrive solo se lee.
-Con --con-deals, además refresca los deals de Zoho (scripts/subir-deals-zoho.py).
+Solo la cartera. Los deals de Zoho los refresca la tarea programada de Claude
+«deals-mx-diario» (9:00 y 15:00), porque leer Zoho necesita el conector MCP y
+subir-deals-zoho.py no tiene credenciales a propósito (el repo es público).
+Esa misma tarea ya corre copiar-cartera.sh dos veces al día; esto solo achica
+la espera a minutos para cuando guardas el Excel a media mañana.
 
 Necesita la Mac prendida y la sesión abierta. Log: ~/Library/Logs/monitor-cartera-auto.log
 Solo usa la librería estándar de Python 3.
@@ -59,7 +63,7 @@ def leer_config():
     try:
         return json.loads(CONFIG.read_text(encoding="utf-8"))
     except Exception:
-        return {"cada": 600, "deals": False}
+        return {"cada": 600}
 
 
 def corre(cmd, titulo):
@@ -73,23 +77,31 @@ def corre(cmd, titulo):
     return r.returncode == 0
 
 
+def onedrive_corriendo():
+    return subprocess.run(["pgrep", "-x", "OneDrive"], capture_output=True).returncode == 0
+
+
 def pasada():
-    cfg = leer_config()
     if not ORIGEN.exists():
         log(f"✗ no encuentro el Excel en OneDrive ({ORIGEN}). ¿OneDrive sincronizando?")
         return 1
+    # Guarda clave: si OneDrive no está corriendo, la copia local está congelada en la última
+    # vez que sincronizó. Subir eso al tablero es peor que no subir nada, porque se ve al día.
+    if not onedrive_corriendo():
+        log("✗ OneDrive no está corriendo: la copia local puede estar vieja. No subo nada.")
+        log("  Abre OneDrive (Aplicaciones → OneDrive), espera a que diga «Actualizado» y vuelve a probar.")
+        return 2
+    edad = (dt.datetime.now() - dt.datetime.fromtimestamp(ORIGEN.stat().st_mtime)).days
+    if edad >= 7:
+        log(f"⚠ el Excel local no cambia hace {edad} días; si en la nube sí lo editaste, OneDrive no está bajando los cambios.")
     log(f"revisando el Excel (guardado {dt.datetime.fromtimestamp(ORIGEN.stat().st_mtime):%Y-%m-%d %H:%M})")
     ok = corre(["bash", str(REPO / "scripts" / "copiar-cartera.sh")], "copiar-cartera.sh")
-    if cfg.get("deals"):
-        deals = REPO / "scripts" / "subir-deals-zoho.py"
-        if deals.exists():
-            log("refrescando deals de Zoho")
-            ok = corre([sys.executable, str(deals)], "subir-deals-zoho.py") and ok
     return 0 if ok else 1
 
 
 def estado():
     cfg = leer_config()
+    print("OneDrive           :", "✓ corriendo (sincronizando)" if onedrive_corriendo() else "✗ NO está corriendo — la copia local está congelada")
     print(f"Excel en OneDrive : ", end="")
     if ORIGEN.exists():
         st = ORIGEN.stat()
@@ -103,7 +115,7 @@ def estado():
                          cwd=str(REPO), capture_output=True, text=True).stdout.strip()
     print("Último commit     :", ult or "(ninguno)")
     cargado = subprocess.run(["launchctl", "list", ETIQUETA], capture_output=True, text=True).returncode == 0
-    print("Automático        :", f"sí, cada {cfg.get('cada', 600)//60} min" + (" (con deals)" if cfg.get("deals") else "") if cargado else "no (apagado)")
+    print("Automático        :", f"sí, cada {cfg.get('cada', 600)//60} min" if cargado else "no (lo corre la tarea deals-mx-diario, 9:00 y 15:00)")
     if LOG.exists():
         print(f"\nÚltimas líneas del log ({LOG}):")
         for linea in LOG.read_text(encoding='utf-8', errors='replace').splitlines()[-6:]:
@@ -127,11 +139,11 @@ def crear_app():
     print(f"✓ app creada en {APP}")
 
 
-def configurar(minutos, con_deals):
+def configurar(minutos):
     if not ORIGEN.exists():
         sys.exit(f"✗ No encuentro {ORIGEN}\n  Abre OneDrive y asegúrate de que la carpeta PostVenta esté sincronizada.")
     CONFIG.parent.mkdir(parents=True, exist_ok=True)
-    CONFIG.write_text(json.dumps({"cada": minutos * 60, "deals": con_deals}), encoding="utf-8")
+    CONFIG.write_text(json.dumps({"cada": minutos * 60}), encoding="utf-8")
     os.chmod(CONFIG, 0o600)
     print("✓ configuración guardada en", CONFIG)
 
@@ -151,7 +163,7 @@ def configurar(minutos, con_deals):
     with PLIST.open("wb") as f:
         plistlib.dump(plist, f)
     subprocess.run(["launchctl", "load", str(PLIST)], check=True)
-    print(f"✓ queda revisando cada {minutos} minutos" + (" (cartera + deals)" if con_deals else " (cartera)"))
+    print(f"✓ queda revisando la cartera cada {minutos} minutos")
     print("  Si aparece «“Actualizar Cartera” quiere acceder a archivos de OneDrive», pulsa Permitir.")
     print("  Para ver cómo va:  python3 scripts/auto-cartera.py estado")
 
@@ -169,7 +181,7 @@ if __name__ == "__main__":
         minutos = 10
         if "--cada" in sys.argv:
             minutos = max(1, int(sys.argv[sys.argv.index("--cada") + 1]))
-        configurar(minutos, "--con-deals" in sys.argv)
+        configurar(minutos)
     elif cmd == "pasada":
         sys.exit(pasada())
     elif cmd == "estado":
