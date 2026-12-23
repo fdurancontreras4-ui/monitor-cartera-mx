@@ -4616,7 +4616,7 @@ function pintaFrescura(){
   };
   pieza('Cuentas Postventa guardado',hCar,24*5,c.publicado?'Publicado en el tablero el '+fmtFechaCorta(c.publicado):'');
   pieza('Deals de Zoho sincronizados',hDea,36,d.total!=null?d.total+' deals':'');
-  el.innerHTML=partes.join(' · ');
+  el.innerHTML=partes.join('<br>');
 }
 async function cargaEstado(){
   try{const r=await fetch('./estado.json?_='+Date.now(),{cache:'no-store'});if(!r.ok)return;ESTADO=await r.json();pintaFrescura();}catch(e){/* sin estado.json (Replit, archivo local): no se muestra nada */}
