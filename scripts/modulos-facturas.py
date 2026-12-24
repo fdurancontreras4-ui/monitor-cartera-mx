@@ -43,6 +43,7 @@ def etiqueta(m):
 def leer_facturas(ruta, corte, tc):
     wb = openpyxl.load_workbook(ruta, read_only=True, data_only=True)
     montos = collections.defaultdict(float)  # (cliente, mes, concepto) -> MXN
+    usu = collections.defaultdict(lambda: [0.0, 0.0])  # (cliente, mes) -> [usuarios, MXN de las líneas de asistencia con usuarios]
     nombres = {}
     for r in wb["CONSULTA DE FACTURAS"].iter_rows(min_row=3, values_only=True):
         rfc, nombre, mes, tipo, sub = r[0], r[1], r[14], r[13], r[10]
@@ -60,13 +61,16 @@ def leer_facturas(ruta, corte, tc):
         if str(r[7]).upper() == "USD":
             sub *= tc
         montos[k, m, concepto] += sub
+        if concepto == "ASIS" and isinstance(r[8], (int, float)) and r[8]:
+            usu[k, m][0] += r[8]
+            usu[k, m][1] += sub
         if k not in nombres or m >= nombres[k][0]:
             nombres[k] = (m, str(nombre).strip())
     datos = collections.defaultdict(lambda: collections.defaultdict(dict))
     for (k, m, c), v in montos.items():
         if v > 0.5:
             datos[k][m][c] = v
-    return datos, {k: v[1] for k, v in nombres.items()}
+    return datos, {k: v[1] for k, v in nombres.items()}, usu
 
 
 def leer_cartera(ruta):
@@ -95,7 +99,7 @@ def main():
     ap.add_argument("--tc", type=float, default=18.0, help="MXN por USD para las facturas en dólares")
     a = ap.parse_args()
     corte = tuple(map(int, a.corte.split("-")))
-    datos, nombres = leer_facturas(a.facturas, corte, a.tc)
+    datos, nombres, usu = leer_facturas(a.facturas, corte, a.tc)
     cartera = leer_cartera(RAIZ / "cartera.xlsx")
     info = lambda k: cartera.get(k) or cartera.get("N:" + norm(nombres[k]))
     tiene_mod = lambda c: any(x != "ASIS" for x in c)
@@ -137,6 +141,8 @@ def main():
                          "rfc": "" if k.startswith("N:") else k,
                          "kam": i[0] if i else "Sin cuenta en cartera", "cartera": i[1] if i else "",
                          "desde": etiqueta(con[0]), "meses": len(con), "activo": activo, "ref": etiqueta(ref),
+                         "hist": {etiqueta(m): {("Accesos (paquete)" if x == "PAQ" else x): round(v) for x, v in d[m].items() if x != "ASIS"}
+                                  for m in con if m >= (2022, 1) and ("ASIS" in d[m] or "PAQ" in d[m])},  # misma base que la tabla
                          "asis": round(asis), "mod": round(separable),
                          "pct": round(separable / asis * 100, 1) if asis and separable else None,
                          "mods": mods})
@@ -145,6 +151,38 @@ def main():
     salida = {"corte": etiqueta(corte), "tc": a.tc, "generado": dt.date.today().isoformat(),
               "fuente": Path(a.facturas).name, "meses": meses, "clientes": clientes}
     (RAIZ / "modulos.json").write_text(json.dumps(salida, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+
+    # ---- precio de asistencia por usuario (todas las razones sociales con asistencia en los últimos 12 meses) ----
+    def resta_meses(m, n):
+        i = m[0] * 12 + m[1] - 1 - n
+        return (i // 12, i % 12 + 1)
+    def precio(k, m):
+        u, monto = usu.get((k, m), (0, 0))
+        return round(monto / u, 2) if u and monto > 0 else None
+    cuentas = []
+    for k, d in datos.items():
+        ms = sorted(m for m, c in d.items() if "ASIS" in c and m <= corte)
+        if not ms or ms[-1] < resta_meses(corte, 11):
+            continue
+        ref = ms[-1]
+        p = precio(k, ref)
+        if p is None:
+            continue
+        i = info(k)
+        cuentas.append({"cliente": i[2] if i else nombres[k], "factura": nombres[k],
+                        "rfc": "" if k.startswith("N:") else k, "ref": etiqueta(ref),
+                        "usuarios": round(usu[k, ref][0]), "precio": p,
+                        "hace12": precio(k, resta_meses(ref, 12))})
+    cuentas.sort(key=lambda x: x["cliente"].lower())
+    (RAIZ / "asistencia.json").write_text(json.dumps(
+        {"corte": etiqueta(corte), "tc": a.tc, "generado": dt.date.today().isoformat(), "fuente": Path(a.facturas).name,
+         "nota": "precio = subtotal de las líneas de asistencia ÷ usuarios facturados, en MXN sin IVA (dólares a tc)",
+         "cuentas": cuentas}, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    print("asistencia.json:", len(cuentas), "razones sociales con precio por usuario")
+    # control: la lista de clientes con módulo en cada mes debe coincidir con el conteo de la tabla
+    for f in meses:
+        n = sum(1 for c in clientes if f["mes"] in c["hist"])
+        assert n == f["cross"], (f["mes"], n, f["cross"])
 
     for f in meses[-12:]:
         print(f["mes"], f["base"], f["cross"], f"{f['cross'] / f['base'] * 100:.1f}%",

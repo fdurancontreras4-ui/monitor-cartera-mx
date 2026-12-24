@@ -175,6 +175,26 @@ tr:last-child td{border-bottom:none;}
 @media (max-width:560px){.mod-grid{grid-template-columns:1fr;}}
 .mod-item{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:12px;padding:5px 9px;border-radius:6px;background:var(--color-background-secondary);}
 .mod-item .raw{font-size:10px;color:var(--color-text-secondary);}
+.info-i{display:inline-flex;align-items:center;justify-content:center;width:18px;height:18px;border-radius:50%;border:1.5px solid var(--accent-strong);background:transparent;color:var(--accent-text);font:italic 700 11px/1 Georgia,serif;cursor:pointer;padding:0;margin-left:6px;vertical-align:middle;}
+.info-i:hover,.info-i.on{background:var(--accent-soft);}
+.info-box{background:var(--color-background-secondary);border:1px solid var(--color-border-tertiary);border-left:3px solid var(--accent);border-radius:8px;padding:10px 14px;font-size:12.5px;line-height:1.6;margin:-.6rem 0 1rem;}
+.card .info-box{margin:0 0 .8rem;}.info-box p{margin:0 0 6px;}.info-box p:last-child{margin:0;}
+.metric .label .info-i{margin-left:5px;}
+tr.mf-mes{cursor:pointer;}tr.mf-mes:hover td{background:var(--accent-soft);}tr.mf-mes.sel td{background:var(--accent-soft);font-weight:600;}
+.mt-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px;margin-bottom:6px;}
+.mt{border:1.5px solid var(--color-border-secondary);border-radius:10px;padding:9px 11px;font-size:12px;line-height:1.35;background:var(--color-background-secondary);color:var(--color-text-secondary);}
+.mt b{display:block;font-size:12.5px;color:var(--color-text-primary);margin-bottom:2px;}
+.mt .st{font-size:10.5px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;}
+.mt .why{margin-top:4px;font-size:11.5px;}
+.mt-ok{background:#EAF3DE;border-color:#639922;color:#27500A;}.mt-ok b{color:#173404;}
+.mt-no{background:#FCEBEB;border-color:#E24B4A;color:#791F1F;}.mt-no b{color:#501313;}
+.mt-op{background:#FAEEDA;border-color:#EF9F27;color:#633806;}.mt-op b{color:#412402;}
+.mt-no .why.sin{font-style:italic;font-weight:600;}
+@media (prefers-color-scheme:dark){
+  .mt-ok{background:#173404;border-color:#639922;color:#C0DD97;}.mt-ok b{color:#EAF3DE;}
+  .mt-no{background:#501313;border-color:#E24B4A;color:#F7C1C1;}.mt-no b{color:#FCEBEB;}
+  .mt-op{background:#412402;border-color:#EF9F27;color:#FAC775;}.mt-op b{color:#FAEEDA;}
+}
 .sec-title{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--color-text-secondary);margin:14px 0 8px;}
 .big-bars{display:flex;align-items:flex-end;gap:10px;height:90px;padding-top:6px;}
 .big-bars .bb{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;}
@@ -1324,6 +1344,7 @@ function renderResumen(){
   const totCuentas=kamCuentasEntries.reduce((s,[,v])=>s+v.cuentas,0),totRazones=kamCuentasEntries.reduce((s,[,v])=>s+v.razones,0);
   const cuMap={};A.forEach(a=>{const k=a.cuadrante||'Sin clasificar';cuMap[k]=(cuMap[k]||0)+1;});
   const cus=Object.entries(cuMap).sort((x,y)=>y[1]-x[1]);const cuMax=Math.max(...cus.map(c=>c[1]),1);
+  // OJO: la tarjeta «Sistema de nómina» está oculta hasta tener información nueva (a.nomina / a.sistemaNomina se siguen leyendo del Excel)
   const nomYes=A.filter(a=>/^s[ií]$/i.test(String(a.nomina||'').trim())).length;
   const pctNomina=Math.round(nomYes/N*100);
   const sisMap={};A.forEach(a=>{if(a.sistemaNomina&&a.sistemaNomina.trim())sisMap[a.sistemaNomina.trim()]=(sisMap[a.sistemaNomina.trim()]||0)+1;});
@@ -1346,7 +1367,12 @@ function renderResumen(){
   <div class="metrics">
     <div class="metric"><div class="label">Cuentas activas</div><div class="value">${A.length}</div><div class="sub">${SEG_ORDER.map(g=>A.filter(a=>segMRR(a)===g).length+' '+(g==='Enterprise'?'Ent':g==='SMB medium'?'Medium':'Small')).join(' · ')}</div></div>
     <div class="metric"><div class="label">MRR cartera</div><div class="value">${fmtUSD(mrrTotal)}</div><div class="sub">facturación mensual USD${(function(){const n=ACCOUNTS.filter(a=>a._implPrimera),m=n.reduce((t,a)=>t+(a.mrr||0),0);return n.length?`<br><span title="Clientes cuya única implementación en Zoho es la que está en curso — todavía están entrando">🆕 ${fmtUSD(m)} de ${n.length} en 1.ª implementación · sin ellas ${fmtUSD(mrrTotal-m)}</span>`:'';})()}</div></div>
-    <div class="metric"><div class="label">Con cross activo</div><div class="value">${Math.round(conCross/N*100)}%</div><div class="sub">${conCross} con módulo OK</div></div>
+    ${(function(){
+      // % de razones sociales con un módulo complementario FACTURADO en el último mes ÷ razones sociales facturadas ese mes (modulos.json, sale de las facturas)
+      if(MODFACT&&MODFACT.meses&&MODFACT.meses.length){const u=MODFACT.meses[MODFACT.meses.length-1];
+        return`<div class="metric" style="cursor:pointer" onclick="show('cross')" title="Ver el detalle en Venta → Cross-sell"><div class="label">Con cross activo</div><div class="value">${mfPct(u.cross,u.base)}</div><div class="sub">${u.cross} de ${u.base} razones sociales facturadas en ${mfMes(u.mes)} traen un módulo facturado</div></div>`;}
+      return`<div class="metric"><div class="label">Con cross activo</div><div class="value">${Math.round(conCross/N*100)}%</div><div class="sub">${conCross} con módulo OK (Excel) · cargando facturación…</div></div>`;
+    })()}
   </div>
   ${(function(){
     // MRR por segmento según la facturación actual de cartera.xlsx (segMRR), no el segmento de salud
@@ -1384,15 +1410,6 @@ function renderResumen(){
       <tr style="font-weight:700;border-top:1.5px solid var(--color-border-secondary)"><td>Total</td><td>${totCuentas}</td><td>${totRazones}</td><td style="color:var(--color-text-secondary)">${totRazones>totCuentas?'+'+(totRazones-totCuentas):'—'}</td></tr>
     </tbody></table></div>
   </div>
-  <div class="card"><h3>Sistema de nómina</h3>
-    <div class="metrics" style="margin-bottom:.9rem">
-      <div class="metric"><div class="label">Nos usa para pagar nómina</div><div class="value" style="color:#639922">${pctNomina}%</div><div class="sub">${nomYes} de ${A.length} cuentas</div></div>
-    </div>
-    <div class="sec-title" style="margin-top:0">Por marca/sistema <span style="font-weight:400;text-transform:none;letter-spacing:normal;color:var(--color-text-secondary)">· ${sisConDato} de ${A.length} cuentas con el dato lleno</span></div>
-    ${sisEntries.length?sisEntries.map(([k,v])=>`<div class="bar-row"><div class="bar-label">${esc(k)}</div><div class="bar-track"><div class="bar-fill" style="width:${Math.round(v/sisMax*100)}%;background:#378ADD"></div></div><div class="bar-num">${v} <span style="opacity:.6">(${Math.round(v/A.length*100)}%)</span></div></div>`).join(''):'<p class="legend">Aún no hay ninguna cuenta con el campo "Sistema de nómina" lleno en cartera.xlsx.</p>'}
-    <p class="legend" style="margin-top:8px">"Nos usa para pagar nómina" viene del campo <strong>Nos usa para pagar nómina?</strong> de la cartera (aparte de esto). El desglose de arriba es de la columna nueva <strong>Sistema de nómina</strong> y solo muestra las <strong>${sisConDato}</strong> cuentas que ya la tienen llena — las otras <strong>${sisSinDato}</strong> (${Math.round(sisSinDato/A.length*100)}%) no aparecen en las barras para no aplastarlas visualmente mientras el dato se sigue llenando semana a semana; van entrando solas según Fernanda las complete.</p>
-  </div>
-  <div class="card"><h3>Top 8 a priorizar</h3>${A.slice().map(a=>{priority(a);return a;}).sort((x,y)=>y._score-x._score).slice(0,8).map((a,i)=>prCard(a,i+1)).join('')}<p class="status-line">Abre <strong>Salud</strong> para la lista completa por KAM, el foco de prevención de churn y el detalle de criterios.</p></div>
   <div class="card"><h3>Salud por tamaño de empresa <span style="font-weight:400;color:var(--color-text-secondary)">· clic en "crít" para ver las cuentas</span></h3>
     ${(function(){const brackets=['Sin usuarios','1–9','10–49','50–99','100–199','200–499','500–999','1.000–1.999','2.000–4.999'];const data=brackets.map(g=>({g,sano:0,riesgo:0,crit:0,total:0}));ACCOUNTS.forEach(a=>{const row=data.find(t=>t.g===sizeBracket(a.usuarios));if(!row)return;row.total++;if(isCritica(a))row.crit++;else if(isRiesgo(a))row.riesgo++;else row.sano++;});return data.filter(s=>s.total>0).map(s=>{const t=s.total||1;const seg=(n,c,clk)=>n?`<span style="width:${(n/t*100)}%;background:${c}${clk?';cursor:pointer':''}" title="${n}${clk?' críticas — clic para ver':''}" ${clk?`onclick="tamShow('${s.g}')"`:''}></span>`:'';return`<div class="health-row"><div class="health-label">${esc(s.g)}</div><div class="health-bar">${seg(s.sano,'#639922')}${seg(s.riesgo,'#EF9F27')}${seg(s.crit,'#E24B4A',true)}</div><div class="health-num">${s.total} · <span style="${s.crit?'cursor:pointer;color:#A32D2D;font-weight:600;text-decoration:underline':''}${tamSel===s.g?';background:#FCEBEB;border-radius:4px;padding:0 3px':''}" ${s.crit?`onclick="tamShow('${s.g}')"`:''}>${s.crit} crít</span></div></div>`;}).join('');})()}
     <p class="legend" style="margin-top:8px"><span class="dot" style="background:#639922"></span>Saludable <span class="dot" style="background:#EF9F27;margin-left:8px"></span>En riesgo <span class="dot" style="background:#E24B4A;margin-left:8px"></span>Crítico. Tramo por <strong>usuarios potenciales</strong> de cada cuenta de la cartera; respeta las consideraciones (congeladas, etc.). Clic en el número de críticas para desplegar la lista.</p>
@@ -1436,6 +1453,7 @@ function renderPrioridad(){
     <div class="metric mclick" onclick="prSet('atrisk','sin')"><div class="label">En riesgo SIN CS</div><div class="value" style="color:#E24B4A">${sinCS.length}</div><div class="sub">${fmtUSD(sinCSmonto)}/mes · priorizar →</div></div>
   </div>
   ${sinCS.length?`<div class="callout"><strong>${sinCS.length} cuentas en riesgo o críticas no tienen Customer Success</strong> y representan <strong>${fmtUSD(sinCSmonto)}/mes</strong>. Son la prioridad de prevención de churn: asignar gestión antes de que la facturación caiga.<br><button onclick="prSet('atrisk','sin')">Ver solo sin CS en Salud - Segmentos →</button></div>`:''}
+  <div class="card"><h3>Top 8 a priorizar <span style="font-weight:400;color:var(--color-text-secondary);font-size:12px">· por puntaje de prioridad (MRR, fuga, salud, marcaje)</span></h3>${ACCOUNTS.slice().map(a=>{priority(a);return a;}).sort((x,y)=>y._score-x._score).slice(0,8).map((a,i)=>prCard(a,i+1)).join('')}<p class="status-line">Para la lista completa por KAM y el detalle de criterios, abre <strong>Segmentada</strong>.</p></div>
   <div class="card"><h3>Indicadores por segmento <span style="font-weight:400;color:var(--color-text-secondary);font-size:12px">· clic en un número para ver las cuentas</span></h3>
     <div class="table-wrap"><table><thead><tr><th>Segmento</th><th class="nosort">Cuentas</th><th class="nosort">Críticas</th><th class="nosort">En riesgo</th><th class="nosort">Saludables</th><th class="nosort">En riesgo sin CS</th><th class="nosort">MRR expuesto</th></tr></thead><tbody>
     ${SEG_ORDER.map(seg=>{const arr=ACCOUNTS.filter(saludImplOk).filter(a=>segOf(a)===seg);const crit=arr.filter(isCritica),ries=arr.filter(a=>isRiesgo(a)&&!isCritica(a)),sano=arr.filter(a=>!isCritica(a)&&!isRiesgo(a));const sinCSn=crit.concat(ries).filter(a=>!hasCS(a));const mrrExp=crit.concat(ries).reduce((s,a)=>s+(a.mrr||0),0);const sel=e=>(segSel.seg===seg&&segSel.estado===e)?'outline:2px solid var(--accent);outline-offset:-2px;border-radius:6px;':'';return `<tr><td style="font-weight:500">${SEG_LBL[seg]}</td><td>${arr.length}</td><td style="cursor:pointer;${sel('critica')}" onclick="segShow('${seg}','critica')"><span class="badge b-red">${crit.length}</span></td><td style="cursor:pointer;${sel('riesgo')}" onclick="segShow('${seg}','riesgo')"><span class="badge b-amber">${ries.length}</span></td><td style="cursor:pointer;${sel('sano')}" onclick="segShow('${seg}','sano')"><span class="badge b-green">${sano.length}</span></td><td>${sinCSn.length}</td><td style="font-weight:500">${fmtUSD(mrrExp)}</td></tr>`;}).join('')}
@@ -2628,33 +2646,70 @@ async function copyKamFacturTSV(idx){
 }
 
 // ---------- Módulos complementarios según facturación (modulos.json, lo arma scripts/modulos-facturas.py) ----------
-let MODFACT=null;const modfactState={q:'',kam:'',ver:'activos'};
+let MODFACT=null;const modfactState={q:'',kam:'',ver:'activos',mes:''};
 const mfMes=m=>MONTHS_SHORT[+m.slice(5)-1]+' '+m.slice(0,4);
 const mfMxn=v=>v==null?'—':'$'+Math.round(v).toLocaleString('es-MX');
 const mfPct=(a,b)=>b?(a/b*100).toFixed(1)+'%':'—';
 const mfDesde=m=>(m==='2022-01'?'≤ ':'')+mfMes(m);
+let ASIST=null,ASIST_IDX=null;
 async function cargaModulos(){
-  try{const r=await fetch('./modulos.json?_='+Date.now(),{cache:'no-store'});if(!r.ok)return;MODFACT=await r.json();renderCross();}catch(e){/* sin modulos.json: la pestaña queda como antes */}
+  try{const r=await fetch('./modulos.json?_='+Date.now(),{cache:'no-store'});if(r.ok)MODFACT=await r.json();}catch(e){/* sin modulos.json: la pestaña queda como antes */}
+  try{const r=await fetch('./asistencia.json?_='+Date.now(),{cache:'no-store'});if(r.ok){ASIST=await r.json();ASIST_IDX=null;}}catch(e){/* sin asistencia.json: el detalle no muestra precio por usuario */}
+  if(MODFACT){renderCross();if($('resumen').classList.contains('active'))renderResumen();}
 }
+// ---------- botón ⓘ con explicación desplegable (el estado abierto/cerrado sobrevive a los re-render) ----------
+const INFO_OPEN={};
+function infoBtn(k){return`<button type="button" class="info-i${INFO_OPEN[k]?' on':''}" onclick="infoToggle('${k}',this);event.stopPropagation()" title="Ver explicación" aria-label="Información: ver explicación">i</button>`;}
+function infoBox(k,html){return`<div class="info-box" id="info-${k}"${INFO_OPEN[k]?'':' hidden'}>${html}</div>`;}
+function infoToggle(k,b){INFO_OPEN[k]=!INFO_OPEN[k];const e=document.getElementById('info-'+k);if(e)e.hidden=!INFO_OPEN[k];if(b)b.classList.toggle('on',!!INFO_OPEN[k]);}
+// precio de asistencia por usuario de una cuenta (asistencia.json): cruza por nombre contra la razón social de cartera o la de la factura
+function asistenciaDe(a){
+  if(!ASIST)return null;
+  if(!ASIST_IDX){ASIST_IDX={};ASIST.cuentas.forEach(c=>{[c.cliente,c.factura].forEach(n=>{const k=normName(n);if(!k)return;(ASIST_IDX[k]=ASIST_IDX[k]||[]);if(!ASIST_IDX[k].includes(c))ASIST_IDX[k].push(c);});});}
+  const nombres=[a.cliente].concat((a._razonesSociales||[]).map(r=>r.cliente));
+  const set=new Set();nombres.forEach(n=>(ASIST_IDX[normName(n)]||[]).forEach(c=>set.add(c)));
+  const L=[...set];if(!L.length)return null;
+  const u=L.reduce((t,c)=>t+c.usuarios,0),precio=L.reduce((t,c)=>t+c.precio*c.usuarios,0)/u;
+  const prev=L.filter(c=>c.hace12);const up=prev.reduce((t,c)=>t+c.usuarios,0);
+  return{precio,usuarios:u,ref:L.map(c=>c.ref).sort().pop(),hace12:up?prev.reduce((t,c)=>t+c.hace12*c.usuarios,0)/up:null,n:L.length};
+}
+const mxn2=v=>'$'+v.toLocaleString('es-MX',{minimumFractionDigits:2,maximumFractionDigits:2});
 function modfactHtml(){
   if(!MODFACT)return'';
   const meses=MODFACT.meses,ult=meses[meses.length-1];
   const act=MODFACT.clientes.filter(c=>c.activo),pcts=act.filter(c=>c.pct!=null).map(c=>c.pct).sort((a,b)=>a-b);
   const par=act.filter(c=>c.asis&&c.mod),pond=mfPct(par.reduce((s,c)=>s+c.mod,0),par.reduce((s,c)=>s+c.asis,0));
   const med=pcts.length?pcts[Math.floor(pcts.length/2)].toFixed(1)+'%':'—';
-  const fila=m=>`<tr style="cursor:default"><td style="font-weight:500">${mfMes(m.mes)}</td><td>${m.base}</td><td>${m.cross}</td><td style="font-weight:600">${mfPct(m.cross,m.base)}</td><td>${mfPct(m.totalCross,m.total)}</td><td>${mfPct(m.modulos,m.total)}</td><td>${mfPct(m.smb[0],m.smb[1])}</td><td>${mfPct(m.ent[0],m.ent[1])}</td></tr>`;
+  const fila=m=>`<tr class="mf-mes${modfactState.mes===m.mes?' sel':''}" onclick="mfMesSel('${m.mes}')" title="Clic para ver los clientes que facturaron algún cross en ${mfMes(m.mes)}"><td style="font-weight:500">${mfMes(m.mes)} ${modfactState.mes===m.mes?'▾':'▸'}</td><td>${m.base}</td><td>${m.cross}</td><td style="font-weight:600">${mfPct(m.cross,m.base)}</td><td>${mfPct(m.totalCross,m.total)}</td><td>${mfPct(m.modulos,m.total)}</td><td>${mfPct(m.smb[0],m.smb[1])}</td><td>${mfPct(m.ent[0],m.ent[1])}</td></tr>`;
   const cabecera='<thead><tr>'+['Mes','Clientes','Con módulo','% cross','% fact. con cross','% fact. módulos','% SMB','% Ent.'].map(t=>`<th class="nosort">${t}</th>`).join('')+'</tr></thead>';
   const anio=ult.mes.slice(0,4),actual=meses.filter(m=>m.mes.startsWith(anio)),previos=meses.filter(m=>!m.mes.startsWith(anio));
+  const selM=modfactState.mes&&meses.find(m=>m.mes===modfactState.mes);
+  const listaMes=selM?(function(){
+    const L=MODFACT.clientes.filter(c=>c.hist&&c.hist[selM.mes]).map(c=>{const h=c.hist[selM.mes];const mods=Object.keys(h);const monto=mods.reduce((t,k)=>t+(k==='Accesos (paquete)'?0:h[k]),0);return{c,mods,monto};}).sort((x,y)=>y.monto-x.monto||x.c.cliente.localeCompare(y.c.cliente));
+    const tot=L.reduce((t,x)=>t+x.monto,0);
+    const cuenta=c=>{const k=normName(c.cliente),ac=ACCOUNTS.find(a=>normName(a.cliente)===k||(a._razonesSociales||[]).some(r=>normName(r.cliente)===k));return ac;};
+    return`<div class="card" id="mfMesCard"><h3>Clientes que facturaron cross en ${mfMes(selM.mes)} <span style="font-weight:400;color:var(--color-text-secondary);font-size:12px">· ${L.length} de ${selM.base} razones sociales facturadas (${mfPct(selM.cross,selM.base)}) · clic en el mes de nuevo para cerrar</span></h3>
+      <div class="table-wrap" style="max-height:520px;overflow:auto"><table><thead><tr>${['Cliente','KAM','Cartera','Módulos facturados ese mes','Módulos MXN (sin IVA)'].map(t=>`<th class="nosort">${t}</th>`).join('')}</tr></thead><tbody>${L.map(({c,mods,monto})=>{const ac=cuenta(c);return`<tr${ac?` style="cursor:pointer" onclick="openDetail('${ac._uid}')" title="Abrir el detalle de la cuenta"`:' style="cursor:default"'}><td style="max-width:240px;font-weight:500">${esc(c.cliente)}${c.factura&&c.factura!==c.cliente?`<div class="legend">${esc(c.factura)}</div>`:''}</td><td style="font-size:12px">${esc(c.kam||'—')}</td><td style="font-size:12px">${esc(c.cartera||'—')}</td><td style="font-size:12px">${mods.map(m=>`<span class="badge b-green" style="margin:1px 3px 1px 0">${esc(m)}</span>`).join('')}</td><td>${monto?mfMxn(monto):'<span class="legend">incluido en el paquete</span>'}</td></tr>`;}).join('')}
+      <tr style="font-weight:700;border-top:1.5px solid var(--color-border-secondary)"><td>Total</td><td></td><td></td><td></td><td>${mfMxn(tot)}</td></tr></tbody></table></div>
+      <p class="legend" style="margin-top:8px">Es el mismo universo que el conteo «Con módulo» de la tabla de arriba: razones sociales con asistencia facturada ese mes de servicio a las que además se les facturó un módulo. «Accesos (paquete)» viene dentro del precio de asistencia, por eso no suma monto aparte. Las filas con cursor de mano abren el detalle de la cuenta (cruce por nombre con la cartera).</p>
+    </div>`;})():'';
+  const iCross=infoBox('mf1',`<p><strong>Cross-sell ${mfMes(ult.mes)}.</strong> De las razones sociales (RFC) a las que se les facturó <em>asistencia</em> en ${mfMes(ult.mes)} (<strong>${ult.base}</strong>), cuántas además tuvieron facturado un <strong>módulo complementario</strong> (<strong>${ult.cross}</strong>). Cálculo: ${ult.cross} ÷ ${ult.base} = ${mfPct(ult.cross,ult.base)}.</p><p>Cuenta como módulo: BI, Vacaciones, Accesos, Comedor, RAM, Planificador, Alertas u otro módulo recurrente. <strong>No</strong> cuenta equipos, arriendo, mantenimiento ni implementación. Sale de las <em>facturas</em> (sin IVA, sin canceladas, mes de servicio), no de las marcas OK del Excel de cartera, por eso no coincide con «Penetración cross» de más abajo.</p><p>Cómo leerlo: sube cuando más clientes contratan módulos o cuando entran clientes ya con módulo; compara contra los meses de la tabla. Está medido por razón social, no por grupo / ID Geo.</p>`);
+  const iVs=infoBox('mf2',`<p><strong>Módulos vs. asistencia.</strong> Cuánto pesa el precio de los módulos sobre el precio de la asistencia, <em>ponderado</em>: suma de lo que pagan en módulos ÷ suma de lo que pagan en asistencia, solo para los clientes con módulo vigente en ${mfMes(MODFACT.corte)} y asistencia facturada (${par.length} clientes). Es decir, los clientes grandes pesan más.</p><p>La «mediana por cliente» (${med}) es el valor del cliente del medio, calculado uno a uno sin ponderar: no la distorsionan los clientes enormes ni los muy chicos. Si la ponderada es mayor que la mediana, los módulos pesan más en los clientes grandes.</p><p>El detalle por cliente está en la tabla «Desde cuándo tiene módulo cada cliente…» al final de esta página. «Accesos (paquete)» no se puede separar del precio de asistencia, así que no entra.</p>`);
+  const iFact=infoBox('mf3',`<p><strong>Módulos en la facturación.</strong> Qué parte de <em>todo lo facturado</em> en ${mfMes(ult.mes)} corresponde a módulos: ${mfMxn(ult.modulos)} de ${mfMxn(ult.total)} MXN = ${mfPct(ult.modulos,ult.total)} (sin IVA; dólares convertidos a ${MODFACT.tc} MXN).</p><p>El denominador es el total facturado del mes (asistencia, equipos, arriendo, servicios, módulos…), así que este % es más bajo que el de la tarjeta de «Módulos vs. asistencia». En la tabla de abajo, «% fact. con cross» es cuánto de lo facturado viene de clientes que ya tienen algún módulo.</p>`);
+  const iTabla=infoBox('mft',`<p><strong>Cross-sell por mes, según facturación.</strong> Una fila por mes de servicio. <strong>Clientes</strong> = razones sociales con asistencia facturada ese mes; <strong>Con módulo</strong> = de ellas, las que además tuvieron un módulo; <strong>% cross</strong> = Con módulo ÷ Clientes.</p><p><strong>% fact. con cross</strong> = parte de la facturación total del mes que viene de esos clientes con módulo. <strong>% fact. módulos</strong> = parte de la facturación total que son módulos. <strong>% SMB / % Ent.</strong> = el % cross dentro de cada segmento, solo para los clientes que cruzan con la cartera.</p><p><strong>Haz clic en un mes</strong> y abajo aparece la lista de los clientes que facturaron algún cross ese mes (y con clic en un cliente, el detalle de su cuenta).</p>`);
   return `<div class="metrics">
-    <div class="metric"><div class="label">Cross-sell ${mfMes(ult.mes)}</div><div class="value">${mfPct(ult.cross,ult.base)}</div><div class="sub">${ult.cross} de ${ult.base} clientes facturados</div></div>
-    <div class="metric"><div class="label">Módulos vs. asistencia</div><div class="value">${pond}</div><div class="sub">del precio de asistencia (mediana por cliente ${med})</div></div>
-    <div class="metric"><div class="label">Módulos en la facturación</div><div class="value">${mfPct(ult.modulos,ult.total)}</div><div class="sub">${mfMxn(ult.modulos)} MXN de ${mfMxn(ult.total)}</div></div>
+    <div class="metric"><div class="label">Cross-sell ${mfMes(ult.mes)} ${infoBtn('mf1')}</div><div class="value">${mfPct(ult.cross,ult.base)}</div><div class="sub">${ult.cross} de ${ult.base} clientes facturados</div></div>
+    <div class="metric"><div class="label">Módulos vs. asistencia ${infoBtn('mf2')}</div><div class="value">${pond}</div><div class="sub">del precio de asistencia (mediana por cliente ${med})</div></div>
+    <div class="metric"><div class="label">Módulos en la facturación ${infoBtn('mf3')}</div><div class="value">${mfPct(ult.modulos,ult.total)}</div><div class="sub">${mfMxn(ult.modulos)} MXN de ${mfMxn(ult.total)}</div></div>
   </div>
-  <div class="card"><h3>Cross-sell por mes, según facturación</h3>
+  ${iCross}${iVs}${iFact}
+  <div class="card"><h3>Cross-sell por mes, según facturación ${infoBtn('mft')} <span style="font-weight:400;color:var(--color-text-secondary);font-size:12px">· clic en un mes para ver los clientes</span></h3>
+    ${iTabla.replace('margin:-.6rem 0 1rem','')}
     <div class="table-wrap"><table>${cabecera}<tbody>${actual.map(fila).join('')}</tbody></table></div>
-    <details style="margin-top:8px"><summary style="cursor:pointer;font-size:13px">Años anteriores</summary><div class="table-wrap"><table>${cabecera}<tbody>${previos.map(fila).join('')}</tbody></table></div></details>
+    <details style="margin-top:8px"${selM&&!selM.mes.startsWith(anio)?' open':''}><summary style="cursor:pointer;font-size:13px">Años anteriores</summary><div class="table-wrap"><table>${cabecera}<tbody>${previos.map(fila).join('')}</tbody></table></div></details>
     <p class="legend" style="margin-top:8px">Base: razones sociales (RFC) con asistencia facturada ese mes de servicio. Con módulo = además se les facturó BI, Vacaciones, Accesos, Comedor, RAM, Planificador, Alertas u otro módulo recurrente (no cuentan equipos, arriendo ni mantenimiento). Sin IVA y sin facturas canceladas. SMB/Enterprise solo para los que cruzan con la cartera. Fuente: ${esc(MODFACT.fuente)}, al ${mfMes(MODFACT.corte)}.</p>
   </div>
+  ${listaMes}
   <div class="card"><h3>Desde cuándo tiene módulo cada cliente y cuánto pesa sobre asistencia</h3>
     <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:8px">
       <input id="mfQ" type="search" placeholder="Buscar cliente o RFC" value="${esc(modfactState.q)}">
@@ -2666,6 +2721,7 @@ function modfactHtml(){
     <p class="legend" style="margin-top:8px">«Desde» = primer mes de servicio en que se facturó un módulo (el historial empieza en ene 2022). % = precio mensual de los módulos ÷ precio de asistencia del mismo mes (montos en MXN sin IVA; dólares a ${MODFACT.tc}). En «Accesos (paquete)» el módulo viene dentro del precio de asistencia y no se puede separar.</p>
   </div>`;
 }
+function mfMesSel(m){modfactState.mes=modfactState.mes===m?'':m;renderCross();if(modfactState.mes){const e=$('mfMesCard');if(e)e.scrollIntoView({behavior:'smooth',block:'nearest'});}}
 function drawModfact(){
   if(!$('mfTabla'))return;
   const q=normName(modfactState.q);
@@ -2697,10 +2753,13 @@ function renderCross(){
   $('cross').innerHTML=`
   ${modfactHtml()}
   <div class="metrics">
-    <div class="metric"><div class="label">Penetración cross</div><div class="value">${Math.round(conCross/(ACCOUNTS.length||1)*100)}%</div><div class="sub">${conCross} con módulo OK</div></div>
-    <div class="metric"><div class="label">Sin cross</div><div class="value" style="color:#EF9F27">${Math.round((1-conCross/(ACCOUNTS.length||1))*100)}%</div><div class="sub">${ACCOUNTS.length-conCross} cuentas</div></div>
-    <div class="metric"><div class="label">Pipeline (OP)</div><div class="value" style="color:var(--accent)">${conOp}</div><div class="sub">cuentas con oportunidad</div></div>
+    <div class="metric"><div class="label">Penetración cross ${infoBtn('xl1')}</div><div class="value">${Math.round(conCross/(ACCOUNTS.length||1)*100)}%</div><div class="sub">${conCross} con módulo OK</div></div>
+    <div class="metric"><div class="label">Sin cross ${infoBtn('xl2')}</div><div class="value" style="color:#EF9F27">${Math.round((1-conCross/(ACCOUNTS.length||1))*100)}%</div><div class="sub">${ACCOUNTS.length-conCross} cuentas</div></div>
+    <div class="metric"><div class="label">Pipeline (OP) ${infoBtn('xl3')}</div><div class="value" style="color:var(--accent)">${conOp}</div><div class="sub">cuentas con oportunidad</div></div>
   </div>
+  ${infoBox('xl1',`<p><strong>Penetración cross.</strong> % de las ${ACCOUNTS.length} cuentas de la cartera que tienen <em>al menos un módulo complementario en estado OK</em> en la hoja MARE MX del Excel de cuentas (${conCross} cuentas). Es la contratación declarada en el Excel, no lo facturado: para lo facturado mira las tarjetas «Cross-sell» de arriba, que salen de las facturas.</p><p>Una cuenta cuenta una sola vez aunque tenga varios módulos. Cada cuenta es una fila de cartera (razón social).</p>`)}
+  ${infoBox('xl2',`<p><strong>Sin cross.</strong> El complemento de la penetración: cuentas sin ningún módulo en estado OK (${ACCOUNTS.length-conCross}). Son la base sobre la que se puede vender; no todas tienen oportunidad — algunas están marcadas «NO» (por ejemplo, ya tienen otro sistema) y otras no tienen dato.</p>`)}
+  ${infoBox('xl3',`<p><strong>Pipeline (OP).</strong> Cuentas con <em>al menos un módulo marcado OP</em> (oportunidad) en el Excel: ${conOp} cuentas. No mide dinero sino cuántas cuentas tienen algo por ofrecer. El desglose por módulo está en «Pipeline OP por módulo», y en el detalle de cada cuenta verás en naranja sus oportunidades.</p>`)}
   ${MODFACT?'':`<div class="card"><h3>Penetración de cross-sell por mes</h3>
     <div class="table-wrap"><table><thead><tr><th>Mes</th><th class="nosort">Clientes activos</th><th class="nosort">Con cross-sell</th><th class="nosort">% penetración</th><th class="nosort">% SMB</th><th class="nosort">% Enterprise</th></tr></thead><tbody>
     ${monthlyCross().map(m=>`<tr style="cursor:default"><td style="font-weight:500">${m.mes}</td><td>${m.activos}</td><td>${m.cross}</td><td><div class="bar-row" style="margin:0"><div class="bar-track" style="max-width:90px"><div class="bar-fill" style="width:${Math.round(m.pct/30*100)}%;background:var(--accent)"></div></div><div class="bar-num" style="min-width:42px">${m.pct.toFixed(1)}%</div></div></td><td style="color:var(--color-text-secondary)">${m.smb.p.toFixed(1)}% <span style="font-size:11px">(${m.smb.c}/${m.smb.a})</span></td><td style="color:var(--color-text-secondary)">${m.ent.p.toFixed(1)}% <span style="font-size:11px">(${m.ent.c}/${m.ent.a})</span></td></tr>`).join('')}
@@ -4277,7 +4336,16 @@ function openDetail(uid){
   const mrrShown=a._mrrCombinado!=null?a._mrrCombinado:a.mrr;
   const ventasChart=lineChartSVG(mesesShown.map((m,i)=>({label:labels[i]||('M'+(i+1)),value:m})),{formatValue:v=>String(Math.round(v))});
   const pres=mesesShown.filter(m=>m!=null);let delta='';if(pres.length>=2&&pres[0]>0){const d=Math.round((pres[pres.length-1]-pres[0])/pres[0]*100);delta=`${d>0?'+':''}${d}% ${MONTHS_SHORT[0]}→${MONTHS_SHORT[a.meses.length-1]||''}`;}
-  const modsHtml=Object.keys(a.mods).length?`<div class="mod-grid">${Object.entries(a.mods).map(([m,v])=>`<div class="mod-item"><span>${esc(m)} ${v.raw&&v.raw!==v.s?`<span class="raw">${esc(v.raw)}</span>`:''}</span><span class="badge ${v.s==='OK'?'b-green':v.s==='OP'?'b-amber':'b-gray'}">${v.s}</span></div>`).join('')}</div>`:'<p class="legend">Sin módulos adicionales registrados.</p>';
+  const modsHtml=(function(){
+    // una tarjeta por módulo: verde = contratado (OK), rojo = el Excel dice que NO se puede vender (con el porqué), naranja = oportunidad (OP), gris = sin dato
+    const motivo=raw=>{const t=String(raw||'').trim();let m=t.match(/^no\s*[-–—:.,]*\s*\((.*)\)\s*$/i);if(m)return m[1].trim();return t.replace(/^no\b\s*[-–—:.,]*\s*/i,'').trim();};
+    const tiles=MOD_ALL.map(m=>{let v=a.mods[m];if(v&&m==='Upselling'&&/^[\d.,\s]*$/.test(v.raw||''))v=null; // Upselling trae números sueltos (0), no un estado
+      if(!v)return`<div class="mt"><b>${esc(m)}</b><span class="st">Sin dato</span></div>`;
+      if(v.s==='OK')return`<div class="mt mt-ok" title="Contratado"><b>✓ ${esc(m)}</b><span class="st">Contratado</span>${v.raw&&!/^ok\s*$/i.test(v.raw)?`<div class="why">${esc(v.raw)}</div>`:''}</div>`;
+      if(v.s==='NO'){const why=motivo(v.raw);return`<div class="mt mt-no" title="El Excel dice que no se puede vender"><b>✕ ${esc(m)}</b><span class="st">No se puede vender</span>${why?`<div class="why">${esc(why)}</div>`:`<div class="why sin">Sin comentario del porqué</div>`}</div>`;}
+      return`<div class="mt mt-op" title="Oportunidad de venta"><b>${esc(m)}</b><span class="st">Oportunidad</span>${v.raw&&!/^op\s*$/i.test(v.raw)?`<div class="why">${esc(v.raw)}</div>`:''}</div>`;}).join('');
+    const cn=k=>MOD_ALL.filter(m=>{const v=a.mods[m];return v&&v.s===k&&!(m==='Upselling'&&/^[\d.,\s]*$/.test(v.raw||''));}).length;
+    return`<div class="mt-grid">${tiles}</div><p class="legend" style="margin-top:6px"><span class="dot" style="background:#639922"></span>Contratado (${cn('OK')}) <span class="dot" style="background:#EF9F27;margin-left:8px"></span>Oportunidad (${cn('OP')}) <span class="dot" style="background:#E24B4A;margin-left:8px"></span>No se puede vender (${cn('NO')}) <span class="dot" style="background:#9aa0a6;margin-left:8px"></span>Sin dato. Viene de las columnas de módulos de MARE MX; en rojo va lo que el Excel marca como «NO», con su comentario.</p>`;})();
   const h=a.health;
   const rz=a._razonCritico||razonCritico(a);
   // --- alertas: se juntan todas acá (antes estaban repartidas por todo el modal) ---
@@ -4300,11 +4368,18 @@ function openDetail(uid){
   // calcula (semanas consecutivas hacia atrás en Salud semanal con el mismo estado que el actual).
   const streak=stateStreak(a);
   const streakTxt=streak.startDate?`desde ${fmtWeek(streak.startDate)} (${streak.streak} semana${streak.streak===1?'':'s'})`:'';
+  const asis=asistenciaDe(a);
+  const asisCard=(function(){
+    if(!ASIST)return`<div class="metric"><div class="label">Asistencia por usuario</div><div class="value">—</div><div class="sub">cargando facturación…</div></div>`;
+    if(!asis)return`<div class="metric"><div class="label">Asistencia por usuario</div><div class="value">—</div><div class="sub">sin factura de asistencia en los últimos 12 meses (cruce por nombre)</div></div>`;
+    const dv=asis.hace12?Math.round((asis.precio-asis.hace12)/asis.hace12*100):null;
+    return`<div class="metric" title="Subtotal de las líneas de asistencia ÷ usuarios facturados, sin IVA. Fuente: facturas, mes de servicio ${esc(asis.ref)}"><div class="label">Asistencia por usuario</div><div class="value">${mxn2(asis.precio)}</div><div class="sub">MXN/usuario/mes · ≈ US$${(asis.precio/ASIST.tc).toFixed(2)} · ${asis.usuarios.toLocaleString('es-MX')} usuarios facturados (${esc(mfMes(asis.ref))})${dv!=null?` · hace 12 meses ${mxn2(asis.hace12)} (${dv>0?'+':''}${dv}%)`:''}${asis.n>1?` · promedio de ${asis.n} razones sociales`:''}</div></div>`;})();
   const metricsHtml=`<div class="metrics">
     <div class="metric"><div class="label">Puntaje</div><div class="value" style="color:${a._score>=55?'#E24B4A':a._score>=35?'#EF9F27':'var(--color-text-primary)'}">${a._score}</div><div class="sub">${(a._drivers||[]).slice(0,2).map(d=>d[0]).join(' · ')||'sin factores destacados'}</div></div>
     <div class="metric"><div class="label">MRR actual</div><div class="value">${fmtUSD(mrrShown)}</div><div class="sub">${a._mrrCombinado!=null?'combinado, '+a._razonesSociales.length+' razones sociales · ':''}${delta||'sin tendencia'}</div></div>
     <div class="metric"><div class="label">Marcaje</div><div class="value" style="color:${adCol}">${adv!=null?adv+'%':'—'}</div><div class="sub">${h&&h.variacion!=null?(h.variacion>0?'+':'')+Math.round(h.variacion*100)+'pp variación':'sin variación'}</div></div>
     <div class="metric"><div class="label">Usuarios activos</div><div class="value">${usuariosV!=null?usuariosV:'—'}</div><div class="sub">${a.usuarios!=null?a.usuarios+' potenciales':''}</div></div>
+    ${asisCard}
     <div class="metric"><div class="label">Estado de salud</div><div class="value" style="color:${flagCol};font-size:20px">${flagLbl}</div><div class="sub">${streakTxt||(h&&h.flag==='critico'&&rz?razonLabel(rz):(h&&h.score!=null?'Score '+h.score:''))}</div></div>
   </div>`;
   const branchesHtml=(a._healthBranches&&a._healthBranches.length>1)?(function(){
