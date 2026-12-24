@@ -2627,6 +2627,59 @@ async function copyKamFacturTSV(idx){
   }catch(e){toast('No se pudo copiar: '+e.message,true);}
 }
 
+// ---------- Módulos complementarios según facturación (modulos.json, lo arma scripts/modulos-facturas.py) ----------
+let MODFACT=null;const modfactState={q:'',kam:'',ver:'activos'};
+const mfMes=m=>MONTHS_SHORT[+m.slice(5)-1]+' '+m.slice(0,4);
+const mfMxn=v=>v==null?'—':'$'+Math.round(v).toLocaleString('es-MX');
+const mfPct=(a,b)=>b?(a/b*100).toFixed(1)+'%':'—';
+const mfDesde=m=>(m==='2022-01'?'≤ ':'')+mfMes(m);
+async function cargaModulos(){
+  try{const r=await fetch('./modulos.json?_='+Date.now(),{cache:'no-store'});if(!r.ok)return;MODFACT=await r.json();renderCross();}catch(e){/* sin modulos.json: la pestaña queda como antes */}
+}
+function modfactHtml(){
+  if(!MODFACT)return'';
+  const meses=MODFACT.meses,ult=meses[meses.length-1];
+  const act=MODFACT.clientes.filter(c=>c.activo),pcts=act.filter(c=>c.pct!=null).map(c=>c.pct).sort((a,b)=>a-b);
+  const par=act.filter(c=>c.asis&&c.mod),pond=mfPct(par.reduce((s,c)=>s+c.mod,0),par.reduce((s,c)=>s+c.asis,0));
+  const med=pcts.length?pcts[Math.floor(pcts.length/2)].toFixed(1)+'%':'—';
+  const fila=m=>`<tr style="cursor:default"><td style="font-weight:500">${mfMes(m.mes)}</td><td>${m.base}</td><td>${m.cross}</td><td style="font-weight:600">${mfPct(m.cross,m.base)}</td><td>${mfPct(m.totalCross,m.total)}</td><td>${mfPct(m.modulos,m.total)}</td><td>${mfPct(m.smb[0],m.smb[1])}</td><td>${mfPct(m.ent[0],m.ent[1])}</td></tr>`;
+  const cabecera='<thead><tr>'+['Mes','Clientes','Con módulo','% cross','% fact. con cross','% fact. módulos','% SMB','% Ent.'].map(t=>`<th class="nosort">${t}</th>`).join('')+'</tr></thead>';
+  const anio=ult.mes.slice(0,4),actual=meses.filter(m=>m.mes.startsWith(anio)),previos=meses.filter(m=>!m.mes.startsWith(anio));
+  return `<div class="metrics">
+    <div class="metric"><div class="label">Cross-sell ${mfMes(ult.mes)}</div><div class="value">${mfPct(ult.cross,ult.base)}</div><div class="sub">${ult.cross} de ${ult.base} clientes facturados</div></div>
+    <div class="metric"><div class="label">Módulos vs. asistencia</div><div class="value">${pond}</div><div class="sub">del precio de asistencia (mediana por cliente ${med})</div></div>
+    <div class="metric"><div class="label">Módulos en la facturación</div><div class="value">${mfPct(ult.modulos,ult.total)}</div><div class="sub">${mfMxn(ult.modulos)} MXN de ${mfMxn(ult.total)}</div></div>
+  </div>
+  <div class="card"><h3>Cross-sell por mes, según facturación</h3>
+    <div class="table-wrap"><table>${cabecera}<tbody>${actual.map(fila).join('')}</tbody></table></div>
+    <details style="margin-top:8px"><summary style="cursor:pointer;font-size:13px">Años anteriores</summary><div class="table-wrap"><table>${cabecera}<tbody>${previos.map(fila).join('')}</tbody></table></div></details>
+    <p class="legend" style="margin-top:8px">Base: razones sociales (RFC) con asistencia facturada ese mes de servicio. Con módulo = además se les facturó BI, Vacaciones, Accesos, Comedor, RAM, Planificador, Alertas u otro módulo recurrente (no cuentan equipos, arriendo ni mantenimiento). Sin IVA y sin facturas canceladas. SMB/Enterprise solo para los que cruzan con la cartera. Fuente: ${esc(MODFACT.fuente)}, al ${mfMes(MODFACT.corte)}.</p>
+  </div>
+  <div class="card"><h3>Desde cuándo tiene módulo cada cliente y cuánto pesa sobre asistencia</h3>
+    <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:8px">
+      <input id="mfQ" type="search" placeholder="Buscar cliente o RFC" value="${esc(modfactState.q)}">
+      <select id="mfKam"><option value="">Todos los KAM</option>${[...new Set(MODFACT.clientes.map(c=>c.kam))].sort().map(k=>`<option${k===modfactState.kam?' selected':''}>${esc(k)}</option>`).join('')}</select>
+      <select id="mfVer"><option value="activos">Con módulo en ${mfMes(MODFACT.corte)}</option><option value="perdidos"${modfactState.ver==='perdidos'?' selected':''}>Ya no lo tienen</option></select>
+    </div>
+    <p class="legend" id="mfCuenta" style="margin-bottom:6px"></p>
+    <div class="table-wrap" id="mfTabla" style="max-height:520px;overflow:auto"></div>
+    <p class="legend" style="margin-top:8px">«Desde» = primer mes de servicio en que se facturó un módulo (el historial empieza en ene 2022). % = precio mensual de los módulos ÷ precio de asistencia del mismo mes (montos en MXN sin IVA; dólares a ${MODFACT.tc}). En «Accesos (paquete)» el módulo viene dentro del precio de asistencia y no se puede separar.</p>
+  </div>`;
+}
+function drawModfact(){
+  if(!$('mfTabla'))return;
+  const q=normName(modfactState.q);
+  const L=MODFACT.clientes.filter(c=>c.activo===(modfactState.ver==='activos')&&(!modfactState.kam||c.kam===modfactState.kam)&&(!q||normName(c.cliente+' '+c.factura+' '+c.rfc).includes(q)));
+  $('mfCuenta').textContent=L.length+' clientes'+(modfactState.ver==='perdidos'?' · montos de su último mes con módulo':'');
+  $('mfTabla').innerHTML=`<table><thead><tr>${['Cliente','KAM','Módulo desde','Módulos (desde)','Asistencia MXN','Módulos MXN','% sobre asistencia'].map(t=>`<th class="nosort">${t}</th>`).join('')}</tr></thead><tbody>${L.map(c=>`<tr style="cursor:default"><td style="max-width:220px">${esc(c.cliente)}</td><td style="font-size:12px">${esc(c.kam)}</td><td style="white-space:nowrap">${mfDesde(c.desde)}</td><td style="font-size:12px">${c.mods.filter(m=>m.vigente||!c.activo).map(m=>`<div>${esc(m.m)} · ${mfDesde(m.desde)}${m.pct!=null?' · '+m.pct+'%':''}</div>`).join('')}</td><td>${mfMxn(c.asis)}</td><td>${mfMxn(c.mod)}</td><td style="font-weight:600">${c.pct!=null?c.pct+'%':'—'}</td></tr>`).join('')}</tbody></table>`;
+}
+function bindModfact(){
+  if(!MODFACT)return;
+  $('mfQ').oninput=e=>{modfactState.q=e.target.value;drawModfact();};
+  $('mfKam').onchange=e=>{modfactState.kam=e.target.value;drawModfact();};
+  $('mfVer').onchange=e=>{modfactState.ver=e.target.value;drawModfact();};
+  drawModfact();
+}
 // ---------- Cross-sell ----------
 function renderCross(){
   const crossRows=VENTAS_DATA.filter(r=>r.categoria==='cross'&&r.estado==='Facturado');
@@ -2642,17 +2695,18 @@ function renderCross(){
   const okSorted=MOD_ALL.slice().sort((x,y)=>(ok[y]||0)-(ok[x]||0)),okMax=Math.max(...Object.values(ok),1);
   const opAccts=ACCOUNTS.filter(a=>(a.opCount||0)>0).sort((x,y)=>(y.opCount||0)-(x.opCount||0));
   $('cross').innerHTML=`
+  ${modfactHtml()}
   <div class="metrics">
     <div class="metric"><div class="label">Penetración cross</div><div class="value">${Math.round(conCross/(ACCOUNTS.length||1)*100)}%</div><div class="sub">${conCross} con módulo OK</div></div>
     <div class="metric"><div class="label">Sin cross</div><div class="value" style="color:#EF9F27">${Math.round((1-conCross/(ACCOUNTS.length||1))*100)}%</div><div class="sub">${ACCOUNTS.length-conCross} cuentas</div></div>
     <div class="metric"><div class="label">Pipeline (OP)</div><div class="value" style="color:var(--accent)">${conOp}</div><div class="sub">cuentas con oportunidad</div></div>
   </div>
-  <div class="card"><h3>Penetración de cross-sell por mes</h3>
+  ${MODFACT?'':`<div class="card"><h3>Penetración de cross-sell por mes</h3>
     <div class="table-wrap"><table><thead><tr><th>Mes</th><th class="nosort">Clientes activos</th><th class="nosort">Con cross-sell</th><th class="nosort">% penetración</th><th class="nosort">% SMB</th><th class="nosort">% Enterprise</th></tr></thead><tbody>
     ${monthlyCross().map(m=>`<tr style="cursor:default"><td style="font-weight:500">${m.mes}</td><td>${m.activos}</td><td>${m.cross}</td><td><div class="bar-row" style="margin:0"><div class="bar-track" style="max-width:90px"><div class="bar-fill" style="width:${Math.round(m.pct/30*100)}%;background:var(--accent)"></div></div><div class="bar-num" style="min-width:42px">${m.pct.toFixed(1)}%</div></div></td><td style="color:var(--color-text-secondary)">${m.smb.p.toFixed(1)}% <span style="font-size:11px">(${m.smb.c}/${m.smb.a})</span></td><td style="color:var(--color-text-secondary)">${m.ent.p.toFixed(1)}% <span style="font-size:11px">(${m.ent.c}/${m.ent.a})</span></td></tr>`).join('')}
     </tbody></table></div>
     <p class="legend" style="margin-top:8px"><strong>Clientes activos</strong> = cuentas con facturación en ese mes. <strong>Con cross-sell</strong> = cuentas con al menos un módulo en estado OK. El estado de cross es el actual (snapshot): lo que varía mes a mes es la base activa, no la activación histórica de cada módulo. ${monthsLoaded()<5?'La cartera base llega hasta <strong>Abril</strong>; <strong>Mayo</strong> aparecerá automáticamente al cargar en Datos un Excel que incluya la columna <em>Mayo</em>.':'<strong>Mayo</strong> ya está incluido a partir de la cartera cargada.'}</p>
-  </div>
+  </div>`}
   <div class="grid2">
     <div class="card"><h3>Pipeline OP por módulo</h3>${opSorted.map(m=>`<div class="bar-row"><div class="bar-label">${esc(m)}</div><div class="bar-track"><div class="bar-fill" style="width:${Math.round((op[m]||0)/opMax*100)}%;background:#EF9F27"></div></div><div class="bar-num">${op[m]||0}</div></div>`).join('')}</div>
     <div class="card"><h3>Módulos activos (OK)</h3>${okSorted.map(m=>`<div class="bar-row"><div class="bar-label">${esc(m)}</div><div class="bar-track"><div class="bar-fill" style="width:${Math.round((ok[m]||0)/okMax*100)}%;background:#639922"></div></div><div class="bar-num">${ok[m]||0}</div></div>`).join('')}</div>
@@ -2672,6 +2726,7 @@ function renderCross(){
   <div class="card"><h3>Cross-sell por KAM y mes (USD facturado)</h3><div class="table-wrap"><table><thead><tr><th>KAM</th>${MONTHS_SHORT.map(m=>`<th class="nosort">${m}</th>`).join('')}<th class="nosort">Total</th></tr></thead><tbody>
   ${kamsCross.map(k=>{const row=crossPorKamMes[k];const meses=MONTHS_FULL;const total=meses.reduce((s,m)=>s+(row[m]||0),0);return `<tr style="cursor:default"><td style="font-weight:500">`+esc(k)+`</td>`+meses.map(m=>`<td>`+fmtUSDz(row[m]||0)+`</td>`).join('')+`<td style="font-weight:600">`+fmtUSDz(total)+`</td></tr>`;}).join('')}
   </tbody></table></div></div>`;
+  bindModfact();
 }
 
 // segmento de una fila de Ventas 2026: el de su cuenta en cartera (por nombre de cliente o grupo)
@@ -4623,6 +4678,7 @@ async function cargaEstado(){
 }
 $('reloadBtn').onclick=reloadData;
 cargaEstado();
+cargaModulos();
 
 let HEALTH_MANIFEST_LOG=[];
 async function loadHealthManifest(url){
