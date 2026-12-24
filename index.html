@@ -190,6 +190,7 @@ tr.mf-mes{cursor:pointer;}tr.mf-mes:hover td{background:var(--accent-soft);}tr.m
 .mt-no{background:#FCEBEB;border-color:#E24B4A;color:#791F1F;}.mt-no b{color:#501313;}
 .mt-op{background:#FAEEDA;border-color:#EF9F27;color:#633806;}.mt-op b{color:#412402;}
 .mt-no .why.sin{font-style:italic;font-weight:600;}
+.mt-xl{border-style:dashed;background:transparent;}
 @media (prefers-color-scheme:dark){
   .mt-ok{background:#173404;border-color:#639922;color:#C0DD97;}.mt-ok b{color:#EAF3DE;}
   .mt-no{background:#501313;border-color:#E24B4A;color:#F7C1C1;}.mt-no b{color:#FCEBEB;}
@@ -2673,6 +2674,20 @@ function asistenciaDe(a){
   const prev=L.filter(c=>c.hace12);const up=prev.reduce((t,c)=>t+c.usuarios,0);
   return{precio,usuarios:u,ref:L.map(c=>c.ref).sort().pop(),hace12:up?prev.reduce((t,c)=>t+c.hace12*c.usuarios,0)/up:null,n:L.length};
 }
+// módulos que modulos.json dice que se le facturan a la cuenta en el último mes (verde en el detalle). known=false si no hay forma de saberlo.
+const MOD_FACT_A_ALL={'Alertas':'Alertas','Victoria Connect':'Integración VC','Integración':'Integración VC','Vacaciones':'Permisos y vacaciones','Planificador':'Planificador Inteligente','BI':'BI','RAM':'RAM','Accesos':'Acceso','Accesos (paquete)':'Acceso','Comedor':'Comedor','WhatsApp':'Marcaje WPP','Formularios':'Formularios'};
+function modsFacturados(a){
+  if(!MODFACT)return{known:false,map:{},extras:{}};
+  const ks=new Set([a.cliente].concat((a._razonesSociales||[]).map(r=>r.cliente)).map(normName));
+  const L=MODFACT.clientes.filter(c=>ks.has(normName(c.cliente))||ks.has(normName(c.factura)));
+  const known=L.length>0||!!asistenciaDe(a); // si no está en la lista de clientes con módulo pero sí factura asistencia: se sabe que no se le factura ninguno
+  const map={},extras={};
+  L.forEach(c=>{const h=(c.hist||{})[MODFACT.corte]||{};(c.mods||[]).forEach(x=>{
+    if(!(x.m in h))return;const d={desde:x.desde,monto:x.m==='Accesos (paquete)'?0:h[x.m]};
+    const k=MOD_FACT_A_ALL[x.m];const dst=k?map:extras,kk=k||x.m;
+    if(!dst[kk])dst[kk]=d;else{dst[kk].monto+=d.monto;if(d.desde<dst[kk].desde)dst[kk].desde=d.desde;}});});
+  return{known,map,extras};
+}
 const mxn2=v=>'$'+v.toLocaleString('es-MX',{minimumFractionDigits:2,maximumFractionDigits:2});
 function modfactHtml(){
   if(!MODFACT)return'';
@@ -4337,15 +4352,23 @@ function openDetail(uid){
   const ventasChart=lineChartSVG(mesesShown.map((m,i)=>({label:labels[i]||('M'+(i+1)),value:m})),{formatValue:v=>String(Math.round(v))});
   const pres=mesesShown.filter(m=>m!=null);let delta='';if(pres.length>=2&&pres[0]>0){const d=Math.round((pres[pres.length-1]-pres[0])/pres[0]*100);delta=`${d>0?'+':''}${d}% ${MONTHS_SHORT[0]}→${MONTHS_SHORT[a.meses.length-1]||''}`;}
   const modsHtml=(function(){
-    // una tarjeta por módulo: verde = contratado (OK), rojo = el Excel dice que NO se puede vender (con el porqué), naranja = oportunidad (OP), gris = sin dato
+    // VERDE = se le factura el módulo en el último mes (archivo de facturación, modulos.json). ROJO = el Excel «Cuentas Postventa» dice NO (con el porqué).
+    // NARANJA = oportunidad (OP en el Excel). Si el Excel dice OK pero no aparece facturado, va aparte en gris punteado.
+    const F=modsFacturados(a),corte=MODFACT?mfMes(MODFACT.corte):'';
     const motivo=raw=>{const t=String(raw||'').trim();let m=t.match(/^no\s*[-–—:.,]*\s*\((.*)\)\s*$/i);if(m)return m[1].trim();return t.replace(/^no\b\s*[-–—:.,]*\s*/i,'').trim();};
-    const tiles=MOD_ALL.map(m=>{let v=a.mods[m];if(v&&m==='Upselling'&&/^[\d.,\s]*$/.test(v.raw||''))v=null; // Upselling trae números sueltos (0), no un estado
-      if(!v)return`<div class="mt"><b>${esc(m)}</b><span class="st">Sin dato</span></div>`;
-      if(v.s==='OK')return`<div class="mt mt-ok" title="Contratado"><b>✓ ${esc(m)}</b><span class="st">Contratado</span>${v.raw&&!/^ok\s*$/i.test(v.raw)?`<div class="why">${esc(v.raw)}</div>`:''}</div>`;
-      if(v.s==='NO'){const why=motivo(v.raw);return`<div class="mt mt-no" title="El Excel dice que no se puede vender"><b>✕ ${esc(m)}</b><span class="st">No se puede vender</span>${why?`<div class="why">${esc(why)}</div>`:`<div class="why sin">Sin comentario del porqué</div>`}</div>`;}
-      return`<div class="mt mt-op" title="Oportunidad de venta"><b>${esc(m)}</b><span class="st">Oportunidad</span>${v.raw&&!/^op\s*$/i.test(v.raw)?`<div class="why">${esc(v.raw)}</div>`:''}</div>`;}).join('');
-    const cn=k=>MOD_ALL.filter(m=>{const v=a.mods[m];return v&&v.s===k&&!(m==='Upselling'&&/^[\d.,\s]*$/.test(v.raw||''));}).length;
-    return`<div class="mt-grid">${tiles}</div><p class="legend" style="margin-top:6px"><span class="dot" style="background:#639922"></span>Contratado (${cn('OK')}) <span class="dot" style="background:#EF9F27;margin-left:8px"></span>Oportunidad (${cn('OP')}) <span class="dot" style="background:#E24B4A;margin-left:8px"></span>No se puede vender (${cn('NO')}) <span class="dot" style="background:#9aa0a6;margin-left:8px"></span>Sin dato. Viene de las columnas de módulos de MARE MX; en rojo va lo que el Excel marca como «NO», con su comentario.</p>`;})();
+    const numUps=(m,v)=>m==='Upselling'&&v&&/^[\d.,\s]*$/.test(v.raw||''); // Upselling trae números sueltos (0), no un estado
+    const fact=(d)=>`<div class="why">Facturado desde ${esc(mfMes(d.desde))}${d.monto?` · ${mfMxn(d.monto)} MXN/mes`:' · dentro del paquete de asistencia'}</div>`;
+    const kind={};
+    const tiles=MOD_ALL.map(m=>{let v=a.mods[m];if(numUps(m,v))v=null;const f=F.map[m];
+      if(v&&v.s==='NO'){kind[m]='no';const why=motivo(v.raw);return`<div class="mt mt-no" title="El Excel Cuentas Postventa dice que no se puede vender"><b>✕ ${esc(m)}</b><span class="st">No se puede vender</span>${why?`<div class="why">${esc(why)}</div>`:`<div class="why sin">Sin comentario del porqué</div>`}${f?`<div class="why"><strong>Ojo:</strong> aun así se le factura (${esc(corte)})</div>`:''}</div>`;}
+      if(f){kind[m]='ok';return`<div class="mt mt-ok" title="Se le factura en ${esc(corte)}"><b>✓ ${esc(m)}</b><span class="st">Contratado · facturado</span>${fact(f)}</div>`;}
+      if(v&&v.s==='OK'){kind[m]='xl';return F.known||!MODFACT?`<div class="mt mt-xl" title="El Excel lo marca OK pero no aparece en la facturación de ${esc(corte)}"><b>${esc(m)}</b><span class="st">OK en Excel · sin facturar</span>${v.raw&&!/^ok\s*$/i.test(v.raw)?`<div class="why">${esc(v.raw)}</div>`:''}</div>`:`<div class="mt mt-xl"><b>${esc(m)}</b><span class="st">OK en Excel · sin dato de facturación</span></div>`;}
+      if(v&&v.s==='OP'){kind[m]='op';return`<div class="mt mt-op" title="Oportunidad de venta"><b>${esc(m)}</b><span class="st">Oportunidad</span>${v.raw&&!/^op\s*$/i.test(v.raw)?`<div class="why">${esc(v.raw)}</div>`:''}</div>`;}
+      return`<div class="mt"><b>${esc(m)}</b><span class="st">Sin dato</span></div>`;}).join('');
+    const extras=Object.entries(F.extras).map(([m,d])=>{kind['x'+m]='ok';return`<div class="mt mt-ok" title="Módulo facturado que no está en la lista del Excel"><b>✓ ${esc(m)}</b><span class="st">Contratado · facturado</span>${fact(d)}</div>`;}).join('');
+    const cn=k=>Object.values(kind).filter(x=>x===k).length;
+    const aviso=!MODFACT?'<p class="legend" style="margin-bottom:6px">Cargando el archivo de facturación…</p>':(!F.known?`<p class="legend" style="margin-bottom:6px">No encontramos esta cuenta en el archivo de facturación (cruce por nombre), así que no se puede confirmar qué módulos se le facturan.</p>`:'');
+    return`${aviso}<div class="mt-grid">${tiles}${extras}</div><p class="legend" style="margin-top:6px"><span class="dot" style="background:#639922"></span>Facturado en ${esc(corte)} (${cn('ok')}) <span class="dot" style="background:#E24B4A;margin-left:8px"></span>NO en el Excel (${cn('no')}) <span class="dot" style="background:#EF9F27;margin-left:8px"></span>Oportunidad (${cn('op')}) <span class="dot" style="background:transparent;border:1.5px dashed #9aa0a6;margin-left:8px"></span>OK en Excel sin facturar (${cn('xl')}) <span class="dot" style="background:#9aa0a6;margin-left:8px"></span>Sin dato. <strong>Verde sale del archivo de facturación</strong> (no del Excel); <strong>rojo y naranja salen de Cuentas Postventa</strong> (MARE MX).</p>`;})();
   const h=a.health;
   const rz=a._razonCritico||razonCritico(a);
   // --- alertas: se juntan todas acá (antes estaban repartidas por todo el modal) ---
@@ -4453,7 +4476,7 @@ function openDetail(uid){
       ${(function(){const pb=playbookFor(a);if(!pb)return'<p class="legend">Sin señales de playbook con los datos actuales. PB-02 (Detractor NPS) requiere el dato de NPS, que no está en esta cartera.</p>';return`<div class="rec-box"><div class="rec-title">${esc(pb.code)} — ${esc(pb.name)} · SLA primera acción ${esc(pb.sla)}</div><div class="rec-body">${a._signals.length?'<strong>Señales detectadas:</strong> '+a._signals.map(esc).join(' · ')+'<br>':''}<strong>Acción a realizar:</strong> ${esc(pb.first)}<br><strong>Plan:</strong> ${esc(pb.plan)}<br><strong>Escalación:</strong> ${esc(pb.escala)}</div></div>`;})()}
     </div>
     <div class="card"><div class="sec-title" style="margin-top:0">Cross-sell y módulos</div>
-      <p class="status-line" style="margin-bottom:8px">Puntaje cross <strong>${a.puntajeCross??'—'}</strong> · ${a.okCount||0} activos (OK) · ${a.opCount||0} oportunidades (OP)</p>
+      <p class="status-line" style="margin-bottom:8px">Puntaje cross <strong>${a.puntajeCross??'—'}</strong> · Excel: ${a.okCount||0} OK · ${a.opCount||0} OP</p>
       ${modsHtml}
       ${a.referido?`<p class="status-line" style="margin-top:8px"><strong>Referido/Referencia:</strong> ${esc(a.referido)}</p>`:''}
     </div>
