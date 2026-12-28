@@ -1,10 +1,10 @@
 {
-  "generado": "2026-12-23T20:55:19-06:00",
+  "generado": "2026-12-28T11:18:58-06:00",
   "cartera": {
     "archivo": "cartera.xlsx",
-    "publicado": "2026-12-23T20:55:19-06:00",
-    "origen_guardado": "2026-12-23T20:51:00-06:00",
-    "bytes": 713140
+    "publicado": "2026-12-28T11:18:58-06:00",
+    "origen_guardado": "2026-12-24T11:46:00-06:00",
+    "bytes": 705463
   },
   "deals": {
     "archivo": "deals-mx.json",
