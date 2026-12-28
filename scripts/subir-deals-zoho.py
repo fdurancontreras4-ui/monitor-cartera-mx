@@ -414,6 +414,10 @@ def main():
     ap.add_argument("--implementaciones-todas", metavar="JSON",
                     help="JSON con TODAS las implementaciones de México (cualquier etapa), para contar cuántas tiene "
                          "cada cuenta: con 1 sola (la abierta) es cliente nuevo. Si no se pasa, se conserva el conteo previo")
+    ap.add_argument("--eventos", metavar="JSON",
+                    help="JSON con los pares evento–deal (lista de {evento_id, evento, deal_id, deal_name}), sacados del módulo "
+                         "Eventos de Zoho (related list Deals45). `searchRecords` NO devuelve el campo Eventos_asociados, por eso va "
+                         "aparte. Si no se pasa, cada deal conserva los eventos que ya tenía en deals-mx.json")
     ap.add_argument("--forzar", action="store_true", help="publica aunque el solape/delta con lo previo sea sospechoso")
     args = ap.parse_args()
 
@@ -438,6 +442,25 @@ def main():
             previo = json.loads(DESTINO.read_text(encoding="utf-8"))
         except json.JSONDecodeError:
             previo = {}
+    # eventos asociados a cada deal (campo Eventos_asociados de Zoho): vienen de --eventos o, si no, se conservan
+    if args.eventos:
+        pares = json.loads(Path(args.eventos).expanduser().read_text(encoding="utf-8"))
+        por_deal = {}
+        for x in pares:
+            nombre = (x.get("evento") or "").strip()
+            if nombre and nombre not in por_deal.setdefault(str(x.get("deal_id")), []):
+                por_deal[str(x.get("deal_id"))].append(nombre)
+        for d in deals:
+            d["eventos"] = sorted(por_deal.get(d["id"], []))
+        con = sum(1 for d in deals if d["eventos"])
+        ok(f"{con} deals con evento asociado · {len({e for d in deals for e in d['eventos']})} eventos distintos")
+        distinto = distinto or [d.get("eventos") for d in deals] != [d.get("eventos") for d in previo.get("deals", [])]
+    else:
+        ev_previo = {str(d.get("id")): d.get("eventos") or [] for d in previo.get("deals", [])}
+        for d in deals:
+            d["eventos"] = ev_previo.get(d["id"], [])
+        if any(ev_previo.values()):
+            aviso("Sin --eventos: cada deal conserva los eventos que ya tenía (los deals nuevos quedan sin evento).")
     if args.comercial:
         comercial = validar_comercial(leer_crudos(Path(args.comercial).expanduser()))
         distinto = distinto or comercial != previo.get("comercial")

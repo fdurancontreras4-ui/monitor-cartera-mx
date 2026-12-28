@@ -85,6 +85,13 @@ Además, la búsqueda con OR de los tres KAM pagina de forma inestable (una pág
 repite deals de otra). Es más seguro hacer **una búsqueda por KAM**
 (`(Owner:equals:…)and(KAM:equals:<nombre>)`) y juntar.
 
+## Eventos asociados a los deals (cuarta búsqueda)
+El campo **Eventos asociados** (`Eventos_asociados`) de Deals NO viene en `searchRecords` (ni con ni sin `fields`); solo `getRecord`. Por eso se arma por el lado del evento:
+1. `searchRecords` en el módulo **Eventos** con `word: "MX"`, `per_page: 200` (hoy 33 eventos de México; cada uno con `id` y `Name`).
+2. Por cada evento, `getRelatedRecords` con `parentRecordModule: "Eventos"`, `parentRecord: <id>`, `relatedList: "Deals45"`, `fields: "Deals_asociados"`, `perPage: 200`. Cada elemento trae `Deals_asociados: {name, id}` (el `id` de nivel superior es el del registro de enlace: se ignora). Una respuesta vacía (204) = evento sin deals.
+3. Junta todo en una lista plana `{evento_id, evento, deal_id, deal_name}` → `/tmp/deals-sync/eventos-deals.json`. Escribe los ids por código, no a mano; compara el conteo de cada evento con `info.count`.
+Si falla, omite `--eventos` en el Paso 4: el script conserva los eventos que cada deal ya tenía (los deals nuevos quedan sin evento hasta la próxima corrida buena).
+
 ## Implementaciones abiertas (tercera búsqueda)
 
 La Matriz módulos marca con 🔧 las cuentas con una implementación abierta. Se traen con `searchRecords`

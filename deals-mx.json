@@ -32,7 +32,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000667067082",
@@ -56,7 +57,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-10-29T06:03:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000679859000",
@@ -80,7 +82,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000669682249",
@@ -104,7 +107,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000679858962",
@@ -128,7 +132,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000656377118",
@@ -152,7 +157,10 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": [
+        "26/08 CDMX GeoCoffee; Nuevos modulos"
+      ]
     },
     {
       "id": "3525045000689786620",
@@ -176,7 +184,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000669682228",
@@ -200,7 +209,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000689360081",
@@ -224,7 +234,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000683322300",
@@ -248,7 +259,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000683322292",
@@ -272,7 +284,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000683322285",
@@ -296,7 +309,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000647942371",
@@ -320,7 +334,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-08-30T07:00:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000652108042",
@@ -344,7 +359,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000490626699",
@@ -368,7 +384,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2025-08-21T16:15:00-06:00"
+      "fecha_facturando": "2025-08-21T16:15:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000693563616",
@@ -392,7 +409,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2026-12-10T16:27:00-06:00"
+      "fecha_facturando": "2026-12-10T16:27:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000600738055",
@@ -416,7 +434,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2026-11-04T12:23:00-06:00"
+      "fecha_facturando": "2026-11-04T12:23:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000625765118",
@@ -440,7 +459,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2026-11-04T11:57:00-06:00"
+      "fecha_facturando": "2026-11-04T11:57:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000576910225",
@@ -464,7 +484,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2026-03-05T10:34:00-06:00"
+      "fecha_facturando": "2026-03-05T10:34:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000506921137",
@@ -488,7 +509,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2025-10-30T11:46:00-06:00"
+      "fecha_facturando": "2025-10-30T11:46:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000460152001",
@@ -512,7 +534,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2026-02-03T16:06:00-06:00"
+      "fecha_facturando": "2026-02-03T16:06:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000397148415",
@@ -536,7 +559,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2024-11-11T12:18:00-06:00"
+      "fecha_facturando": "2024-11-11T12:18:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000631323439",
@@ -560,7 +584,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2026-11-04T12:29:00-06:00"
+      "fecha_facturando": "2026-11-04T12:29:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000611440001",
@@ -584,7 +609,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2026-04-15T15:44:00-06:00"
+      "fecha_facturando": "2026-04-15T15:44:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000397148587",
@@ -608,7 +634,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2024-11-11T15:27:00-06:00"
+      "fecha_facturando": "2024-11-11T15:27:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000567406553",
@@ -632,7 +659,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2026-05-22T11:55:00-06:00"
+      "fecha_facturando": "2026-05-22T11:55:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000543112206",
@@ -656,7 +684,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2026-11-04T11:55:00-06:00"
+      "fecha_facturando": "2026-11-04T11:55:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000656787008",
@@ -680,7 +709,10 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2026-11-04T12:23:00-06:00"
+      "fecha_facturando": "2026-11-04T12:23:00-06:00",
+      "eventos": [
+        "26/08 CDMX GeoCoffee; Nuevos modulos"
+      ]
     },
     {
       "id": "3525045000582688062",
@@ -704,7 +736,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2026-02-20T14:24:00-06:00"
+      "fecha_facturando": "2026-02-20T14:24:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000437120042",
@@ -728,7 +761,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2025-04-09T14:01:00-06:00"
+      "fecha_facturando": "2025-04-09T14:01:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000660670635",
@@ -752,7 +786,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2026-11-18T11:25:00-06:00"
+      "fecha_facturando": "2026-11-18T11:25:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000625765113",
@@ -776,7 +811,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2026-09-22T17:19:00-06:00"
+      "fecha_facturando": "2026-09-22T17:19:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000470995593",
@@ -800,7 +836,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2025-06-24T17:29:00-06:00"
+      "fecha_facturando": "2025-06-24T17:29:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000422723823",
@@ -824,7 +861,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2025-04-24T16:57:00-06:00"
+      "fecha_facturando": "2025-04-24T16:57:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000431647349",
@@ -848,7 +886,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2025-04-24T17:20:00-06:00"
+      "fecha_facturando": "2025-04-24T17:20:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000629256121",
@@ -872,7 +911,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2026-11-04T11:56:00-06:00"
+      "fecha_facturando": "2026-11-04T11:56:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000627075125",
@@ -896,7 +936,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2026-11-04T12:27:00-06:00"
+      "fecha_facturando": "2026-11-04T12:27:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000453762972",
@@ -920,7 +961,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2025-06-02T15:37:00-06:00"
+      "fecha_facturando": "2025-06-02T15:37:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000438854001",
@@ -944,7 +986,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2025-05-07T11:18:00-06:00"
+      "fecha_facturando": "2025-05-07T11:18:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000457894808",
@@ -968,7 +1011,10 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2025-06-02T15:21:00-06:00"
+      "fecha_facturando": "2025-06-02T15:21:00-06:00",
+      "eventos": [
+        "23/04 MÉXICO; Normativas 2025"
+      ]
     },
     {
       "id": "3525045000422723791",
@@ -992,7 +1038,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2025-06-24T17:30:00-06:00"
+      "fecha_facturando": "2025-06-24T17:30:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000502806074",
@@ -1016,7 +1063,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2025-09-18T17:21:00-06:00"
+      "fecha_facturando": "2025-09-18T17:21:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000422723839",
@@ -1040,7 +1088,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2025-06-10T16:45:00-06:00"
+      "fecha_facturando": "2025-06-10T16:45:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000621433070",
@@ -1064,7 +1113,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2026-08-28T11:13:00-06:00"
+      "fecha_facturando": "2026-08-28T11:13:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000515831644",
@@ -1088,7 +1138,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2026-01-14T17:16:00-06:00"
+      "fecha_facturando": "2026-01-14T17:16:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000457894864",
@@ -1112,7 +1163,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2025-04-24T16:29:00-06:00"
+      "fecha_facturando": "2025-04-24T16:29:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000490270051",
@@ -1136,7 +1188,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2025-08-13T13:41:00-06:00"
+      "fecha_facturando": "2025-08-13T13:41:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000586255297",
@@ -1160,7 +1213,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2026-02-20T14:21:00-06:00"
+      "fecha_facturando": "2026-02-20T14:21:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000514597103",
@@ -1184,7 +1238,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2025-11-10T21:22:00-06:00"
+      "fecha_facturando": "2025-11-10T21:22:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000586255272",
@@ -1208,7 +1263,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2026-02-20T13:49:00-06:00"
+      "fecha_facturando": "2026-02-20T13:49:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000422723855",
@@ -1232,7 +1288,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2025-03-31T15:48:00-06:00"
+      "fecha_facturando": "2025-03-31T15:48:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000631323444",
@@ -1256,7 +1313,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2026-11-04T12:29:00-06:00"
+      "fecha_facturando": "2026-11-04T12:29:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000633548490",
@@ -1280,7 +1338,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2026-06-08T16:30:00-06:00"
+      "fecha_facturando": "2026-06-08T16:30:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000446188017",
@@ -1304,7 +1363,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2025-06-02T15:39:00-06:00"
+      "fecha_facturando": "2025-06-02T15:39:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000438475059",
@@ -1328,7 +1388,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2025-03-05T16:50:00-06:00"
+      "fecha_facturando": "2025-03-05T16:50:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000626778007",
@@ -1352,7 +1413,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2026-08-28T11:14:00-06:00"
+      "fecha_facturando": "2026-08-28T11:14:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000431647333",
@@ -1376,7 +1438,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2025-04-24T17:15:00-06:00"
+      "fecha_facturando": "2025-04-24T17:15:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000593463284",
@@ -1400,7 +1463,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2026-08-28T11:12:00-06:00"
+      "fecha_facturando": "2026-08-28T11:12:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000577386027",
@@ -1424,7 +1488,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2026-08-28T11:10:00-06:00"
+      "fecha_facturando": "2026-08-28T11:10:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000460171276",
@@ -1448,7 +1513,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2025-05-07T12:39:00-06:00"
+      "fecha_facturando": "2025-05-07T12:39:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000493788066",
@@ -1472,7 +1538,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2025-09-29T16:43:00-06:00"
+      "fecha_facturando": "2025-09-29T16:43:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000583797033",
@@ -1496,7 +1563,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2026-05-12T11:00:00-06:00"
+      "fecha_facturando": "2026-05-12T11:00:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000478416605",
@@ -1520,7 +1588,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2025-06-24T17:33:00-06:00"
+      "fecha_facturando": "2025-06-24T17:33:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000478416463",
@@ -1544,7 +1613,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2025-06-24T17:31:00-06:00"
+      "fecha_facturando": "2025-06-24T17:31:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000523031296",
@@ -1568,7 +1638,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2025-11-25T23:20:00-06:00"
+      "fecha_facturando": "2025-11-25T23:20:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000397148621",
@@ -1592,7 +1663,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2024-11-11T16:55:00-06:00"
+      "fecha_facturando": "2024-11-11T16:55:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000493788108",
@@ -1616,7 +1688,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2025-09-29T16:46:00-06:00"
+      "fecha_facturando": "2025-09-29T16:46:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000493788087",
@@ -1640,7 +1713,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2025-09-29T16:45:00-06:00"
+      "fecha_facturando": "2025-09-29T16:45:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000657777283",
@@ -1664,7 +1738,10 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2026-11-04T12:19:00-06:00"
+      "fecha_facturando": "2026-11-04T12:19:00-06:00",
+      "eventos": [
+        "26/08 CDMX GeoCoffee; Nuevos modulos"
+      ]
     },
     {
       "id": "3525045000583797058",
@@ -1688,7 +1765,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2026-08-27T11:21:00-06:00"
+      "fecha_facturando": "2026-08-27T11:21:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000654550031",
@@ -1712,7 +1790,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2026-08-19T17:48:00-06:00"
+      "fecha_facturando": "2026-08-19T17:48:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000599800531",
@@ -1736,7 +1815,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2026-08-28T11:12:00-06:00"
+      "fecha_facturando": "2026-08-28T11:12:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000470995572",
@@ -1760,7 +1840,8 @@
       "razon_perdida": "Otro",
       "razon_perdida_otro": "Cliente acepta el desarrollo por parte de su ERP",
       "fecha_perdido": "2026-02-20T13:29:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000656787073",
@@ -1784,7 +1865,10 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-09-27T06:02:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": [
+        "26/08 CDMX GeoCoffee; Nuevos modulos"
+      ]
     },
     {
       "id": "3525045000656787063",
@@ -1808,7 +1892,10 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-09-27T06:02:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": [
+        "26/08 CDMX GeoCoffee; Nuevos modulos"
+      ]
     },
     {
       "id": "3525045000572032066",
@@ -1832,7 +1919,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-02-21T06:00:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000572032041",
@@ -1856,7 +1944,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-02-21T06:00:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000422723807",
@@ -1880,7 +1969,8 @@
       "razon_perdida": "No se pudo volver a contactar",
       "razon_perdida_otro": "",
       "fecha_perdido": "2025-07-28T11:22:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000656787052",
@@ -1904,7 +1994,10 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-09-27T06:02:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": [
+        "26/08 CDMX GeoCoffee; Nuevos modulos"
+      ]
     },
     {
       "id": "3525045000626482031",
@@ -1928,7 +2021,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-06-11T07:01:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000675413388",
@@ -1952,7 +2046,8 @@
       "razon_perdida": "No tiene necesidad/dolores",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-12-08T15:55:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000572032116",
@@ -1976,7 +2071,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-02-21T06:00:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000572032091",
@@ -2000,7 +2096,8 @@
       "razon_perdida": "Producto no cumple requerimientos técnicos del cliente",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-05-11T07:00:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000572032203",
@@ -2024,7 +2121,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-02-21T06:00:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000572032253",
@@ -2048,7 +2146,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-02-21T06:00:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000572032228",
@@ -2072,7 +2171,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-02-21T06:00:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000656377147",
@@ -2096,7 +2196,10 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-11-25T06:01:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": [
+        "26/08 CDMX GeoCoffee; Nuevos modulos"
+      ]
     },
     {
       "id": "3525045000572032278",
@@ -2120,7 +2223,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-02-21T06:00:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000397148453",
@@ -2144,7 +2248,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2025-02-09T15:00:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000656377136",
@@ -2168,7 +2273,10 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-11-25T06:01:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": [
+        "26/08 CDMX GeoCoffee; Nuevos modulos"
+      ]
     },
     {
       "id": "3525045000656377129",
@@ -2192,7 +2300,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-11-25T06:01:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000656377028",
@@ -2216,7 +2325,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-11-25T06:01:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000561054126",
@@ -2240,7 +2350,8 @@
       "razon_perdida": "Producto no cumple requerimientos técnicos del cliente",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-03-04T12:00:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000680403114",
@@ -2264,7 +2375,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-12-08T16:10:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000559543001",
@@ -2288,7 +2400,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-01-22T06:00:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000627459302",
@@ -2312,7 +2425,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-11-26T06:00:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000520892317",
@@ -2336,7 +2450,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-01-13T06:00:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000532175470",
@@ -2360,7 +2475,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-02-24T06:01:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000572032346",
@@ -2384,7 +2500,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-05-31T07:00:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000669682284",
@@ -2408,7 +2525,8 @@
       "razon_perdida": "No tiene necesidad/dolores",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-12-08T16:14:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000572139579",
@@ -2432,7 +2550,8 @@
       "razon_perdida": "Otro",
       "razon_perdida_otro": "Van a implementar post asistencia",
       "fecha_perdido": "2026-08-28T11:07:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000688402126",
@@ -2456,7 +2575,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-12-26T06:00:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000654550010",
@@ -2480,7 +2600,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-11-17T06:00:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000621513434",
@@ -2504,7 +2625,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-11-17T06:00:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000570490001",
@@ -2528,7 +2650,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-04-20T07:01:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000593463334",
@@ -2552,7 +2675,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-06-03T07:01:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000656377053",
@@ -2576,7 +2700,10 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-11-25T06:01:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": [
+        "26/08 CDMX GeoCoffee; Nuevos modulos"
+      ]
     },
     {
       "id": "3525045000657385818",
@@ -2600,7 +2727,10 @@
       "razon_perdida": "Producto no cumple requerimientos técnicos del cliente",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-11-04T12:16:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": [
+        "26/08 CDMX GeoCoffee; Nuevos modulos"
+      ]
     },
     {
       "id": "3525045000656377042",
@@ -2624,7 +2754,10 @@
       "razon_perdida": "No están preparados / lo evaluarán más adelante",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-11-04T12:17:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": [
+        "26/08 CDMX GeoCoffee; Nuevos modulos"
+      ]
     },
     {
       "id": "3525045000654561001",
@@ -2648,7 +2781,8 @@
       "razon_perdida": "No se pudo volver a contactar",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-12-08T15:58:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000654389374",
@@ -2672,7 +2806,8 @@
       "razon_perdida": "No están preparados / lo evaluarán más adelante",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-11-04T11:59:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000470995609",
@@ -2696,7 +2831,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2025-11-19T06:00:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000397148649",
@@ -2720,7 +2856,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2025-02-09T15:00:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000397148605",
@@ -2744,7 +2881,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2025-02-09T15:00:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000570490063",
@@ -2768,7 +2906,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-04-20T07:01:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000523031225",
@@ -2792,7 +2931,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-01-19T06:00:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000626778002",
@@ -2816,7 +2956,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-08-11T07:01:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000397148437",
@@ -2840,7 +2981,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2025-02-09T15:00:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000657385950",
@@ -2864,7 +3006,10 @@
       "razon_perdida": "No están preparados / lo evaluarán más adelante",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-11-04T12:21:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": [
+        "26/08 CDMX GeoCoffee; Nuevos modulos"
+      ]
     },
     {
       "id": "3525045000657385847",
@@ -2888,7 +3033,10 @@
       "razon_perdida": "No están preparados / lo evaluarán más adelante",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-11-04T12:25:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": [
+        "26/08 CDMX GeoCoffee; Nuevos modulos"
+      ]
     },
     {
       "id": "3525045000656787019",
@@ -2912,7 +3060,10 @@
       "razon_perdida": "No están preparados / lo evaluarán más adelante",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-11-04T12:20:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": [
+        "26/08 CDMX GeoCoffee; Nuevos modulos"
+      ]
     },
     {
       "id": "3525045000656377158",
@@ -2936,7 +3087,10 @@
       "razon_perdida": "No se pudo volver a contactar",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-11-04T12:01:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": [
+        "26/08 CDMX GeoCoffee; Nuevos modulos"
+      ]
     },
     {
       "id": "3525045000656377086",
@@ -2960,7 +3114,10 @@
       "razon_perdida": "No tiene necesidad/dolores",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-11-04T12:10:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": [
+        "26/08 CDMX GeoCoffee; Nuevos modulos"
+      ]
     },
     {
       "id": "3525045000656377075",
@@ -2984,7 +3141,10 @@
       "razon_perdida": "Producto no cumple requerimientos técnicos del cliente",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-11-04T12:20:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": [
+        "26/08 CDMX GeoCoffee; Nuevos modulos"
+      ]
     },
     {
       "id": "3525045000656377064",
@@ -3008,7 +3168,10 @@
       "razon_perdida": "No se pudo volver a contactar",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-11-04T12:02:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": [
+        "26/08 CDMX GeoCoffee; Nuevos modulos"
+      ]
     },
     {
       "id": "3525045000446188001",
@@ -3032,7 +3195,8 @@
       "razon_perdida": "Precio",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-11-04T12:22:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000502806053",
@@ -3056,7 +3220,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2025-11-19T06:00:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000643770002",
@@ -3080,7 +3245,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-10-13T06:02:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000654550003",
@@ -3104,7 +3270,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-11-17T06:00:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000656377097",
@@ -3128,7 +3295,10 @@
       "razon_perdida": "No tiene necesidad/dolores",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-11-04T12:14:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": [
+        "26/08 CDMX GeoCoffee; Nuevos modulos"
+      ]
     },
     {
       "id": "3525045000397148399",
@@ -3152,7 +3322,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2025-11-25T23:07:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000656377107",
@@ -3176,7 +3347,10 @@
       "razon_perdida": "No tiene necesidad/dolores",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-11-04T12:14:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": [
+        "26/08 CDMX GeoCoffee; Nuevos modulos"
+      ]
     },
     {
       "id": "3525045000593463309",
@@ -3200,7 +3374,8 @@
       "razon_perdida": "Precio",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-03-17T11:15:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000656787036",
@@ -3224,7 +3399,10 @@
       "razon_perdida": "Producto no cumple requerimientos técnicos del cliente",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-11-04T12:16:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": [
+        "26/08 CDMX GeoCoffee; Nuevos modulos"
+      ]
     },
     {
       "id": "3525045000656787029",
@@ -3248,7 +3426,10 @@
       "razon_perdida": "Producto no cumple requerimientos técnicos del cliente",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-11-04T12:15:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": [
+        "26/08 CDMX GeoCoffee; Nuevos modulos"
+      ]
     },
     {
       "id": "3525045000654550038",
@@ -3272,7 +3453,8 @@
       "razon_perdida": "Precio",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-11-04T11:58:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000490626720",
@@ -3296,7 +3478,8 @@
       "razon_perdida": "Producto no cumple requerimientos técnicos del cliente",
       "razon_perdida_otro": "",
       "fecha_perdido": "2025-08-21T16:02:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000397148675",
@@ -3320,7 +3503,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2025-02-09T15:00:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000523346001",
@@ -3344,7 +3528,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-01-20T06:00:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000520892291",
@@ -3368,7 +3553,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-01-13T06:00:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000520892265",
@@ -3392,7 +3578,8 @@
       "razon_perdida": "No se pudo volver a contactar",
       "razon_perdida_otro": "",
       "fecha_perdido": "2025-11-25T23:09:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000654550045",
@@ -3416,7 +3603,8 @@
       "razon_perdida": "Otro",
       "razon_perdida_otro": "baja",
       "fecha_perdido": "2026-11-04T12:00:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000644478092",
@@ -3440,7 +3628,8 @@
       "razon_perdida": "Otro",
       "razon_perdida_otro": "BAJA",
       "fecha_perdido": "2026-11-04T12:28:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000669682291",
@@ -3464,7 +3653,8 @@
       "razon_perdida": "No tiene necesidad/dolores",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-12-08T15:58:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000666639046",
@@ -3488,7 +3678,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-10-28T06:01:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000656377035",
@@ -3512,7 +3703,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-09-26T06:01:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000654550024",
@@ -3536,7 +3728,8 @@
       "razon_perdida": "Precio",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-11-04T11:59:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000654550017",
@@ -3560,7 +3753,8 @@
       "razon_perdida": "Otro",
       "razon_perdida_otro": "Realizarán ellos la integración con API de Geo",
       "fecha_perdido": "2026-08-28T11:24:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000635497385",
@@ -3584,7 +3778,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-07-14T07:02:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000632551189",
@@ -3608,7 +3803,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-09-02T07:03:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000632476087",
@@ -3632,7 +3828,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-07-04T07:00:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000629365190",
@@ -3656,7 +3853,8 @@
       "razon_perdida": "Otro",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-06-18T13:36:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000626778012",
@@ -3680,7 +3878,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-08-11T07:01:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000574279391",
@@ -3704,7 +3903,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-02-27T06:00:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000520689905",
@@ -3728,7 +3928,8 @@
       "razon_perdida": "Precio",
       "razon_perdida_otro": "",
       "fecha_perdido": "2025-11-25T23:08:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000687211161",
@@ -3752,7 +3953,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000679811616",
@@ -3776,7 +3978,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000687211209",
@@ -3800,7 +4003,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000687211200",
@@ -3824,7 +4028,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000685069161",
@@ -3848,7 +4053,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000679263145",
@@ -3872,7 +4078,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000688972407",
@@ -3896,7 +4103,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000693298357",
@@ -3920,7 +4128,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000693298350",
@@ -3944,7 +4153,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000656803217",
@@ -3968,7 +4178,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-09-30T06:03:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000654478133",
@@ -3992,7 +4203,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-09-18T06:00:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000693298343",
@@ -4016,7 +4228,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000685069118",
@@ -4040,7 +4253,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000679263138",
@@ -4064,7 +4278,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000693298336",
@@ -4088,7 +4303,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000631317127",
@@ -4112,7 +4328,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-08-31T07:01:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000682243125",
@@ -4136,7 +4353,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000688972400",
@@ -4160,7 +4378,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000686106437",
@@ -4184,7 +4403,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000682789022",
@@ -4208,7 +4428,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000693298312",
@@ -4232,7 +4453,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000693298305",
@@ -4256,7 +4478,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000693298326",
@@ -4280,7 +4503,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000693298319",
@@ -4304,7 +4528,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000678186128",
@@ -4328,7 +4553,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000684469007",
@@ -4352,7 +4578,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000696848082",
@@ -4376,7 +4603,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000696848101",
@@ -4400,7 +4628,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000682789080",
@@ -4424,7 +4653,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000688972393",
@@ -4448,7 +4678,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000695696185",
@@ -4472,7 +4703,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000695696178",
@@ -4496,7 +4728,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000656803147",
@@ -4520,7 +4753,10 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-09-27T06:02:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": [
+        "26/08 CDMX GeoCoffee; Nuevos modulos"
+      ]
     },
     {
       "id": "3525045000656803009",
@@ -4544,7 +4780,10 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-09-27T06:02:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": [
+        "26/08 CDMX GeoCoffee; Nuevos modulos"
+      ]
     },
     {
       "id": "3525045000656803021",
@@ -4568,7 +4807,10 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-09-27T06:01:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": [
+        "26/08 CDMX GeoCoffee; Nuevos modulos"
+      ]
     },
     {
       "id": "3525045000679811239",
@@ -4592,7 +4834,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000685069222",
@@ -4616,7 +4859,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000692320019",
@@ -4640,7 +4884,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000679263152",
@@ -4664,7 +4909,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000616092666",
@@ -4688,7 +4934,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2026-04-10T16:04:00-06:00"
+      "fecha_facturando": "2026-04-10T16:04:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000675155008",
@@ -4712,7 +4959,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-11-21T06:00:00-06:00",
-      "fecha_facturando": "2026-11-27T10:27:00-06:00"
+      "fecha_facturando": "2026-11-27T10:27:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000643568045",
@@ -4736,7 +4984,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-10-13T06:02:00-06:00",
-      "fecha_facturando": "2026-11-03T13:40:00-06:00"
+      "fecha_facturando": "2026-11-03T13:40:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000621513309",
@@ -4760,7 +5009,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-07-23T07:04:00-06:00",
-      "fecha_facturando": "2026-09-28T10:06:00-06:00"
+      "fecha_facturando": "2026-09-28T10:06:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000572000372",
@@ -4784,7 +5034,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2026-11-03T15:53:00-06:00"
+      "fecha_facturando": "2026-11-03T15:53:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000621513261",
@@ -4808,7 +5059,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2026-10-28T13:20:00-06:00"
+      "fecha_facturando": "2026-10-28T13:20:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000544844629",
@@ -4832,7 +5084,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2025-11-26T10:13:00-06:00"
+      "fecha_facturando": "2025-11-26T10:13:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000558763013",
@@ -4856,7 +5109,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2025-12-23T14:05:00-06:00"
+      "fecha_facturando": "2025-12-23T14:05:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000602073003",
@@ -4880,7 +5134,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2026-03-20T15:59:00-06:00"
+      "fecha_facturando": "2026-03-20T15:59:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000495429307",
@@ -4904,7 +5159,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2025-10-07T12:04:00-06:00"
+      "fecha_facturando": "2025-10-07T12:04:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000621513285",
@@ -4928,7 +5184,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2026-09-28T10:05:00-06:00"
+      "fecha_facturando": "2026-09-28T10:05:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000519950424",
@@ -4952,7 +5209,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2025-12-02T16:51:00-06:00"
+      "fecha_facturando": "2025-12-02T16:51:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000578052113",
@@ -4976,7 +5234,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2026-03-20T16:01:00-06:00"
+      "fecha_facturando": "2026-03-20T16:01:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000522756637",
@@ -5000,7 +5259,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2025-11-18T14:59:00-06:00"
+      "fecha_facturando": "2025-11-18T14:59:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000515727308",
@@ -5024,7 +5284,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2025-10-07T18:47:00-06:00"
+      "fecha_facturando": "2025-10-07T18:47:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000600292215",
@@ -5048,7 +5309,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-06-15T07:03:00-06:00",
-      "fecha_facturando": "2026-11-03T15:47:00-06:00"
+      "fecha_facturando": "2026-11-03T15:47:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000587062977",
@@ -5072,7 +5334,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2026-11-03T15:47:00-06:00"
+      "fecha_facturando": "2026-11-03T15:47:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000531173001",
@@ -5096,7 +5359,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2026-09-28T10:05:00-06:00"
+      "fecha_facturando": "2026-09-28T10:05:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000551049269",
@@ -5120,7 +5384,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2026-01-20T13:09:00-06:00"
+      "fecha_facturando": "2026-01-20T13:09:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000621513237",
@@ -5144,7 +5409,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2026-10-28T13:21:00-06:00"
+      "fecha_facturando": "2026-10-28T13:21:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000503954567",
@@ -5168,7 +5434,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2026-11-03T15:49:00-06:00"
+      "fecha_facturando": "2026-11-03T15:49:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000604694655",
@@ -5192,7 +5459,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2026-10-28T13:18:00-06:00"
+      "fecha_facturando": "2026-10-28T13:18:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000604694631",
@@ -5216,7 +5484,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2026-10-28T13:20:00-06:00"
+      "fecha_facturando": "2026-10-28T13:20:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000629854045",
@@ -5240,7 +5509,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2026-11-06T11:37:00-06:00"
+      "fecha_facturando": "2026-11-06T11:37:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000644518184",
@@ -5264,7 +5534,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2026-11-03T13:40:00-06:00"
+      "fecha_facturando": "2026-11-03T13:40:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000600292184",
@@ -5288,7 +5559,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2026-11-06T11:37:00-06:00"
+      "fecha_facturando": "2026-11-06T11:37:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000544844872",
@@ -5312,7 +5584,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2025-11-26T10:28:00-06:00"
+      "fecha_facturando": "2025-11-26T10:28:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000640693036",
@@ -5336,7 +5609,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-10-04T06:00:00-06:00",
-      "fecha_facturando": "2026-10-28T13:22:00-06:00"
+      "fecha_facturando": "2026-10-28T13:22:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000541323183",
@@ -5360,7 +5634,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2025-11-26T09:39:00-06:00"
+      "fecha_facturando": "2025-11-26T09:39:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000671918022",
@@ -5384,7 +5659,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2026-11-03T15:56:00-06:00"
+      "fecha_facturando": "2026-11-03T15:56:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000642992567",
@@ -5408,7 +5684,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2026-11-03T13:41:00-06:00"
+      "fecha_facturando": "2026-11-03T13:41:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000587156042",
@@ -5432,7 +5709,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2026-03-03T14:08:00-06:00"
+      "fecha_facturando": "2026-03-03T14:08:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000515727259",
@@ -5456,7 +5734,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2026-11-03T15:50:00-06:00"
+      "fecha_facturando": "2026-11-03T15:50:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000671918035",
@@ -5480,7 +5759,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2026-11-27T13:30:00-06:00"
+      "fecha_facturando": "2026-11-27T13:30:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000572000304",
@@ -5504,7 +5784,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2026-03-03T13:07:00-06:00"
+      "fecha_facturando": "2026-03-03T13:07:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000636381028",
@@ -5528,7 +5809,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2026-06-16T18:21:00-06:00"
+      "fecha_facturando": "2026-06-16T18:21:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000629854040",
@@ -5552,7 +5834,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2026-11-03T15:53:00-06:00"
+      "fecha_facturando": "2026-11-03T15:53:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000535199432",
@@ -5576,7 +5859,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2025-11-26T09:41:00-06:00"
+      "fecha_facturando": "2025-11-26T09:41:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000529301024",
@@ -5600,7 +5884,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2026-03-03T13:18:00-06:00"
+      "fecha_facturando": "2026-03-03T13:18:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000522015449",
@@ -5624,7 +5909,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2025-11-03T16:46:00-06:00"
+      "fecha_facturando": "2025-11-03T16:46:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000669291058",
@@ -5648,7 +5934,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2026-10-30T13:15:00-06:00"
+      "fecha_facturando": "2026-10-30T13:15:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000666649318",
@@ -5672,7 +5959,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2026-11-06T11:34:00-06:00"
+      "fecha_facturando": "2026-11-06T11:34:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000511542001",
@@ -5696,7 +5984,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2025-10-07T18:46:00-06:00"
+      "fecha_facturando": "2025-10-07T18:46:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000502797052",
@@ -5720,7 +6009,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2025-10-21T17:33:00-06:00"
+      "fecha_facturando": "2025-10-21T17:33:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000648952329",
@@ -5744,7 +6034,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-09-02T07:03:00-06:00",
-      "fecha_facturando": "2026-11-03T13:39:00-06:00"
+      "fecha_facturando": "2026-11-03T13:39:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000502037940",
@@ -5768,7 +6059,10 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2025-11-19T06:00:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": [
+        "20/08 México; Cumple la Ley"
+      ]
     },
     {
       "id": "3525045000649954898",
@@ -5792,7 +6086,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-11-03T15:54:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000572032753",
@@ -5816,7 +6111,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-02-21T06:00:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000630721337",
@@ -5840,7 +6136,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-10-11T06:01:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000572032716",
@@ -5864,7 +6161,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-02-21T06:00:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000632324107",
@@ -5888,7 +6186,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-07-04T07:00:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000572032679",
@@ -5912,7 +6211,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-02-21T06:00:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000572032654",
@@ -5936,7 +6236,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-02-21T06:00:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000656803197",
@@ -5960,7 +6261,10 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-09-27T06:01:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": [
+        "26/08 CDMX GeoCoffee; Nuevos modulos"
+      ]
     },
     {
       "id": "3525045000656803187",
@@ -5984,7 +6288,10 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-09-27T06:01:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": [
+        "26/08 CDMX GeoCoffee; Nuevos modulos"
+      ]
     },
     {
       "id": "3525045000656803042",
@@ -6008,7 +6315,10 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-09-27T06:01:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": [
+        "26/08 CDMX GeoCoffee; Nuevos modulos"
+      ]
     },
     {
       "id": "3525045000656803032",
@@ -6032,7 +6342,10 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-09-27T06:01:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": [
+        "26/08 CDMX GeoCoffee; Nuevos modulos"
+      ]
     },
     {
       "id": "3525045000656803177",
@@ -6056,7 +6369,10 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-09-27T06:01:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": [
+        "26/08 CDMX GeoCoffee; Nuevos modulos"
+      ]
     },
     {
       "id": "3525045000656803062",
@@ -6080,7 +6396,10 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-09-27T06:02:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": [
+        "26/08 CDMX GeoCoffee; Nuevos modulos"
+      ]
     },
     {
       "id": "3525045000656803052",
@@ -6104,7 +6423,10 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-09-27T06:02:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": [
+        "26/08 CDMX GeoCoffee; Nuevos modulos"
+      ]
     },
     {
       "id": "3525045000572032619",
@@ -6128,7 +6450,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-02-21T06:00:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000502797073",
@@ -6152,7 +6475,8 @@
       "razon_perdida": "Otro",
       "razon_perdida_otro": "No es algo que requiera a corto plazo",
       "fecha_perdido": "2025-09-03T11:40:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000572032594",
@@ -6176,7 +6500,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-02-21T06:00:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000654478119",
@@ -6200,7 +6525,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-09-18T06:00:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000493537627",
@@ -6224,7 +6550,8 @@
       "razon_perdida": "Precio",
       "razon_perdida_otro": "",
       "fecha_perdido": "2025-10-20T17:17:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000518199034",
@@ -6248,7 +6575,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-01-05T06:01:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000592368068",
@@ -6272,7 +6600,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-06-01T07:01:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000490627865",
@@ -6296,7 +6625,8 @@
       "razon_perdida": "Precio",
       "razon_perdida_otro": "",
       "fecha_perdido": "2025-10-27T15:32:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000656803167",
@@ -6320,7 +6650,10 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-09-27T06:02:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": [
+        "26/08 CDMX GeoCoffee; Nuevos modulos"
+      ]
     },
     {
       "id": "3525045000656803157",
@@ -6344,7 +6677,10 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-09-27T06:02:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": [
+        "26/08 CDMX GeoCoffee; Nuevos modulos"
+      ]
     },
     {
       "id": "3525045000621513363",
@@ -6368,7 +6704,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-07-23T07:04:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000621513339",
@@ -6392,7 +6729,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-07-23T07:04:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000518199055",
@@ -6416,7 +6754,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-02-24T06:01:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000656803082",
@@ -6440,7 +6779,10 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-09-27T06:02:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": [
+        "26/08 CDMX GeoCoffee; Nuevos modulos"
+      ]
     },
     {
       "id": "3525045000656803072",
@@ -6464,7 +6806,10 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-09-27T06:02:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": [
+        "26/08 CDMX GeoCoffee; Nuevos modulos"
+      ]
     },
     {
       "id": "3525045000583832679",
@@ -6488,7 +6833,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-03-18T06:02:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000559247003",
@@ -6512,7 +6858,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-01-22T06:00:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000559302005",
@@ -6536,7 +6883,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-01-22T06:00:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000628571138",
@@ -6560,7 +6908,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-06-20T07:01:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000515727334",
@@ -6584,7 +6933,8 @@
       "razon_perdida": "Precio",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-01-22T11:53:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000583832704",
@@ -6608,7 +6958,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-03-18T06:01:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000519950382",
@@ -6632,7 +6983,8 @@
       "razon_perdida": "No están preparados / lo evaluarán más adelante",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-01-15T06:00:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000628571148",
@@ -6656,7 +7008,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-12-28T06:00:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000583832735",
@@ -6680,7 +7033,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-03-18T06:02:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000534472880",
@@ -6704,7 +7058,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-04-22T07:03:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000636661622",
@@ -6728,7 +7083,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-07-18T07:00:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000630427535",
@@ -6752,7 +7108,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-06-27T07:01:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000654478097",
@@ -6776,7 +7133,8 @@
       "razon_perdida": "No tiene necesidad/dolores",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-11-03T13:38:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000636381034",
@@ -6800,7 +7158,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-07-16T07:02:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000654478083",
@@ -6824,7 +7183,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-11-17T06:00:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000654478126",
@@ -6848,7 +7208,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-09-18T06:00:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000654478090",
@@ -6872,7 +7233,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-09-18T06:00:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000572000407",
@@ -6896,7 +7258,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-02-21T06:00:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000522015428",
@@ -6920,7 +7283,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-02-24T06:01:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000519950403",
@@ -6944,7 +7308,8 @@
       "razon_perdida": "Precio",
       "razon_perdida_otro": "",
       "fecha_perdido": "2025-12-09T10:24:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000628571143",
@@ -6968,7 +7333,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-06-20T07:01:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000656803207",
@@ -6992,7 +7358,10 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-09-27T06:01:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": [
+        "26/08 CDMX GeoCoffee; Nuevos modulos"
+      ]
     },
     {
       "id": "3525045000490627839",
@@ -7016,7 +7385,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2025-08-27T11:18:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000491267028",
@@ -7040,7 +7410,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2025-08-14T11:04:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000559247053",
@@ -7064,7 +7435,8 @@
       "razon_perdida": "Precio",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-01-22T11:50:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000625113080",
@@ -7088,7 +7460,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-06-05T07:03:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000648952322",
@@ -7112,7 +7485,8 @@
       "razon_perdida": "Producto no cumple requerimientos técnicos del cliente",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-09-10T13:16:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000559247028",
@@ -7136,7 +7510,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-01-22T06:00:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000515727207",
@@ -7160,7 +7535,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2025-12-30T06:00:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000519950357",
@@ -7184,7 +7560,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-03-09T06:00:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000515727233",
@@ -7208,7 +7585,8 @@
       "razon_perdida": "Precio",
       "razon_perdida_otro": "",
       "fecha_perdido": "2025-10-27T15:36:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000515727360",
@@ -7232,7 +7610,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2025-12-31T06:00:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000654478109",
@@ -7256,7 +7635,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-11-17T06:00:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000515433143",
@@ -7280,7 +7660,8 @@
       "razon_perdida": "Producto no cumple requerimientos técnicos del cliente",
       "razon_perdida_otro": "",
       "fecha_perdido": "2025-10-21T17:14:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000650438136",
@@ -7304,7 +7685,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-11-04T06:01:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000630207042",
@@ -7328,7 +7710,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-08-25T07:03:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000693878297",
@@ -7352,7 +7735,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000688338367",
@@ -7376,7 +7760,10 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": [
+        "24, 25 y 26 Nov_GEOLAB_MX_CDMX"
+      ]
     },
     {
       "id": "3525045000659812019",
@@ -7400,7 +7787,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-10-08T06:02:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000659235049",
@@ -7424,7 +7812,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-10-07T06:00:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000627572001",
@@ -7448,7 +7837,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-08-13T07:00:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000680428311",
@@ -7472,7 +7862,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000686120007",
@@ -7496,7 +7887,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000693360048",
@@ -7520,7 +7912,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000654308113",
@@ -7544,7 +7937,10 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": [
+        "26/08 CDMX GeoCoffee; Nuevos modulos"
+      ]
     },
     {
       "id": "3525045000676385166",
@@ -7568,7 +7964,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000692406773",
@@ -7592,7 +7989,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000692406759",
@@ -7616,7 +8014,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000693360069",
@@ -7640,7 +8039,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000692406766",
@@ -7664,7 +8064,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000688228369",
@@ -7688,7 +8089,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000659235035",
@@ -7712,7 +8114,10 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-10-07T06:00:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": [
+        "26/08 CDMX GeoCoffee; Nuevos modulos"
+      ]
     },
     {
       "id": "3525045000656705963",
@@ -7736,7 +8141,10 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-09-27T06:01:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": [
+        "26/08 CDMX GeoCoffee; Nuevos modulos"
+      ]
     },
     {
       "id": "3525045000656705953",
@@ -7760,7 +8168,10 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-09-27T06:01:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": [
+        "26/08 CDMX GeoCoffee; Nuevos modulos"
+      ]
     },
     {
       "id": "3525045000675070154",
@@ -7784,7 +8195,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000675479140",
@@ -7808,7 +8220,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000693360055",
@@ -7832,7 +8245,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000650412062",
@@ -7856,7 +8270,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-11-04T06:01:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000684307297",
@@ -7880,7 +8295,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000627572015",
@@ -7904,7 +8320,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-08-13T07:00:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000680428090",
@@ -7928,7 +8345,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000684307317",
@@ -7952,7 +8370,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000666594310",
@@ -7976,7 +8395,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2026-11-11T23:52:00-06:00"
+      "fecha_facturando": "2026-11-11T23:52:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000399258001",
@@ -8000,7 +8420,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2024-11-15T14:16:00-06:00"
+      "fecha_facturando": "2024-11-15T14:16:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000474380119",
@@ -8024,7 +8445,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2025-07-04T09:52:00-06:00"
+      "fecha_facturando": "2025-07-04T09:52:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000682274107",
@@ -8048,7 +8470,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2026-12-17T15:57:00-06:00"
+      "fecha_facturando": "2026-12-17T15:57:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000470722424",
@@ -8072,7 +8495,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2025-06-06T10:50:00-06:00"
+      "fecha_facturando": "2025-06-06T10:50:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000640263241",
@@ -8096,7 +8520,10 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2026-10-23T12:43:00-06:00"
+      "fecha_facturando": "2026-10-23T12:43:00-06:00",
+      "eventos": [
+        "26/08 CDMX GeoCoffee; Nuevos modulos"
+      ]
     },
     {
       "id": "3525045000512915113",
@@ -8120,7 +8547,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2025-12-08T15:07:00-06:00"
+      "fecha_facturando": "2025-12-08T15:07:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000512915134",
@@ -8144,7 +8572,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2025-12-08T15:07:00-06:00"
+      "fecha_facturando": "2025-12-08T15:07:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000463833946",
@@ -8168,7 +8597,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2025-05-16T12:47:00-06:00"
+      "fecha_facturando": "2025-05-16T12:47:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000406853184",
@@ -8192,7 +8622,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2025-01-21T09:35:00-06:00"
+      "fecha_facturando": "2025-01-21T09:35:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000550655091",
@@ -8216,7 +8647,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2026-05-06T14:05:00-06:00"
+      "fecha_facturando": "2026-05-06T14:05:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000398341647",
@@ -8240,7 +8672,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2025-01-10T09:14:00-06:00"
+      "fecha_facturando": "2025-01-10T09:14:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000648042053",
@@ -8264,7 +8697,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2026-12-09T15:30:00-06:00"
+      "fecha_facturando": "2026-12-09T15:30:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000424672167",
@@ -8288,7 +8722,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2025-07-18T12:17:00-06:00"
+      "fecha_facturando": "2025-07-18T12:17:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000626786017",
@@ -8312,7 +8747,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2026-09-14T10:38:00-06:00"
+      "fecha_facturando": "2026-09-14T10:38:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000397822128",
@@ -8336,7 +8772,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2025-04-14T09:53:00-06:00"
+      "fecha_facturando": "2025-04-14T09:53:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000397345003",
@@ -8360,7 +8797,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2025-02-06T10:12:00-06:00"
+      "fecha_facturando": "2025-02-06T10:12:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000600118001",
@@ -8384,7 +8822,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2026-09-04T15:46:00-06:00"
+      "fecha_facturando": "2026-09-04T15:46:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000439394246",
@@ -8408,7 +8847,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2025-04-24T14:42:00-06:00"
+      "fecha_facturando": "2025-04-24T14:42:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000493691236",
@@ -8432,7 +8872,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2025-09-02T14:46:00-06:00"
+      "fecha_facturando": "2025-09-02T14:46:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000457891165",
@@ -8456,7 +8897,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2025-05-19T11:38:00-06:00"
+      "fecha_facturando": "2025-05-19T11:38:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000684328157",
@@ -8480,7 +8922,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2026-12-17T15:56:00-06:00"
+      "fecha_facturando": "2026-12-17T15:56:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000515598148",
@@ -8504,7 +8947,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2025-10-01T10:13:00-06:00"
+      "fecha_facturando": "2025-10-01T10:13:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000658487842",
@@ -8528,7 +8972,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2026-10-23T12:44:00-06:00"
+      "fecha_facturando": "2026-10-23T12:44:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000640263246",
@@ -8552,7 +8997,10 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2026-10-23T12:43:00-06:00"
+      "fecha_facturando": "2026-10-23T12:43:00-06:00",
+      "eventos": [
+        "26/08 CDMX GeoCoffee; Nuevos modulos"
+      ]
     },
     {
       "id": "3525045000396434020",
@@ -8576,7 +9024,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2025-02-04T12:53:00-06:00"
+      "fecha_facturando": "2025-02-04T12:53:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000399891468",
@@ -8600,7 +9049,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2025-05-28T11:03:00-06:00"
+      "fecha_facturando": "2025-05-28T11:03:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000505089047",
@@ -8624,7 +9074,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2025-09-08T15:58:00-06:00"
+      "fecha_facturando": "2025-09-08T15:58:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000592931637",
@@ -8648,7 +9099,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2026-04-28T16:01:00-06:00"
+      "fecha_facturando": "2026-04-28T16:01:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000397345045",
@@ -8672,7 +9124,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2025-01-29T11:03:00-06:00"
+      "fecha_facturando": "2025-01-29T11:03:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000519607110",
@@ -8696,7 +9149,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2025-12-08T15:28:00-06:00"
+      "fecha_facturando": "2025-12-08T15:28:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000497825397",
@@ -8720,7 +9174,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2026-01-09T11:52:00-06:00"
+      "fecha_facturando": "2026-01-09T11:52:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000550655116",
@@ -8744,7 +9199,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2026-05-06T14:08:00-06:00"
+      "fecha_facturando": "2026-05-06T14:08:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000572032178",
@@ -8768,7 +9224,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2026-05-06T14:04:00-06:00"
+      "fecha_facturando": "2026-05-06T14:04:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000396434003",
@@ -8792,7 +9249,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2024-11-19T10:36:00-06:00"
+      "fecha_facturando": "2024-11-19T10:36:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000456191206",
@@ -8816,7 +9274,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2025-07-18T12:28:00-06:00"
+      "fecha_facturando": "2025-07-18T12:28:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000630888005",
@@ -8840,7 +9299,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2026-07-06T09:20:00-06:00"
+      "fecha_facturando": "2026-07-06T09:20:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000629837148",
@@ -8864,7 +9324,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2026-07-06T09:20:00-06:00"
+      "fecha_facturando": "2026-07-06T09:20:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000573675667",
@@ -8888,7 +9349,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2026-11-11T23:42:00-06:00"
+      "fecha_facturando": "2026-11-11T23:42:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000397822160",
@@ -8912,7 +9374,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2025-04-14T09:55:00-06:00"
+      "fecha_facturando": "2025-04-14T09:55:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000483515479",
@@ -8936,7 +9399,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2025-08-06T11:49:00-06:00"
+      "fecha_facturando": "2025-08-06T11:49:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000632446183",
@@ -8960,7 +9424,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2026-09-25T10:51:00-06:00"
+      "fecha_facturando": "2026-09-25T10:51:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000573675642",
@@ -8984,7 +9449,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2026-11-11T23:41:00-06:00"
+      "fecha_facturando": "2026-11-11T23:41:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000443169843",
@@ -9008,7 +9474,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2025-07-18T12:14:00-06:00"
+      "fecha_facturando": "2025-07-18T12:14:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000683515054",
@@ -9032,7 +9499,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2026-12-17T15:56:00-06:00"
+      "fecha_facturando": "2026-12-17T15:56:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000424333405",
@@ -9056,7 +9524,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2025-02-28T10:46:00-06:00"
+      "fecha_facturando": "2025-02-28T10:46:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000600118201",
@@ -9080,7 +9549,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2026-09-14T14:34:00-06:00"
+      "fecha_facturando": "2026-09-14T14:34:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000457891181",
@@ -9104,7 +9574,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2025-05-19T11:35:00-06:00"
+      "fecha_facturando": "2025-05-19T11:35:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000443105023",
@@ -9128,7 +9599,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2025-04-29T09:57:00-06:00"
+      "fecha_facturando": "2025-04-29T09:57:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000397822144",
@@ -9152,7 +9624,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2025-04-14T09:54:00-06:00"
+      "fecha_facturando": "2025-04-14T09:54:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000471958295",
@@ -9176,7 +9649,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2025-11-20T11:34:00-06:00"
+      "fecha_facturando": "2025-11-20T11:34:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000398362369",
@@ -9200,7 +9674,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2025-02-11T14:24:00-06:00"
+      "fecha_facturando": "2025-02-11T14:24:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000451447209",
@@ -9224,7 +9699,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2025-07-18T12:14:00-06:00"
+      "fecha_facturando": "2025-07-18T12:14:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000600118157",
@@ -9248,7 +9724,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2026-06-30T18:57:00-06:00"
+      "fecha_facturando": "2026-06-30T18:57:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000398362730",
@@ -9272,7 +9749,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2025-02-11T14:24:00-06:00"
+      "fecha_facturando": "2025-02-11T14:24:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000649952823",
@@ -9296,7 +9774,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2026-09-25T10:51:00-06:00"
+      "fecha_facturando": "2026-09-25T10:51:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000639910076",
@@ -9320,7 +9799,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-08-01T07:02:00-06:00",
-      "fecha_facturando": "2026-12-22T16:29:00-06:00"
+      "fecha_facturando": "2026-12-22T16:29:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000654308106",
@@ -9344,7 +9824,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2026-12-22T16:30:00-06:00"
+      "fecha_facturando": "2026-12-22T16:30:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000565252283",
@@ -9368,7 +9849,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2026-03-17T11:41:00-06:00"
+      "fecha_facturando": "2026-03-17T11:41:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000626305452",
@@ -9392,7 +9874,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2026-07-02T11:20:00-06:00"
+      "fecha_facturando": "2026-07-02T11:20:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000471958330",
@@ -9416,7 +9899,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2025-07-26T21:02:00-06:00"
+      "fecha_facturando": "2025-07-26T21:02:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000593453013",
@@ -9440,7 +9924,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2026-05-06T14:07:00-06:00"
+      "fecha_facturando": "2026-05-06T14:07:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000680428295",
@@ -9464,7 +9949,8 @@
       "razon_perdida": "",
       "razon_perdida_otro": "",
       "fecha_perdido": null,
-      "fecha_facturando": "2026-11-05T16:42:00-06:00"
+      "fecha_facturando": "2026-11-05T16:42:00-06:00",
+      "eventos": []
     },
     {
       "id": "3525045000620695800",
@@ -9488,7 +9974,8 @@
       "razon_perdida": "Otro",
       "razon_perdida_otro": "Se agrega el deal correspondiente a la empresa correcta",
       "fecha_perdido": "2026-05-29T11:46:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000630888016",
@@ -9512,7 +9999,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-08-27T07:02:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000427344158",
@@ -9536,7 +10024,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2025-07-29T13:01:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000668027226",
@@ -9560,7 +10049,8 @@
       "razon_perdida": "Producto no cumple requerimientos técnicos del cliente",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-12-09T15:38:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000630888010",
@@ -9584,7 +10074,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-08-27T07:02:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000483515500",
@@ -9608,7 +10099,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2025-09-30T06:01:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000630888036",
@@ -9632,7 +10124,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-08-27T07:02:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000630888031",
@@ -9656,7 +10149,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-08-27T07:02:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000515598102",
@@ -9680,7 +10174,8 @@
       "razon_perdida": "No se pudo volver a contactar",
       "razon_perdida_otro": "",
       "fecha_perdido": "2025-10-21T17:17:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000477143182",
@@ -9704,7 +10199,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2025-09-15T06:01:57-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000479456622",
@@ -9728,7 +10224,8 @@
       "razon_perdida": "No se pudo volver a contactar",
       "razon_perdida_otro": "",
       "fecha_perdido": "2025-07-30T09:35:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000586308120",
@@ -9752,7 +10249,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-07-27T07:00:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000686120021",
@@ -9776,7 +10274,8 @@
       "razon_perdida": "No tiene necesidad/dolores",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-12-01T16:28:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000572032141",
@@ -9800,7 +10299,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-02-21T06:00:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000656215036",
@@ -9824,7 +10324,10 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-09-25T06:02:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": [
+        "26/08 CDMX GeoCoffee; Nuevos modulos"
+      ]
     },
     {
       "id": "3525045000659812026",
@@ -9848,7 +10351,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-10-08T06:02:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000600118133",
@@ -9872,7 +10376,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-07-27T07:00:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000502319065",
@@ -9896,7 +10401,10 @@
       "razon_perdida": "Otro",
       "razon_perdida_otro": "El producto no está listo para venda, se tendrá prueba piloto para posteriormente poderlo activar, una vez que esté en productivo",
       "fecha_perdido": "2025-08-27T17:12:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": [
+        "20/08 México; Cumple la Ley"
+      ]
     },
     {
       "id": "3525045000486607054",
@@ -9920,7 +10428,8 @@
       "razon_perdida": "Prefiere solución All-in-one",
       "razon_perdida_otro": "",
       "fecha_perdido": "2025-08-07T11:02:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000669696050",
@@ -9944,7 +10453,8 @@
       "razon_perdida": "No tiene necesidad/dolores",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-11-30T09:51:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000688338357",
@@ -9968,7 +10478,10 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-12-25T06:01:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": [
+        "24, 25 y 26 Nov_GEOLAB_MX_CDMX"
+      ]
     },
     {
       "id": "3525045000688338346",
@@ -9992,7 +10505,10 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-12-25T06:01:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": [
+        "24, 25 y 26 Nov_GEOLAB_MX_CDMX"
+      ]
     },
     {
       "id": "3525045000559507101",
@@ -10016,7 +10532,8 @@
       "razon_perdida": "Precio",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-01-05T16:41:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000396926078",
@@ -10040,7 +10557,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2025-03-18T15:00:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000481184022",
@@ -10064,7 +10582,8 @@
       "razon_perdida": "Otro",
       "razon_perdida_otro": "Aun no puede facturarse el planificador inteligente ya que se encuentra en etapa de pruebas",
       "fecha_perdido": "2025-09-02T11:45:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000439394230",
@@ -10088,7 +10607,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2025-07-29T13:01:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000644512040",
@@ -10112,7 +10632,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "Retomar más adelante",
       "fecha_perdido": "2026-12-03T06:01:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000490984216",
@@ -10136,7 +10657,10 @@
       "razon_perdida": "No están preparados / lo evaluarán más adelante",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-10-30T16:21:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": [
+        "20/08 México; Cumple la Ley"
+      ]
     },
     {
       "id": "3525045000419259092",
@@ -10160,7 +10684,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2025-04-16T16:00:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000649952832",
@@ -10184,7 +10709,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-11-03T06:01:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000630888026",
@@ -10208,7 +10734,10 @@
       "razon_perdida": "No tiene necesidad/dolores",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-12-01T16:28:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": [
+        "26/08 CDMX GeoCoffee; Nuevos modulos"
+      ]
     },
     {
       "id": "3525045000656215026",
@@ -10232,7 +10761,10 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-09-25T06:02:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": [
+        "26/08 CDMX GeoCoffee; Nuevos modulos"
+      ]
     },
     {
       "id": "3525045000630888021",
@@ -10256,7 +10788,8 @@
       "razon_perdida": "Otro",
       "razon_perdida_otro": "Se incorpora en negociación de asistencia",
       "fecha_perdido": "2026-06-23T16:48:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000623197367",
@@ -10280,7 +10813,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-08-24T09:23:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000493691323",
@@ -10304,7 +10838,8 @@
       "razon_perdida": "No se pudo volver a contactar",
       "razon_perdida_otro": "",
       "fecha_perdido": "2025-09-04T14:38:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000654308099",
@@ -10328,7 +10863,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-11-17T06:00:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000627572048",
@@ -10352,7 +10888,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-11-17T06:00:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000515598197",
@@ -10376,7 +10913,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-03-10T12:57:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000481184001",
@@ -10400,7 +10938,8 @@
       "razon_perdida": "Otro",
       "razon_perdida_otro": "Aun no puede facturarse el planificador inteligente ya que se encuentra en etapa de pruebas",
       "fecha_perdido": "2025-09-02T11:44:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000659235042",
@@ -10424,7 +10963,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-10-07T06:00:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000688338020",
@@ -10448,7 +10988,10 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-12-25T06:01:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": [
+        "24, 25 y 26 Nov_GEOLAB_MX_CDMX"
+      ]
     },
     {
       "id": "3525045000688338009",
@@ -10472,7 +11015,10 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-12-25T06:01:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": [
+        "24, 25 y 26 Nov_GEOLAB_MX_CDMX"
+      ]
     },
     {
       "id": "3525045000688338045",
@@ -10496,7 +11042,10 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-12-25T06:01:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": [
+        "24, 25 y 26 Nov_GEOLAB_MX_CDMX"
+      ]
     },
     {
       "id": "3525045000688338031",
@@ -10520,7 +11069,10 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-12-25T06:01:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": [
+        "24, 25 y 26 Nov_GEOLAB_MX_CDMX"
+      ]
     },
     {
       "id": "3525045000397345019",
@@ -10544,7 +11096,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2025-01-29T11:10:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000659235021",
@@ -10568,7 +11121,10 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-10-07T06:00:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": [
+        "26/08 CDMX GeoCoffee; Nuevos modulos"
+      ]
     },
     {
       "id": "3525045000617230553",
@@ -10592,7 +11148,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-07-13T07:02:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000630888068",
@@ -10616,7 +11173,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-08-27T07:02:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000519232141",
@@ -10640,7 +11198,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-01-07T06:00:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000657353131",
@@ -10664,7 +11223,10 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-10-01T06:03:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": [
+        "26/08 CDMX GeoCoffee; Nuevos modulos"
+      ]
     },
     {
       "id": "3525045000656705943",
@@ -10688,7 +11250,10 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-09-27T06:01:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": [
+        "26/08 CDMX GeoCoffee; Nuevos modulos"
+      ]
     },
     {
       "id": "3525045000519607367",
@@ -10712,7 +11277,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-01-08T06:00:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000519607346",
@@ -10736,7 +11302,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-01-08T06:00:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000474973227",
@@ -10760,7 +11327,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2025-09-07T06:00:51-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000640711143",
@@ -10784,7 +11352,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-10-04T06:00:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000419259108",
@@ -10808,7 +11377,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2025-04-16T16:00:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000483515349",
@@ -10832,7 +11402,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2025-09-30T06:00:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000490984301",
@@ -10856,7 +11427,8 @@
       "razon_perdida": "Otro",
       "razon_perdida_otro": "Los usuarios ya se encuentran en su planilla de asistencia, solo se genera el trato adicional para accesos",
       "fecha_perdido": "2025-08-27T14:12:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000600073103",
@@ -10880,7 +11452,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-10-08T06:01:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000583773080",
@@ -10904,7 +11477,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-10-08T06:01:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000656705933",
@@ -10928,7 +11502,10 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-09-27T06:02:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": [
+        "26/08 CDMX GeoCoffee; Nuevos modulos"
+      ]
     },
     {
       "id": "3525045000656705923",
@@ -10952,7 +11529,10 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-09-27T06:02:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": [
+        "26/08 CDMX GeoCoffee; Nuevos modulos"
+      ]
     },
     {
       "id": "3525045000595320112",
@@ -10976,7 +11556,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-04-09T07:02:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000519607503",
@@ -11000,7 +11581,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-01-08T06:00:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000630888063",
@@ -11024,7 +11606,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-08-27T07:02:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000519607131",
@@ -11048,7 +11631,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-01-08T06:00:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000627572053",
@@ -11072,7 +11656,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-11-17T06:00:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000472527001",
@@ -11096,7 +11681,8 @@
       "razon_perdida": "Otro",
       "razon_perdida_otro": "Cliente reporta que se frena indefinidamente la apertura de la bodega",
       "fecha_perdido": "2025-08-04T17:38:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000688338422",
@@ -11120,7 +11706,10 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-12-26T06:00:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": [
+        "24, 25 y 26 Nov_GEOLAB_MX_CDMX"
+      ]
     },
     {
       "id": "3525045000688338443",
@@ -11144,7 +11733,10 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-12-26T06:00:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": [
+        "24, 25 y 26 Nov_GEOLAB_MX_CDMX"
+      ]
     },
     {
       "id": "3525045000688338433",
@@ -11168,7 +11760,10 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-12-26T06:00:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": [
+        "24, 25 y 26 Nov_GEOLAB_MX_CDMX"
+      ]
     },
     {
       "id": "3525045000623197167",
@@ -11192,7 +11787,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-11-03T06:01:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000657353141",
@@ -11216,7 +11812,10 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-10-01T06:03:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": [
+        "26/08 CDMX GeoCoffee; Nuevos modulos"
+      ]
     },
     {
       "id": "3525045000640711138",
@@ -11240,7 +11839,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-10-04T06:00:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000519607022",
@@ -11264,7 +11864,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-03-03T06:00:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000506191990",
@@ -11288,7 +11889,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2025-12-01T06:01:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000503968044",
@@ -11312,7 +11914,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "Cliente priorizará otros parametros antes de ingresar con este módulo",
       "fecha_perdido": "2026-12-24T06:01:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000657353151",
@@ -11336,7 +11939,10 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-10-01T06:03:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": [
+        "26/08 CDMX GeoCoffee; Nuevos modulos"
+      ]
     },
     {
       "id": "3525045000517338524",
@@ -11360,7 +11966,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-03-12T06:00:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000572032309",
@@ -11384,7 +11991,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-02-21T06:00:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000490984280",
@@ -11408,7 +12016,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2025-10-21T06:01:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000522922648",
@@ -11432,7 +12041,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-01-19T06:00:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000657884499",
@@ -11456,7 +12066,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-10-03T06:00:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000443076898",
@@ -11480,7 +12091,8 @@
       "razon_perdida": "Producto no cumple requerimientos técnicos del cliente",
       "razon_perdida_otro": "",
       "fecha_perdido": "2025-04-30T12:55:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000515598827",
@@ -11504,7 +12116,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-01-01T06:00:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000461802358",
@@ -11528,7 +12141,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2025-08-04T13:00:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000515598787",
@@ -11552,7 +12166,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-01-01T06:00:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000659235028",
@@ -11576,7 +12191,10 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-10-07T06:00:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": [
+        "26/08 CDMX GeoCoffee; Nuevos modulos"
+      ]
     },
     {
       "id": "3525045000551034121",
@@ -11600,7 +12218,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-03-09T06:01:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000519607482",
@@ -11624,7 +12243,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-01-08T06:00:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000471958359",
@@ -11648,7 +12268,8 @@
       "razon_perdida": "Producto no cumple requerimientos técnicos del cliente",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-08-24T09:22:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000519607545",
@@ -11672,7 +12293,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-01-08T06:00:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000656705625",
@@ -11696,7 +12318,10 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-09-27T06:02:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": [
+        "26/08 CDMX GeoCoffee; Nuevos modulos"
+      ]
     },
     {
       "id": "3525045000656705615",
@@ -11720,7 +12345,10 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-09-27T06:01:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": [
+        "26/08 CDMX GeoCoffee; Nuevos modulos"
+      ]
     },
     {
       "id": "3525045000515598218",
@@ -11744,7 +12372,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2025-12-30T06:00:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000515598970",
@@ -11768,7 +12397,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-01-01T06:00:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000427344093",
@@ -11792,7 +12422,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2025-05-19T11:40:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000519607587",
@@ -11816,7 +12447,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-01-08T06:00:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000519607566",
@@ -11840,7 +12472,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-01-08T06:00:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000684307304",
@@ -11864,7 +12497,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-12-17T06:00:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000628639012",
@@ -11888,7 +12522,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-08-19T07:02:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000519607524",
@@ -11912,7 +12547,8 @@
       "razon_perdida": "Precio",
       "razon_perdida_otro": "",
       "fecha_perdido": "2025-12-02T16:35:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000515598761",
@@ -11936,7 +12572,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-01-18T06:00:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000584501001",
@@ -11960,7 +12597,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-05-18T07:01:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000572032371",
@@ -11984,7 +12622,10 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-02-21T06:00:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": [
+        "19/02 GeoInnova - Monterrey Safi"
+      ]
     },
     {
       "id": "3525045000522146272",
@@ -12008,7 +12649,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-01-18T06:00:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000519607461",
@@ -12032,7 +12674,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-01-08T06:00:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000461802308",
@@ -12056,7 +12699,8 @@
       "razon_perdida": "No se pudo volver a contactar",
       "razon_perdida_otro": "",
       "fecha_perdido": "2025-07-23T16:47:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000519607001",
@@ -12080,7 +12724,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-01-08T06:00:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000656883017",
@@ -12104,7 +12749,10 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-09-27T06:01:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": [
+        "26/08 CDMX GeoCoffee; Nuevos modulos"
+      ]
     },
     {
       "id": "3525045000628197173",
@@ -12128,7 +12776,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-08-17T07:00:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000572032427",
@@ -12152,7 +12801,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-02-21T06:00:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000572032402",
@@ -12176,7 +12826,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-02-21T06:00:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000555907027",
@@ -12200,7 +12851,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-03-16T06:00:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000656883065",
@@ -12224,7 +12876,10 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-09-27T06:01:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": [
+        "26/08 CDMX GeoCoffee; Nuevos modulos"
+      ]
     },
     {
       "id": "3525045000656883055",
@@ -12248,7 +12903,10 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-09-27T06:01:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": [
+        "26/08 CDMX GeoCoffee; Nuevos modulos"
+      ]
     },
     {
       "id": "3525045000653616122",
@@ -12272,7 +12930,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-11-15T06:00:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000656705661",
@@ -12296,7 +12955,10 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-09-27T06:02:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": [
+        "26/08 CDMX GeoCoffee; Nuevos modulos"
+      ]
     },
     {
       "id": "3525045000656705635",
@@ -12320,7 +12982,10 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-09-27T06:02:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": [
+        "26/08 CDMX GeoCoffee; Nuevos modulos"
+      ]
     },
     {
       "id": "3525045000519607043",
@@ -12344,7 +13009,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-01-08T06:00:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000578004199",
@@ -12368,7 +13034,10 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-03-07T06:01:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": [
+        "MX Un cafe con GeoVictoria 05-02-2026"
+      ]
     },
     {
       "id": "3525045000578004163",
@@ -12392,7 +13061,10 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-03-07T06:01:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": [
+        "MX Un cafe con GeoVictoria 05-02-2026"
+      ]
     },
     {
       "id": "3525045000654308091",
@@ -12416,7 +13088,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-09-18T06:00:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000648042030",
@@ -12440,7 +13113,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-10-28T06:01:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000578004127",
@@ -12464,7 +13138,10 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-03-07T06:01:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": [
+        "MX Un cafe con GeoVictoria 05-02-2026"
+      ]
     },
     {
       "id": "3525045000578004090",
@@ -12488,7 +13165,10 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-03-07T06:01:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": [
+        "MX Un cafe con GeoVictoria 05-02-2026"
+      ]
     },
     {
       "id": "3525045000656883075",
@@ -12512,7 +13192,10 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-09-27T06:02:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": [
+        "26/08 CDMX GeoCoffee; Nuevos modulos"
+      ]
     },
     {
       "id": "3525045000578004271",
@@ -12536,7 +13219,10 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-03-07T06:01:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": [
+        "MX Un cafe con GeoVictoria 05-02-2026"
+      ]
     },
     {
       "id": "3525045000578004235",
@@ -12560,7 +13246,10 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-03-07T06:01:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": [
+        "MX Un cafe con GeoVictoria 05-02-2026"
+      ]
     },
     {
       "id": "3525045000548620571",
@@ -12584,7 +13273,8 @@
       "razon_perdida": "Otro",
       "razon_perdida_otro": "Se añade a otro deal en el que contempla todos los usuarios",
       "fecha_perdido": "2026-01-14T16:05:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000578004332",
@@ -12608,7 +13298,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-03-07T06:01:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000522146092",
@@ -12632,7 +13323,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-01-18T06:00:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000575616119",
@@ -12656,7 +13348,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-04-30T07:00:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000627572267",
@@ -12680,7 +13373,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-08-16T07:00:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000648042037",
@@ -12704,7 +13398,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-10-28T06:01:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000627572262",
@@ -12728,7 +13423,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-08-16T07:00:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000395834362",
@@ -12752,7 +13448,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2025-01-29T11:09:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000578004307",
@@ -12776,7 +13473,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-03-07T06:01:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000634463014",
@@ -12800,7 +13498,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-07-10T07:02:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000630888299",
@@ -12824,7 +13523,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-07-01T07:00:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000626305529",
@@ -12848,7 +13548,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-06-11T07:01:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000623947088",
@@ -12872,7 +13573,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-07-29T07:02:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     },
     {
       "id": "3525045000623197343",
@@ -12896,7 +13598,8 @@
       "razon_perdida": "Cierre por Inactividad",
       "razon_perdida_otro": "",
       "fecha_perdido": "2026-07-27T07:00:00-06:00",
-      "fecha_facturando": null
+      "fecha_facturando": null,
+      "eventos": []
     }
   ],
   "comercial": [
