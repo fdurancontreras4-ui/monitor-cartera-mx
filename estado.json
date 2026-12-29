@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-29T08:24:54-06:00",
+  "generado": "2026-12-29T08:25:29-06:00",
   "cartera": {
     "archivo": "cartera.xlsx",
     "publicado": "2026-12-29T08:24:54-06:00",
@@ -8,7 +8,7 @@
   },
   "deals": {
     "archivo": "deals-mx.json",
-    "sincronizado": "2026-12-28T18:28:49-06:00",
+    "sincronizado": "2026-12-29T08:25:29-06:00",
     "total": 537
   },
   "salud": {
