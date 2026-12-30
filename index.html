@@ -456,7 +456,7 @@ tr.mx-link:hover td{background:var(--color-background-tertiary);}
   <div id="facturcritica" class="section"></div>
   <div id="cross" class="section"></div>
   <div id="upsell" class="section"></div>
-  <div id="kams" class="section"><div id="matriz-top"></div><div id="kam-body"></div><div id="matriz"></div></div>
+  <div id="kams" class="section"><div id="kam-crit"></div><div id="matriz-top"></div><div id="kam-body"></div><div id="matriz"></div></div>
   <div id="tareas" class="section"></div>
   <div id="implementacion" class="section"></div>
   <div id="sinuso" class="section"></div>
@@ -3088,6 +3088,7 @@ function renderKamTab(kam,sectionId){
     <span class="kz-sel-resumen"></span>
     <span style="display:flex;gap:6px;flex-wrap:wrap">
       <button class="btn kz-todos" style="font-size:11px;padding:4px 10px" title="Marcar los ${abiertos.length} deals que se están viendo con estos filtros">Seleccionar todo${abiertos.length?' ('+abiertos.length+')':''}</button>
+      <button class="btn kz-copiar" style="font-size:11px;padding:4px 10px" title="Copia los deals marcados como filas de «Ventas 2026», listos para pegar en Cuentas Postventa">📋 Copiar seleccionados</button>
       <button class="btn kz-limpiar" style="font-size:11px;padding:4px 10px">Limpiar selección</button>
     </span>
   </div>
@@ -3095,8 +3096,8 @@ function renderKamTab(kam,sectionId){
     const arr=porMes[k];const tot=arr.reduce((s,d)=>s+kzMXN(d),0);
     return `<div style="margin-top:14px">
       <p style="font-weight:600;font-size:13px;margin-bottom:6px">${k==='sin'?'Sin mes de cierre':esc(pfMesLabel(k))} <span class="legend" style="font-weight:400">· ${arr.length} deal${arr.length===1?'':'s'} · ${fmtMXN(tot)}</span></p>
-      <div class="table-wrap"><table><thead><tr><th class="nosort" style="width:28px"></th>${thDeal('cliente','Cliente')}${thDeal('producto','Producto')}${thDeal('categoria','Tipo')}${thDeal('etapa','Etapa')}${thDeal('usuarios','Usuarios')}${thDeal('precio','Precio/usuario')}${thDeal('mxn','MXN')}${thDeal('usd','USD')}</tr></thead><tbody>
-        ${arr.map(d=>{const c=kzCategoria(d);const usd=(d.moneda||'').toUpperCase()==='USD';return`<tr class="kz-row" data-url="${mxDealUrl(d)}" style="cursor:pointer"><td><input type="checkbox" class="kz-chk" data-id="${esc(d.id)}"${sel.has(d.id)?' checked':''} style="width:15px;height:15px;cursor:pointer"></td><td style="max-width:170px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis" title="${esc(d.trato)}">${mxCuentaLink(d._acc,esc(d.cuenta||'—'))}<div class="legend">${esc(d.trato)}${kam?'':' · '+esc(kamShort(d.kam))}</div></td><td style="font-size:12px">${esc(d.producto||'—')}</td><td><span class="badge ${c==='cross'?'b-blue':'b-gray'}">${c==='cross'?'Cross':c==='upsell'?'Up':'Arriendo'}</span></td><td><span class="badge" style="background:${ETAPA_COLOR[d.etapa]||'#67718c'};color:#fff">${esc(mxEtapaCorta(d.etapa))}</span></td><td>${d.usuarios!=null?Math.round(d.usuarios).toLocaleString('en-US'):'—'}</td><td>${d.precio_usuario!=null?'$'+(+d.precio_usuario).toLocaleString('en-US',{maximumFractionDigits:2})+(usd?' USD':''):'—'}</td><td style="font-weight:500">${fmtUSD(kzMXN(d))}</td><td style="font-weight:500">${fmtUSD(kzUSD(d))}</td></tr>`;}).join('')}
+      <div class="table-wrap"><table><thead><tr><th class="nosort" style="width:28px"></th>${thDeal('cliente','Cliente')}${thDeal('producto','Producto')}${thDeal('categoria','Tipo')}${thDeal('etapa','Etapa')}${thDeal('usuarios','Usuarios')}${thDeal('precio','Precio/usuario')}${thDeal('mxn','MXN')}${thDeal('usd','USD')}<th class="nosort"></th></tr></thead><tbody>
+        ${arr.map(d=>{const c=kzCategoria(d);const usd=(d.moneda||'').toUpperCase()==='USD';return`<tr class="kz-row" data-url="${mxDealUrl(d)}" style="cursor:pointer"><td><input type="checkbox" class="kz-chk" data-id="${esc(d.id)}"${sel.has(d.id)?' checked':''} style="width:15px;height:15px;cursor:pointer"></td><td style="max-width:170px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis" title="${esc(d.trato)}">${mxCuentaLink(d._acc,esc(d.cuenta||'—'))}<div class="legend">${esc(d.trato)}${kam?'':' · '+esc(kamShort(d.kam))}</div></td><td style="font-size:12px">${esc(d.producto||'—')}</td><td><span class="badge ${c==='cross'?'b-blue':'b-gray'}">${c==='cross'?'Cross':c==='upsell'?'Up':'Arriendo'}</span></td><td><span class="badge" style="background:${ETAPA_COLOR[d.etapa]||'#67718c'};color:#fff">${esc(mxEtapaCorta(d.etapa))}</span></td><td>${d.usuarios!=null?Math.round(d.usuarios).toLocaleString('en-US'):'—'}</td><td>${d.precio_usuario!=null?'$'+(+d.precio_usuario).toLocaleString('en-US',{maximumFractionDigits:2})+(usd?' USD':''):'—'}</td><td style="font-weight:500">${fmtUSD(kzMXN(d))}</td><td style="font-weight:500">${fmtUSD(kzUSD(d))}</td><td style="white-space:nowrap">${cpBtn(d)}</td></tr>`;}).join('')}
       </tbody></table></div>
     </div>`;
   }).join(''):`<p class="legend" style="margin-top:8px">Sin deals abiertos ${dealsProyFilter==='todo'?'':dealsProyFilter==='referido'?'referidos ':'de esta categoría '}${dealsProyEtapa?'en la etapa «'+esc(mxEtapaCorta(dealsProyEtapa))+'» ':''}para este KAM.</p>`}
@@ -3148,6 +3149,7 @@ function renderKamTab(kam,sectionId){
   $q('.kz-etapa').onchange=e=>{dealsProyEtapa=e.target.value;renderKamTab(kam,sectionId);};
   // selecciona lo que se está viendo (no todo el pipe): con un filtro puesto, marca solo esos deals
   $q('.kz-todos').onclick=()=>{abiertos.forEach(d=>sel.add(d.id));document.querySelectorAll('#'+sectionId+' .kz-chk').forEach(c=>{c.checked=true;});updateDealsSelectedSummary();};
+  $q('.kz-copiar').onclick=e=>{if(!sel.size){toast('Marca primero los deals con la casilla de la izquierda',true);return;}copiarDealsVentas(abiertos.filter(d=>sel.has(d.id)).map(d=>d.id),e.currentTarget);};
   $q('.kz-limpiar').onclick=()=>{sel.clear();document.querySelectorAll('#'+sectionId+' .kz-chk').forEach(c=>{c.checked=false;});updateDealsSelectedSummary();};
   document.querySelectorAll('#'+sectionId+' th[data-sort-deal]').forEach(th=>{
     th.style.cursor='pointer';
@@ -3176,9 +3178,88 @@ function renderKams(){
     b.onclick=()=>{KAMS_SEL=b.dataset.kam;renderKams();};});
   mxState.kam=KAMS_SEL;
   mxBuild(); // empareja cada deal con su cuenta (d._acc): la tabla de deals de abajo la usa para enlazar el nombre
+  renderKamCrit();
   renderKamTab(KAMS_SEL,'kam-body');
   renderMatriz();
 }
+// ---------- Críticas por KAM (pestaña KAMs): cuántas cuentas críticas hay por señal, Enterprise y Medium ----------
+// Se cuenta sobre las cuentas CRÍTICAS (isCritica). Una cuenta crítica puede tener varias señales a la vez, por eso las
+// columnas Adopción / NPS / Tickets no suman el total: la última columna de cada segmento cuenta cada cuenta una sola vez.
+const KC_KAMS=['Raúl Campos','Dafne de la Rosa','Karla Patiño'];
+const KC_SEGS=[['Enterprise','Enterprise'],['SMB medium','Medium']];
+const KC_SIGS=[['ad','Adopción'],['nps','NPS'],['tk','Tickets']];
+const kcState={kam:'',seg:'',sig:''};
+function kcSenales(a){const h=a.health||{};const ad=h.adopcion;
+  return{ad:!!((h.categoria&&/sin\s*uso/i.test(h.categoria))||ad===0||(ad!=null&&ad<0.60)),nps:h.nps!=null&&h.nps<=6,tk:h.inc30!=null&&h.inc30>=1};}
+function kcKamDe(a){return KC_KAMS.includes(a.kam)?a.kam:'otro';}
+function kcCuentas(){return ACCOUNTS.filter(a=>isCritica(a)&&KC_SEGS.some(x=>x[0]===segOf(a))).map(a=>({a,k:kcKamDe(a),seg:segOf(a),s:kcSenales(a)}));}
+function kcSet(kam,seg,sig){const e=kcState.kam===kam&&kcState.seg===seg&&kcState.sig===sig;kcState.kam=e?'':kam;kcState.seg=e?'':seg;kcState.sig=e?'':sig;renderKamCrit();
+  if(!e){const c=$('kcLista');if(c)c.scrollIntoView({behavior:'smooth',block:'nearest'});}}
+function renderKamCrit(){
+  const box=$('kam-crit');if(!box)return;
+  if(!ACCOUNTS.length){box.innerHTML='';return;}
+  const L=kcCuentas();
+  const kamsFila=KC_KAMS.concat(L.some(x=>x.k==='otro')?['otro']:[]);
+  const nom=k=>k==='otro'?'Sin KAM / otros':kamShort(k);
+  const cnt=(k,seg,sig)=>L.filter(x=>(!k||x.k===k)&&(!seg||x.seg===seg)&&(!sig||x.s[sig])).length;
+  const celda=(k,seg,sig,extra)=>{const n=cnt(k,seg,sig),on=kcState.kam===(k||'')&&kcState.seg===(seg||'')&&kcState.sig===(sig||''),kq=esc(k||'');
+    return`<td style="${extra||''}${n?';cursor:pointer;font-weight:600':';color:var(--color-text-tertiary,#999)'}${on?';outline:2px solid var(--color-border-primary);outline-offset:-2px':''}"${n?` title="Clic para ver las cuentas" onclick="kcSet('${kq}','${esc(seg||'')}','${sig||''}')"`:''}>${n}</td>`;};
+  const sep='border-left:1px solid var(--color-border-secondary)';
+  const fila=(k,etq,tot)=>`<tr style="cursor:default${tot?';font-weight:700;border-top:1.5px solid var(--color-border-secondary)':''}"><td style="font-weight:600">${etq}</td>${KC_SEGS.map(([sg])=>KC_SIGS.map(([sig],i)=>celda(k,sg,sig,i===0?sep:'')).join('')+celda(k,sg,'','')).join('')}${celda(k,'','','')}</tr>`;
+  let lista='';
+  const haySel=kcState.seg||kcState.kam||kcState.sig;
+  if(haySel){
+    const rows=L.filter(x=>(!kcState.kam||x.k===kcState.kam)&&(!kcState.seg||x.seg===kcState.seg)&&(!kcState.sig||x.s[kcState.sig])).sort((x,y)=>(y.a.mrr||0)-(x.a.mrr||0));
+    const sigL=kcState.sig?(KC_SIGS.find(z=>z[0]===kcState.sig)||[])[1]:'cualquier señal';
+    const tit=`${kcState.kam?nom(kcState.kam):'Todos los KAM'} · ${kcState.seg?(KC_SEGS.find(z=>z[0]===kcState.seg)||[])[1]:'Enterprise + Medium'} · ${sigL}`;
+    const mrr=rows.reduce((t,x)=>t+(x.a.mrr||0),0);
+    lista=`<div id="kcLista" style="margin-top:14px"><p style="font-weight:600;font-size:13px;margin-bottom:6px">${esc(tit)} <span class="legend" style="font-weight:400">· ${rows.length} cuenta${rows.length===1?'':'s'} crítica${rows.length===1?'':'s'} · ${fmtUSD(mrr)} USD de MRR</span> <button type="button" class="btn" style="font-size:11px;padding:3px 10px;margin-left:8px" onclick="kcSet('${esc(kcState.kam)}','${esc(kcState.seg)}','${kcState.sig}')">Cerrar ✕</button></p>
+      <div class="table-wrap"><table><thead><tr><th class="nosort">Cuenta</th><th class="nosort">KAM</th><th class="nosort">Segmento</th><th class="nosort">MRR USD</th><th class="nosort">Adopción</th><th class="nosort">NPS</th><th class="nosort">Tickets 30d</th><th class="nosort">Señales</th></tr></thead><tbody>${rows.map(({a,s})=>{const h=a.health||{};
+        const ad=h.adopcion!=null?Math.round(h.adopcion*100)+'%':'—';
+        return`<tr style="cursor:pointer" onclick="openDetail('${a._uid}')"><td style="font-weight:500">${esc(a.cliente)}</td><td>${esc(kamShort(a.kam))}</td><td>${esc(SEG_LBL[segOf(a)]||segOf(a))}</td><td>${fmtUSD(a.mrr||0)}</td><td style="${s.ad?'color:#A32D2D;font-weight:600':''}">${ad}</td><td style="${s.nps?'color:#A32D2D;font-weight:600':''}">${h.nps!=null?h.nps:'—'}</td><td style="${s.tk?'color:#A32D2D;font-weight:600':''}">${h.inc30!=null?h.inc30:'—'}</td><td style="font-size:12px;color:var(--color-text-secondary)">${[s.ad?'Adopción':'',s.nps?'NPS':'',s.tk?'Tickets':''].filter(Boolean).join(' · ')||'Otra razón'}</td></tr>`;}).join('')}</tbody></table></div></div>`;
+  }
+  box.innerHTML=`<div class="card"><h3>Cuentas críticas por KAM ${infoBtn('kc1')} <span style="font-weight:400;color:var(--color-text-secondary);font-size:12px">· Enterprise y Medium · por señal</span></h3>
+    ${infoBox('kc1',`<p><strong>Cuentas críticas por KAM.</strong> Solo cuentas en estado <strong>Crítico</strong> del modelo de salud (las mismas del resumen), de segmento Enterprise o Medium. Cada columna cuenta las que tienen esa señal:</p><ul><li><strong>Adopción:</strong> marcaje menor a 60 % o sin uso del sistema.</li><li><strong>NPS:</strong> NPS de 6 o menos (detractor).</li><li><strong>Tickets:</strong> al menos 1 incidencia en los últimos 30 días.</li></ul><p>Una cuenta crítica puede tener varias señales a la vez, por eso Adopción + NPS + Tickets puede ser mayor que las críticas. La columna <strong>Críticas</strong> cuenta cada cuenta una sola vez (incluye las críticas por otra razón, como fuga o caída de marcaje). Segmento según el promedio de facturación de los últimos 3 meses. Clic en un número para ver las cuentas.</p>`)}
+    <div class="table-wrap"><table><thead>
+      <tr><th class="nosort" rowspan="2">KAM</th>${KC_SEGS.map(([,l])=>`<th class="nosort" colspan="4" style="text-align:center;${sep}">${l}</th>`).join('')}<th class="nosort" rowspan="2" style="${sep}">Total críticas</th></tr>
+      <tr>${KC_SEGS.map(()=>KC_SIGS.map(([,l],i)=>`<th class="nosort" style="${i===0?sep:''}">${l}</th>`).join('')+'<th class="nosort">Críticas</th>').join('')}</tr>
+    </thead><tbody>${kamsFila.map(k=>fila(k,esc(nom(k)),false)).join('')}${fila('','Total',true)}</tbody></table></div>
+    ${lista}
+    <p class="legend" style="margin-top:8px">Clic en un número para ver las cuentas. Una cuenta con varias señales cuenta en cada una; «Críticas» la cuenta una sola vez.</p>
+  </div>`;
+}
+// ---------- Copiar deals con el formato de la hoja «Ventas 2026» (para pegar en Cuentas Postventa) ----------
+// Columnas: Deal | Estado | Q | Mes Servicio | KAM | Cliente | Tipo | Producto | Segmento | Usuarios | Valor usuario | MXN | USD | Comisión / Factura | Comentarios | Tag | Seguro? | Implementación
+const VENTAS_PRODUCTOS={'control de asistencia':'Asistencia','control de asistencia (anualidad)':'Asistencia','control de asistencia (gv lite)':'Asistencia','módulo vacaciones':'Vacaciones y permisos','dashboard bi':'BI','reporte a medida':'RAM','integraciones victoria connect':'Victoria Connect','planificador inteligente':'Calendario Inteligente','marcaje whatsapp':'Marcaje WhatsApp','app supervisor':'Supervisor','arriendo de equipos':'Arriendo de equipos','control de acceso':'Accesos','servicio de comedor':'Comedor','centro de operaciones':'Centro de operaciones'};
+function ventasFila(d){
+  const etapa=d.etapa||'';
+  const estado=etapa==='8. Facturando'?'Facturado':(etapa==='Cierre Perdido'||etapa==='Facturación congelada')?'Perdido':'Proyectado';
+  let q='',mes='';const m=/^(\d{4})-(\d{2})/.exec(d.mes_cierre||'');if(m){const mm=+m[2];q='Q'+Math.ceil(mm/3);mes=MONTHS_FULL[mm-1]||'';}
+  const cat=/arriendo/i.test(d.producto||'')?'arriendo':kzCategoria(d);
+  const tipo=/nueva|nuevo/i.test(d.tipo||'')?'':cat==='arriendo'?'Arriendo':cat==='cross'?'Cross selling':'Up Selling';
+  const prod=/^alertas/i.test(d.producto||'')?'Alertas':(VENTAS_PRODUCTOS[String(d.producto||'').toLowerCase()]||d.producto||'');
+  const a=d._acc||null;const seg=a?(segOf(a)==='Enterprise'?'ENTERPRISE':'SMB'):'Sin dato';
+  const usd=String(d.moneda||'MXN').toUpperCase()==='USD';
+  const porUsuario=+d.usuarios>0&&+d.precio_usuario>0;
+  const mxn=porUsuario?Math.round((+d.usuarios)*(+d.precio_usuario)*(usd?TC_Q4:1)*100)/100:Math.round(kzMXN(d)*100)/100;
+  return[{url:mxDealUrl(d),txt:'Abrir en Zoho'},estado,q,mes,d.kam||'',d.cuenta||'',tipo,prod,seg,porUsuario?+d.usuarios:'',porUsuario?+d.precio_usuario:'',mxn,Math.round(mxn/TC_Q4*100)/100,'',`Zoho · ${etapa} · ${d.trato||''}`,'','',''];
+}
+async function copiarDealsVentas(ids,btn){
+  const ds=ids.map(id=>DEALS_DATA.find(d=>d.id===id)).filter(Boolean);
+  if(!ds.length){toast('No hay deals para copiar',true);return;}
+  const filas=ds.map(ventasFila);
+  const celTxt=c=>String(c&&c.txt!=null?c.txt:c==null?'':c).replace(/[\t\r\n]+/g,' ');
+  const tsv=filas.map(f=>f.map(celTxt).join('\t')).join('\n');
+  const html='<table>'+filas.map(f=>'<tr>'+f.map(c=>'<td>'+(c&&c.url?`<a href="${esc(c.url)}">${esc(c.txt)}</a>`:esc(celTxt(c)))+'</td>').join('')+'</tr>').join('')+'</table>';
+  try{
+    if(navigator.clipboard&&window.ClipboardItem)await navigator.clipboard.write([new ClipboardItem({'text/plain':new Blob([tsv],{type:'text/plain'}),'text/html':new Blob([html],{type:'text/html'})})]);
+    else if(navigator.clipboard&&navigator.clipboard.writeText)await navigator.clipboard.writeText(tsv);
+    else{const ta=document.createElement('textarea');ta.value=tsv;ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.select();document.execCommand('copy');document.body.removeChild(ta);}
+    toast(ds.length===1?'Deal copiado: pégalo en la primera celda libre de «Ventas 2026» (columna A)':ds.length+' deals copiados: pégalos en la primera fila libre de «Ventas 2026» (columna A)');
+    if(btn){const o=btn.textContent;btn.textContent='✓';setTimeout(()=>{btn.textContent=o;},1500);}
+  }catch(e){toast('No se pudo copiar: '+(e&&e.message||e),true);}
+}
+const cpBtn=d=>`<button type="button" class="btn" style="font-size:11px;padding:3px 9px" title="Copiar como fila de «Ventas 2026» para pegar en Cuentas Postventa" onclick="event.stopPropagation();copiarDealsVentas(['${esc(d.id)}'],this)">📋 Copiar</button>`;
 // Prepipe = etapas 1-3 · Pipe = 4 en adelante (4-7, abiertos) · Forecast = 6-7 (está dentro del pipe)
 const PIPE_BUCKETS=[['prepipe','Prepipe','etapas 1, 2 y 3',n=>n>=1&&n<=3],['pipe','Pipe','etapa 4 en adelante (4 a 7)',n=>n>=4&&n<=7],['forecast','Forecast','etapas 6 y 7',n=>n===6||n===7]];
 const KAM_COLOR={'Ra\u00fal Campos':'#185FA5','Dafne de la Rosa':'#0090cc','Karla Pati\u00f1o':'#7F56D9'};
@@ -3200,7 +3281,7 @@ function drawPipeKam(boxId,kam){
   box.querySelectorAll('.pk-bar').forEach(r=>r.onclick=e=>{e.stopPropagation();abierto=abierto===r.dataset.b?'':r.dataset.b;
     const b=B.find(x=>x.k===abierto);
     box.querySelectorAll('.pk-bar').forEach(x=>x.style.opacity=abierto&&x.dataset.b!==abierto?.45:1);
-    box.querySelector('.pk-list').innerHTML=b?`<div class="table-wrap" style="margin-top:8px"><table><thead><tr><th class="nosort">Cliente</th><th class="nosort">Producto</th><th class="nosort">Etapa</th><th class="nosort">MXN</th><th class="nosort">USD (TC ${TC_Q4})</th>${kam?'':'<th class="nosort">KAM</th>'}</tr></thead><tbody>${b.arr.slice().sort((x,y)=>kzMXN(y)-kzMXN(x)).map(d=>`<tr class="kz-row" data-url="${mxDealUrl(d)}" style="cursor:pointer"><td>${esc(d.cuenta||'—')}<div class="legend">${esc(d.trato)}</div></td><td style="font-size:12px">${esc(d.producto||'—')}</td><td><span class="badge" style="background:${ETAPA_COLOR[d.etapa]||'#67718c'};color:#fff">${esc(mxEtapaCorta(d.etapa))}</span></td><td style="font-weight:500">${fmtMXN(kzMXN(d))}</td><td>${fmtUSD(kzUSD(d))}</td>${kam?'':`<td>${esc(kamShort(d.kam))}</td>`}</tr>`).join('')}</tbody></table></div>`:'';});
+    box.querySelector('.pk-list').innerHTML=b?`<div class="table-wrap" style="margin-top:8px"><table><thead><tr><th class="nosort">Cliente</th><th class="nosort">Producto</th><th class="nosort">Etapa</th><th class="nosort">MXN</th><th class="nosort">USD (TC ${TC_Q4})</th>${kam?'':'<th class="nosort">KAM</th>'}<th class="nosort"></th></tr></thead><tbody>${b.arr.slice().sort((x,y)=>kzMXN(y)-kzMXN(x)).map(d=>`<tr class="kz-row" data-url="${mxDealUrl(d)}" style="cursor:pointer"><td>${esc(d.cuenta||'—')}<div class="legend">${esc(d.trato)}</div></td><td style="font-size:12px">${esc(d.producto||'—')}</td><td><span class="badge" style="background:${ETAPA_COLOR[d.etapa]||'#67718c'};color:#fff">${esc(mxEtapaCorta(d.etapa))}</span></td><td style="font-weight:500">${fmtMXN(kzMXN(d))}</td><td>${fmtUSD(kzUSD(d))}</td>${kam?'':`<td>${esc(kamShort(d.kam))}</td>`}<td style="white-space:nowrap">${cpBtn(d)}</td></tr>`).join('')}</tbody></table></div>`:'';});
 }
 // ---------- Tiempo operativo ----------
 let tiempoState={kam:'',fecha:''};
@@ -3963,7 +4044,7 @@ function drawMxAbiertos(){
   $('mxTipoDeals').querySelectorAll('.toggle-chip').forEach(b=>b.onclick=e=>{e.stopPropagation();mxState.tipoDeals=b.dataset.tipo;drawMxAbiertos();});
   if(mxState.tipoDeals!=='todo')ds=ds.filter(d=>kzCategoria(d)===mxState.tipoDeals);
   ds.sort((a,b)=>(mxDias(b)||0)-(mxDias(a)||0));
-  $('mxAbiertos').innerHTML=ds.length?`<table><thead><tr><th class="nosort">Cliente</th><th class="nosort">Módulo</th><th class="nosort">Etapa</th><th class="nosort">Sin mover</th><th class="nosort">Usuarios</th><th class="nosort">Precio/usuario</th><th class="nosort">Valor</th><th class="nosort">USD (TC ${TC_Q4})</th><th class="nosort">KAM</th></tr></thead><tbody>${ds.map(d=>{const dd=mxDias(d);const cli=d._acc?(d._acc.grupo||d._acc.cliente):d.cuenta;return`<tr class="mx-link" data-url="${mxDealUrl(d)}"><td style="font-weight:500">${mxCuentaLink(d._acc,esc(cli))}<div class="legend">${esc(d.trato)}</div></td><td>${esc(MATRIZ_MODS[mxModIdx(d)][1])}</td><td><span class="badge" style="background:${ETAPA_COLOR[d.etapa]||'#67718c'};color:#fff">${esc(mxEtapaCorta(d.etapa))}</span></td><td><span class="badge ${dd>MX_ESTANCADO_DIAS*2?'b-red':dd>MX_ESTANCADO_DIAS?'b-amber':'b-green'}">${dd==null?'—':dd+' días'}</span></td>${mxUsuariosPrecioTD(d)}<td>${mxValorTxt(d)}</td><td>${fmtUSD(kzUSD(d))}</td><td>${esc(kamShort(d.kam))}</td></tr>`;}).join('')}</tbody></table>`:'<p class="legend">No hay deals abiertos de estos módulos.</p>';
+  $('mxAbiertos').innerHTML=ds.length?`<table><thead><tr><th class="nosort">Cliente</th><th class="nosort">Módulo</th><th class="nosort">Etapa</th><th class="nosort">Sin mover</th><th class="nosort">Usuarios</th><th class="nosort">Precio/usuario</th><th class="nosort">Valor</th><th class="nosort">USD (TC ${TC_Q4})</th><th class="nosort">KAM</th><th class="nosort"></th></tr></thead><tbody>${ds.map(d=>{const dd=mxDias(d);const cli=d._acc?(d._acc.grupo||d._acc.cliente):d.cuenta;return`<tr class="mx-link" data-url="${mxDealUrl(d)}"><td style="font-weight:500">${mxCuentaLink(d._acc,esc(cli))}<div class="legend">${esc(d.trato)}</div></td><td>${esc(MATRIZ_MODS[mxModIdx(d)][1])}</td><td><span class="badge" style="background:${ETAPA_COLOR[d.etapa]||'#67718c'};color:#fff">${esc(mxEtapaCorta(d.etapa))}</span></td><td><span class="badge ${dd>MX_ESTANCADO_DIAS*2?'b-red':dd>MX_ESTANCADO_DIAS?'b-amber':'b-green'}">${dd==null?'—':dd+' días'}</span></td>${mxUsuariosPrecioTD(d)}<td>${mxValorTxt(d)}</td><td>${fmtUSD(kzUSD(d))}</td><td>${esc(kamShort(d.kam))}</td><td style="white-space:nowrap">${cpBtn(d)}</td></tr>`;}).join('')}</tbody></table>`:'<p class="legend">No hay deals abiertos de estos módulos.</p>';
 }
 
 // Métricas de cierre (pestaña KAMs): de los deals que se cerraron en el período, qué % llegó a facturar.
