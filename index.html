@@ -456,7 +456,7 @@ tr.mx-link:hover td{background:var(--color-background-tertiary);}
   <div id="facturcritica" class="section"></div>
   <div id="cross" class="section"></div>
   <div id="upsell" class="section"></div>
-  <div id="kams" class="section"><div id="kam-crit"></div><div id="matriz-top"></div><div id="kam-body"></div><div id="matriz"></div></div>
+  <div id="kams" class="section"><div id="matriz-top"></div><div id="kam-body"></div><div id="matriz"></div></div>
   <div id="tareas" class="section"></div>
   <div id="implementacion" class="section"></div>
   <div id="sinuso" class="section"></div>
@@ -1470,9 +1470,11 @@ function renderPrioridad(){
     <p class="legend" style="margin-top:8px">Segmento por <strong>facturación</strong> (promedio de los últimos 3 meses con facturación en cartera.xlsx): <strong>Small</strong> hasta $100 USD, <strong>Medium</strong> de $101 a $499, <strong>Enterprise</strong> $500 o más.</p>
   </div>
   ${segListHtml}
+  <div id="kam-crit"></div>
   <div class="card"><h3>Ponderación del índice de prioridad</h3><p class="legend">MRR (hasta ${WEIGHTS.mrr}) · Fuga baja (+${WEIGHTS.fugaBaja}) / disminución (+${WEIGHTS.fugaDism}) · Salud crítica MARE (+${WEIGHTS.saludCritico}) · Salud semanal crítico (+${WEIGHTS.healthCritico}) / atención (+${WEIGHTS.healthAtencion}) · <strong>En riesgo y sin CS (+${WEIGHTS.churnGap})</strong> · Retener (+${WEIGHTS.cuadRetener}) / Expandir (+${WEIGHTS.cuadExpandir}) · cada oportunidad cross (+${WEIGHTS.upside}).</p>
   <div class="sec-title">Playbooks CSS aplicados (T2 2026)</div>
   <p class="legend"><span class="badge b-amber">PB-01</span> Adopción/marcaje cayendo (&lt;60% o caída &gt;20pp) · SLA 5 días · diagnóstico con admin del sistema y plan por causa raíz.<br><span class="badge b-red">PB-03</span> Riesgo de fuga (2+ señales: sin marcaje 14d, NPS detractor, ticket &gt;7d) · SLA 24h · contacto con decisor y plan de recuperación en 72h.<br><span class="badge b-gray">PB-02</span> Detractor NPS (0–6) · SLA 48h. Cada cuenta muestra su acción concreta en Salud - Segmentos.</p></div>`;
+  renderKamCrit();
 }
 
 // ---------- Seguimiento semanal de críticas: nueva vs recurrente + señal de gestión ----------
@@ -3178,7 +3180,6 @@ function renderKams(){
     b.onclick=()=>{KAMS_SEL=b.dataset.kam;renderKams();};});
   mxState.kam=KAMS_SEL;
   mxBuild(); // empareja cada deal con su cuenta (d._acc): la tabla de deals de abajo la usa para enlazar el nombre
-  renderKamCrit();
   renderKamTab(KAMS_SEL,'kam-body');
   renderMatriz();
 }
