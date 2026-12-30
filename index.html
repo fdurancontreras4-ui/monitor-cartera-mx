@@ -3189,6 +3189,7 @@ function renderKams(){
 const KC_KAMS=['Raúl Campos','Dafne de la Rosa','Karla Patiño'];
 const KC_SEGS=[['Enterprise','Enterprise'],['SMB medium','Medium']];
 const KC_SIGS=[['ad','Adopción'],['nps','NPS'],['tk','Tickets']];
+const KC_NUEVA='Nuevas en última salud';
 const kcState={kam:'',seg:'',sig:''};
 function kcSenales(a){const h=a.health||{};const ad=h.adopcion;
   return{ad:!!((h.categoria&&/sin\s*uso/i.test(h.categoria))||ad===0||(ad!=null&&ad<0.60)),nps:h.nps!=null&&h.nps<=6,tk:h.inc30!=null&&h.inc30>=1};}
@@ -3209,7 +3210,9 @@ function kcEmpresas(){
     const ult=meses.filter(m=>m!=null&&m>0).slice(-3);
     const seg=segMonto(ult.length?ult.reduce((t,m)=>t+m,0)/ult.length:mrr);
     const sens=arr.map(kcSenales);
-    return{a,k:kcKamDe(a),seg,mrr,nrs,nombre:a._grupoNombre||(arr.length>1&&(a.grupo||'').trim())||a.cliente,s:{ad:sens.some(x=>x.ad),nps:sens.some(x=>x.nps),tk:sens.some(x=>x.tk)}};
+    arr.forEach(x=>{if(x._streak===undefined)computeTracking(x);});
+    const hayHist=arr.some(x=>x._weeksAvail>0),racha=Math.max(...arr.map(x=>x._streak||0));
+    return{a,k:kcKamDe(a),hayHist,racha,seg,mrr,nrs,nombre:a._grupoNombre||(arr.length>1&&(a.grupo||'').trim())||a.cliente,s:{ad:sens.some(x=>x.ad),nps:sens.some(x=>x.nps),tk:sens.some(x=>x.tk),nueva:hayHist&&racha<=1}};
   });
 }
 function kcCuentas(){return kcEmpresas().filter(x=>KC_SEGS.some(z=>z[0]===x.seg));}
@@ -3220,28 +3223,29 @@ function renderKamCrit(){
   if(!ACCOUNTS.length){box.innerHTML='';return;}
   const L=kcCuentas();
   const kamsFila=KC_KAMS.concat(L.some(x=>x.k==='otro')?['otro']:[]);
+  const hayHist=L.some(x=>x.hayHist);
   const nom=k=>k==='otro'?'Sin KAM / otros':kamShort(k);
   const cnt=(k,seg,sig)=>L.filter(x=>(!k||x.k===k)&&(!seg||x.seg===seg)&&(!sig||x.s[sig])).length;
   const celda=(k,seg,sig,extra)=>{const n=cnt(k,seg,sig),on=kcState.kam===(k||'')&&kcState.seg===(seg||'')&&kcState.sig===(sig||''),kq=esc(k||'');
     return`<td style="${extra||''}${n?';cursor:pointer;font-weight:600':';color:var(--color-text-tertiary,#999)'}${on?';outline:2px solid var(--color-border-primary);outline-offset:-2px':''}"${n?` title="Clic para ver las cuentas" onclick="kcSet('${kq}','${esc(seg||'')}','${sig||''}')"`:''}>${n}</td>`;};
   const sep='border-left:1px solid var(--color-border-secondary)';
-  const fila=(k,etq,tot)=>`<tr style="cursor:default${tot?';font-weight:700;border-top:1.5px solid var(--color-border-secondary)':''}"><td style="font-weight:600">${etq}</td>${KC_SEGS.map(([sg])=>KC_SIGS.map(([sig],i)=>celda(k,sg,sig,i===0?sep:'')).join('')+celda(k,sg,'','')).join('')}${celda(k,'','','')}</tr>`;
+  const fila=(k,etq,tot)=>`<tr style="cursor:default${tot?';font-weight:700;border-top:1.5px solid var(--color-border-secondary)':''}"><td style="font-weight:600">${etq}</td>${KC_SEGS.map(([sg])=>KC_SIGS.map(([sig],i)=>celda(k,sg,sig,i===0?sep:'')).join('')+celda(k,sg,'','')).join('')}${celda(k,'','','')}${hayHist?celda(k,'','nueva',sep):`<td style="${sep}">—</td>`}</tr>`;
   let lista='';
   const haySel=kcState.seg||kcState.kam||kcState.sig;
   if(haySel){
     const rows=L.filter(x=>(!kcState.kam||x.k===kcState.kam)&&(!kcState.seg||x.seg===kcState.seg)&&(!kcState.sig||x.s[kcState.sig])).sort((x,y)=>y.mrr-x.mrr);
-    const sigL=kcState.sig?(KC_SIGS.find(z=>z[0]===kcState.sig)||[])[1]:'cualquier señal';
+    const sigL=kcState.sig==='nueva'?KC_NUEVA:kcState.sig?(KC_SIGS.find(z=>z[0]===kcState.sig)||[])[1]:'cualquier señal';
     const tit=`${kcState.kam?nom(kcState.kam):'Todos los KAM'} · ${kcState.seg?(KC_SEGS.find(z=>z[0]===kcState.seg)||[])[1]:'Enterprise + Medium'} · ${sigL}`;
     const mrr=rows.reduce((t,x)=>t+x.mrr,0);
     lista=`<div id="kcLista" style="margin-top:14px"><p style="font-weight:600;font-size:13px;margin-bottom:6px">${esc(tit)} <span class="legend" style="font-weight:400">· ${rows.length} empresa${rows.length===1?'':'s'} crítica${rows.length===1?'':'s'} · ${fmtUSD(mrr)} USD de MRR</span> <button type="button" class="btn" style="font-size:11px;padding:3px 10px;margin-left:8px" onclick="kcSet('${esc(kcState.kam)}','${esc(kcState.seg)}','${kcState.sig}')">Cerrar ✕</button></p>
       <div class="table-wrap"><table><thead><tr><th class="nosort">Empresa</th><th class="nosort">KAM</th><th class="nosort">Segmento</th><th class="nosort">MRR USD</th><th class="nosort">Adopción</th><th class="nosort">NPS</th><th class="nosort">Tickets 30d</th><th class="nosort">Señales</th></tr></thead><tbody>${rows.map(({a,s,nombre,nrs,mrr,seg})=>{const h=a.health||{};
         const ad=h.adopcion!=null?Math.round(h.adopcion*100)+'%':'—';
-        return`<tr style="cursor:pointer" onclick="openDetail('${a._uid}')"><td style="font-weight:500">${esc(nombre)}${nrs>1?` <span class="legend" style="font-weight:400">· ${nrs} razones sociales</span>`:''}</td><td>${esc(kamShort(a.kam))}</td><td>${esc(SEG_LBL[seg]||seg)}</td><td>${fmtUSD(mrr)}</td><td style="${s.ad?'color:#A32D2D;font-weight:600':''}">${ad}</td><td style="${s.nps?'color:#A32D2D;font-weight:600':''}">${h.nps!=null?h.nps:'—'}</td><td style="${s.tk?'color:#A32D2D;font-weight:600':''}">${h.inc30!=null?h.inc30:'—'}</td><td style="font-size:12px;color:var(--color-text-secondary)">${[s.ad?'Adopción':'',s.nps?'NPS':'',s.tk?'Tickets':''].filter(Boolean).join(' · ')||'Otra razón'}</td></tr>`;}).join('')}</tbody></table></div></div>`;
+        return`<tr style="cursor:pointer" onclick="openDetail('${a._uid}')"><td style="font-weight:500">${esc(nombre)}${nrs>1?` <span class="legend" style="font-weight:400">· ${nrs} razones sociales</span>`:''}</td><td>${esc(kamShort(a.kam))}</td><td>${esc(SEG_LBL[seg]||seg)}</td><td>${fmtUSD(mrr)}</td><td style="${s.ad?'color:#A32D2D;font-weight:600':''}">${ad}</td><td style="${s.nps?'color:#A32D2D;font-weight:600':''}">${h.nps!=null?h.nps:'—'}</td><td style="${s.tk?'color:#A32D2D;font-weight:600':''}">${h.inc30!=null?h.inc30:'—'}</td><td style="font-size:12px;color:var(--color-text-secondary)">${[s.nueva?'🆕 Nueva':'',s.ad?'Adopción':'',s.nps?'NPS':'',s.tk?'Tickets':''].filter(Boolean).join(' · ')||'Otra razón'}</td></tr>`;}).join('')}</tbody></table></div></div>`;
   }
   box.innerHTML=`<div class="card"><h3>Empresas críticas por KAM ${infoBtn('kc1')} <span style="font-weight:400;color:var(--color-text-secondary);font-size:12px">· Enterprise y Medium · por señal</span></h3>
-    ${infoBox('kc1',`<p><strong>Empresas críticas por KAM.</strong> Solo empresas en estado <strong>Crítico</strong> del modelo de salud, de segmento Enterprise o Medium. Se cuenta <strong>por empresa</strong>, no por razón social: las razones sociales que comparten ID de salud o pertenecen al mismo grupo cuentan una sola vez (por ejemplo, las 12 razones sociales de IAMSA son 1 empresa), y su MRR y segmento son los del conjunto. Cada columna cuenta las que tienen esa señal:</p><ul><li><strong>Adopción:</strong> marcaje menor a 60 % o sin uso del sistema.</li><li><strong>NPS:</strong> NPS de 6 o menos (detractor).</li><li><strong>Tickets:</strong> al menos 1 incidencia en los últimos 30 días.</li></ul><p>Una cuenta crítica puede tener varias señales a la vez, por eso Adopción + NPS + Tickets puede ser mayor que las críticas. La columna <strong>Críticas</strong> cuenta cada empresa una sola vez (incluye las críticas por otra razón, como fuga o caída de marcaje). Segmento según el promedio de facturación de los últimos 3 meses. Clic en un número para ver las empresas.</p>`)}
+    ${infoBox('kc1',`<p><strong>Empresas críticas por KAM.</strong> Solo empresas en estado <strong>Crítico</strong> del modelo de salud, de segmento Enterprise o Medium. Se cuenta <strong>por empresa</strong>, no por razón social: las razones sociales que comparten ID de salud o pertenecen al mismo grupo cuentan una sola vez (por ejemplo, las 12 razones sociales de IAMSA son 1 empresa), y su MRR y segmento son los del conjunto. Cada columna cuenta las que tienen esa señal:</p><ul><li><strong>Adopción:</strong> marcaje menor a 60 % o sin uso del sistema.</li><li><strong>NPS:</strong> NPS de 6 o menos (detractor).</li><li><strong>Tickets:</strong> al menos 1 incidencia en los últimos 30 días.</li></ul><p>Una cuenta crítica puede tener varias señales a la vez, por eso Adopción + NPS + Tickets puede ser mayor que las críticas. La columna <strong>Críticas</strong> cuenta cada empresa una sola vez (incluye las críticas por otra razón, como fuga o caída de marcaje). <strong>${KC_NUEVA}:</strong> empresas críticas en la última salud cargada (${esc(CURRENT_HEALTH_DATE||'—')}) que no estaban críticas en la semana guardada anterior (Enterprise + Medium; la misma regla de «🆕 Nueva esta semana» en Segmentada). Si no hay una semana anterior guardada, aparece «—». Segmento según el promedio de facturación de los últimos 3 meses. Clic en un número para ver las empresas.</p>`)}
     <div class="table-wrap"><table><thead>
-      <tr><th class="nosort" rowspan="2">KAM</th>${KC_SEGS.map(([,l])=>`<th class="nosort" colspan="4" style="text-align:center;${sep}">${l}</th>`).join('')}<th class="nosort" rowspan="2" style="${sep}">Total críticas</th></tr>
+      <tr><th class="nosort" rowspan="2">KAM</th>${KC_SEGS.map(([,l])=>`<th class="nosort" colspan="4" style="text-align:center;${sep}">${l}</th>`).join('')}<th class="nosort" rowspan="2" style="${sep}">Total críticas</th><th class="nosort" rowspan="2" style="${sep}" title="Empresas que están críticas en la última salud cargada y no lo estaban en la semana guardada anterior">${KC_NUEVA}</th></tr>
       <tr>${KC_SEGS.map(()=>KC_SIGS.map(([,l],i)=>`<th class="nosort" style="${i===0?sep:''}">${l}</th>`).join('')+'<th class="nosort">Críticas</th>').join('')}</tr>
     </thead><tbody>${kamsFila.map(k=>fila(k,esc(nom(k)),false)).join('')}${fila('','Total',true)}</tbody></table></div>
     ${lista}
